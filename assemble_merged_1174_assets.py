@@ -32,8 +32,9 @@ import sys
 from collections import defaultdict
 
 # Allow importing _skip_body_type from blender_warband_sco.py if available
-if os.path.isdir("/home/wxm/Downloads"):
-    sys.path.insert(0, "/home/wxm/Downloads")
+_ext_sco_dir = os.environ.get("BLENDER_WARBAND_SCO_DIR", "")
+if _ext_sco_dir and os.path.isdir(_ext_sco_dir):
+    sys.path.insert(0, _ext_sco_dir)
 
 try:
     from blender_warband_sco import _skip_body_type as _ext_skip_body_type
@@ -44,7 +45,7 @@ except Exception:
 # Paths & Constants
 # ---------------------------------------------------------------------------
 
-DEFAULT_COMMONRES = "/home/wxm/GOG Games/Mount Blade Warband/game/CommonRes"
+DEFAULT_COMMONRES = os.path.expanduser("~/GOG Games/Mount Blade Warband/game/CommonRes")
 COMMONRES_DIR = os.environ.get("COMMONRES", DEFAULT_COMMONRES)
 GAME_ROOT_DIR = os.path.dirname(COMMONRES_DIR)
 GAME_TEXTURES_DIR = os.path.join(GAME_ROOT_DIR, "Textures")
@@ -2195,7 +2196,8 @@ def assemble_textures(mars_texture_copies: list = None):
             if not fn.lower().endswith(".dds"):
                 continue
             fl = fn.lower()
-            shutil.copy2(os.path.join(dd_tex_dir, fn), os.path.join(TARGET_TEXTURES_DIR, fn))
+            dst_fn = fn[:-4] + ".dds" if fn.endswith(".DDS") else fn
+            shutil.copy2(os.path.join(dd_tex_dir, fn), os.path.join(TARGET_TEXTURES_DIR, dst_fn))
             seen_lower[fl] = ("dd", fn)
             counts["dd_copied"] += 1
 
@@ -2213,7 +2215,8 @@ def assemble_textures(mars_texture_copies: list = None):
                     prev_path = os.path.join(TARGET_TEXTURES_DIR, prev_fn)
                     if os.path.exists(prev_path):
                         os.remove(prev_path)
-            shutil.copy2(os.path.join(cda_tex_dir, fn), os.path.join(TARGET_TEXTURES_DIR, fn))
+            dst_fn = fn[:-4] + ".dds" if fn.endswith(".DDS") else fn
+            shutil.copy2(os.path.join(cda_tex_dir, fn), os.path.join(TARGET_TEXTURES_DIR, dst_fn))
             seen_lower[fl] = ("cda", fn)
             counts["cda_copied"] += 1
 
@@ -2228,7 +2231,8 @@ def assemble_textures(mars_texture_copies: list = None):
                 counts["rp_skipped_conflict"] += 1
                 rp_skipped_names.append(fn)
                 continue
-            shutil.copy2(os.path.join(rp_tex_dir, fn), os.path.join(TARGET_TEXTURES_DIR, fn))
+            dst_fn = fn[:-4] + ".dds" if fn.endswith(".DDS") else fn
+            shutil.copy2(os.path.join(rp_tex_dir, fn), os.path.join(TARGET_TEXTURES_DIR, dst_fn))
             seen_lower[fl] = ("rp", fn)
             counts["rp_copied"] += 1
 

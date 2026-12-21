@@ -1251,6 +1251,159 @@ def patch_presentations_and_lore(ms_dir):
         _write(gmp, gtxt)
 
 
+
+
+def patch_audit_fixes(ms_dir):
+    """Apply P0-P2 gameplay & consistency fixes for 10-kingdom Warband 1.174 builds."""
+    # 1. module_scripts.py: weaponsmith firearms/ammo, p_town_23 economy/production, K6..K10 lady headgear guard, starting_town_faction
+    sp = os.path.join(ms_dir, "module_scripts.py")
+    stxt = _read(sp)
+    if "itp_type_musket" not in stxt:
+        old_wep = (
+            '      (troop_add_merchandise_with_faction, ":cur_merchant", ":cur_faction", itp_type_arrows, 2),\n'
+            '      (troop_add_merchandise_with_faction, ":cur_merchant", ":cur_faction", itp_type_bolts, 2),'
+        )
+        new_wep = (
+            old_wep + "\n"
+            '      (troop_add_merchandise_with_faction, ":cur_merchant", ":cur_faction", itp_type_pistol, 3),\n'
+            '      (troop_add_merchandise_with_faction, ":cur_merchant", ":cur_faction", itp_type_musket, 3),\n'
+            '      (troop_add_merchandise_with_faction, ":cur_merchant", ":cur_faction", itp_type_bullets, 2),'
+        )
+        stxt = _replace_once(stxt, old_wep, new_wep, "scripts weaponsmith firearms")
+    if '"p_town_23", slot_center_pottery_kilns' not in stxt:
+        old_econ = (
+            '\t(party_set_slot, "p_town_22", slot_center_pottery_kilns, 12),\t\t\n'
+            '\t(party_set_slot, "p_town_22", slot_center_salt_pans, 2), \t\t\n'
+            '\t#also produces 50 spice'
+        )
+        new_econ = (
+            old_econ + "\n\t\n"
+            '\t#Mars Citadel (pottery, salt, spice)\n'
+            '\t(party_set_slot, "p_town_23", slot_center_breweries, 0),\n'
+            '\t(party_set_slot, "p_town_23", slot_center_wine_presses, 0),\n'
+            '\t(party_set_slot, "p_town_23", slot_center_pottery_kilns, 12),\n'
+            '\t(party_set_slot, "p_town_23", slot_center_salt_pans, 2),\n'
+            '\t#also produces 50 spice'
+        )
+        stxt = _replace_once(stxt, old_econ, new_econ, "scripts town_23 econ")
+    if '(eq, ":center_no", "p_town_23"), #Mars Citadel' not in stxt:
+        old_prod = (
+            '\t\t\t(else_try),\n'
+            '\t\t\t\t(eq, ":center_no", "p_town_22"), #Bariyye\n'
+            '\t\t\t\t(assign, ":base_production", 50),'
+        )
+        new_prod = (
+            old_prod + "\n"
+            '\t\t\t(else_try),\n'
+            '\t\t\t\t(eq, ":center_no", "p_town_23"), #Mars Citadel\n'
+            '\t\t\t\t(assign, ":base_production", 50),'
+        )
+        stxt = _replace_once(stxt, old_prod, new_prod, "scripts town_23 production")
+    old_lady = (
+        '\t\t(else_try),\n'
+        '\t\t\t(neq, ":faction_no", "fac_kingdom_3"),\n'
+        '\t\t\t(neq, ":faction_no", "fac_kingdom_6"),\n'
+        '\t\t\t(troop_add_item, ":lady_no", "itm_wimple_a", 0),\n\n'
+        '\t\t\t(str_store_troop_name, s4, ":lady_no"),\n'
+        '#\t\t\t(display_message, "@Giving red-lined wimple to {s4}"),\n'
+        '\t\t(else_try),\n'
+        '\t\t\t(eq, ":faction_no", "fac_kingdom_6"),\n'
+        '\t\t\t(try_begin),\n'
+        '\t\t\t\t(troop_has_item_equipped, ":lady_no", "itm_sarranid_lady_dress"),\n'
+        '\t\t\t\t(troop_add_item, ":lady_no", "itm_sarranid_head_cloth", 0),\n'
+        '\t\t\t(else_try),\n'
+        '\t\t\t\t(troop_add_item, ":lady_no", "itm_sarranid_head_cloth_b", 0),\n'
+        '\t\t\t(try_end),\n'
+        '\t\t(try_end),'
+    )
+    new_lady = (
+        '\t\t(else_try),\n'
+        '\t\t\t(neq, ":faction_no", "fac_kingdom_3"),\n'
+        '\t\t\t(neg|is_between, ":faction_no", "fac_kingdom_6", "fac_kingdoms_end"),\n'
+        '\t\t\t(troop_add_item, ":lady_no", "itm_wimple_a", 0),\n\n'
+        '\t\t\t(str_store_troop_name, s4, ":lady_no"),\n'
+        '#\t\t\t(display_message, "@Giving red-lined wimple to {s4}"),\n'
+        '\t\t(try_end),'
+    )
+    if old_lady in stxt:
+        stxt = _replace_once(stxt, old_lady, new_lady, "scripts add_lady_items K6..K10")
+    stxt = stxt.replace(
+        '       (eq, ":starting_town_faction", "fac_kingdom_6"),\n       (assign, ":troop_of_merchant", "trp_sarranid_merchant"),',
+        '       (is_between, ":starting_town_faction", "fac_kingdom_6", "fac_kingdoms_end"),\n       (assign, ":troop_of_merchant", "trp_sarranid_merchant"),',
+    )
+    _write(sp, stxt)
+
+    # 2. module_game_menus.py, module_dialogs.py, module_mission_templates.py, module_simple_triggers.py
+    for rel, pairs in (
+        ("module_game_menus.py", [
+            ('\t\t\t(eq, ":leader_troop_faction", fac_kingdom_6),', '\t\t\t(is_between, ":leader_troop_faction", fac_kingdom_6, fac_kingdoms_end),'),
+            ('                 (eq, "$g_encountered_party_faction", "fac_kingdom_6"),', '                 (is_between, "$g_encountered_party_faction", "fac_kingdom_6", "fac_kingdoms_end"),'),
+            ('\t        (eq, ":starting_town_faction", "fac_kingdom_6"), #player selected Sarranid city as starting town.', '\t        (is_between, ":starting_town_faction", "fac_kingdom_6", "fac_kingdoms_end"), #player selected Southern city as starting town.'),
+        ]),
+        ("module_dialogs.py", [
+            ('(eq, ":starting_town_faction", "fac_kingdom_6"),', '(is_between, ":starting_town_faction", "fac_kingdom_6", "fac_kingdoms_end"),'),
+        ]),
+        ("module_mission_templates.py", [
+            ('(eq, ":starting_town_faction", "fac_kingdom_6"),', '(is_between, ":starting_town_faction", "fac_kingdom_6", "fac_kingdoms_end"),'),
+        ]),
+        ("module_simple_triggers.py", [
+            ('     (store_add, ":fac_kingdom_6_plus_one", "fac_kingdom_6", 1),', '     (assign, ":fac_kingdom_6_plus_one", "fac_kingdoms_end"),'),
+        ]),
+    ):
+        p = os.path.join(ms_dir, rel)
+        t = _read(p)
+        for o, n in pairs:
+            t = t.replace(o, n)
+        _write(p, t)
+
+    # 3. module_strings.py: K1..K6 adjectives, caravan names, titles
+    strp = os.path.join(ms_dir, "module_strings.py")
+    strtxt = _read(strp)
+    for o, n in (
+        ('("kingdom_1_adjective",                     "Swadian"),', '("kingdom_1_adjective",                     "Calradia Guard"),'),
+        ('("kingdom_2_adjective",                     "Vaegir"),', '("kingdom_2_adjective",                     "Noble Deceiver"),'),
+        ('("kingdom_3_adjective",                     "Khergit"),', '("kingdom_3_adjective",                     "Rowdy"),'),
+        ('("kingdom_4_adjective",                     "Nord"),', '("kingdom_4_adjective",                     "Cleaver Clan"),'),
+        ('("kingdom_5_adjective",                     "Rhodok"),', '("kingdom_5_adjective",                     "Unholy Circle"),'),
+        ('("kingdom_6_adjective",                     "Sarranid"),', '("kingdom_6_adjective",                     "Dark Mech"),'),
+        ('("swadians", "Swadians"),', '("swadians", "Calradia Guard"),'),
+        ('("vaegirs", "Vaegirs"),', '("vaegirs", "Noble Deceivers"),'),
+        ('("khergits", "Khergits"),', '("khergits", "Rowdies"),'),
+        ('("nords", "Nords"),', '("nords", "Cleaver Clan"),'),
+        ('("rhodoks", "Rhodoks"),', '("rhodoks", "Unholy Circle"),'),
+        ('("sarranids", "Sarranids"),', '("sarranids", "Dark Mechs"),'),
+        ('("faction_title_male_1", "Count {s0}"),', '("faction_title_male_1", "Captain {s0}"),'),
+        ('("faction_title_male_2", "Boyar {s0}"),', '("faction_title_male_2", "Lord {s0}"),'),
+        ('("faction_title_male_3", "{s0} Noyan"),', '("faction_title_male_3", "Boss {s0}"),'),
+        ('("faction_title_male_4", "Jarl {s0}"),', '("faction_title_male_4", "Warchief {s0}"),'),
+        ('("faction_title_male_5", "Count {s0}"),', '("faction_title_male_5", "Inquisitor {s0}"),'),
+        ('("faction_title_male_6", "Emir {s0}"),', '("faction_title_male_6", "Archon {s0}"),'),
+        ('("faction_title_female_6", "Sayeda {s0}"),', '("faction_title_female_6", "Matron {s0}"),'),
+    ):
+        strtxt = strtxt.replace(o, n)
+    _write(strp, strtxt)
+
+    # 4. module_items.py: restrict unrestricted Native medieval gear to K1..K5
+    mip = os.path.join(ms_dir, "module_items.py")
+    mitxt = _read(mip)
+    if "_NORTH_FACS =" not in mitxt:
+        mitxt = mitxt.rstrip() + (
+            "\n\n# Restrict unrestricted Native medieval combat/armor/mount merchandise to Northern K1..K5\n"
+            "_NORTH_FACS = [fac_kingdom_1, fac_kingdom_2, fac_kingdom_3, fac_kingdom_4, fac_kingdom_5]\n"
+            "_UNIVERSAL_TYPES = {itp_type_goods, itp_type_pistol, itp_type_musket, itp_type_bullets, itp_type_animal, itp_type_book}\n"
+            "for _it in items:\n"
+            "  if not _it[0].startswith(('cda_', 'dd_', 'rp_')) and (_it[3] & itp_merchandise) and ((_it[3] & 0xFF) not in _UNIVERSAL_TYPES):\n"
+            "    if len(_it) == 8:\n"
+            "      _it.extend([[], _NORTH_FACS])\n"
+            "    elif len(_it) == 9:\n"
+            "      _it.append(_NORTH_FACS)\n"
+            "    elif len(_it) >= 10:\n"
+            "      _kept = [_f for _f in _it[9] if _f in _NORTH_FACS]\n"
+            "      _it[9] = _kept if _kept else _NORTH_FACS\n"
+        )
+        _write(mip, mitxt)
+
+
 def apply_10_kingdoms(ms_dir, troops_1010, troops_rp, rp_idx_map):
     patch_constants(ms_dir)
     patch_factions_10(ms_dir)
@@ -1260,6 +1413,7 @@ def apply_10_kingdoms(ms_dir, troops_1010, troops_rp, rp_idx_map):
     patch_templates_and_triggers(ms_dir)
     patch_scripts_and_dialogs(ms_dir)
     patch_presentations_and_lore(ms_dir)
+    patch_audit_fixes(ms_dir)
     _pregenerate_ids(ms_dir)
     print(
         "[6d/7] Applied 10-kingdom expansion (expand_10_kingdoms.py): "

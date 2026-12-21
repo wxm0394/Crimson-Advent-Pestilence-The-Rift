@@ -26,25 +26,40 @@ When a crimson meteor shattered the sky and struck **Mars Citadel** in the deep 
 
 ## Key Features
 
-- **10 Full Playable Kingdoms** with dedicated lords, ladies, town walkers, recruitment trees, and Custom Battle synchronization.
-- **Regional Economy Separation:** Northern K1–K5 towns strictly stock dark-medieval and plague-era gear (`itm_cda_*` / `itm_dd_*`), while Southern K6–K10 towns (including `Mars Citadel`) exclusively stock off-world equipment (`itm_rp_*`).
+- **10 Full Playable Kingdoms** with dedicated kings, lords, ladies, town walkers, recruitment trees, Mars Citadel (`p_town_23`) economy/trade routes, and Custom Battle synchronization.
+- **Strict Regional Economy Separation:** Northern K1–K5 towns stock dark-medieval, plague-era, and Native medieval gear (`itm_cda_*` / `itm_dd_*` / Native medieval equipment), while Southern K6–K10 towns (including `Mars Citadel`) exclusively stock off-world equipment (`itm_rp_*`), with universal trade goods and firearms/ammunition stocked across weaponsmiths.
 - **Custom Battle Sync:** All 10 kingdoms can be freely selected in Custom Battle with synchronized tier-1/tier-2 infantry, archer, and cavalry rosters.
-- **Clean Python 3 Warband 1.174 Build Pipeline:** Zero legacy 1.010 numeric trigger leaks, verified BRF/shader/skybox/flora/skins integrity.
+- **Clean Python 3 Warband 1.174 Build Pipeline:** Zero legacy 1.010 numeric trigger leaks, verified BRF/shader/skybox/flora/skins integrity, and Linux case-sensitivity compliance.
 
 ## Installation (Warband 1.174)
 
 1. Copy the `Merged_Mod_1174/` folder into your Mount & Blade: Warband `Modules/` directory.
 2. Launch Warband and select **`Crimson Advent: Pestilence & The Rift`** from the module dropdown.
 
-## Rebuilding from Source
+## Building from Source
 
-Requires **Python 3** (no external packages needed):
+### 1. Recompiling Module System Changes (Standalone)
+
+Requires **Python 3** only (no external packages or source mods required):
 
 ```bash
-python3 rebuild_merged_1174.py && python3 assemble_merged_1174_assets.py
+cd Module_system_merged_1174 && ./build_module.sh
 ```
 
-The build pipeline compiles the 29 Module System scripts in `Module_system_merged_1174/`, patches the 10-kingdom expansion (`expand_10_kingdoms.py`), assembles `Merged_Mod_1174/`, and writes verification metrics to `verify_merged_1174_report.json`.
+This compiles all 29 Module System scripts in `Module_system_merged_1174/` directly into `Merged_Mod_1174/`.
+
+### 2. Full Three-Way Asset & Source Rebuild (Maintainers)
+
+To regenerate `Module_system_merged_1174/` and `Merged_Mod_1174/` from the original upstream mod archives (requires local `native_1010/Native`, `Native`, `Calradia_Dark_Alleys_extracted`, `Death_and_Disease_1003_Mod`, `Red_Planet_1.65_Mod`, and Warband's `CommonRes/`):
+
+```bash
+COMMONRES="/path/to/Mount Blade Warband/CommonRes" \
+  python3 rebuild_merged_1174.py && \
+COMMONRES="/path/to/Mount Blade Warband/CommonRes" \
+  python3 assemble_merged_1174_assets.py
+```
+
+Legacy v1/v2/v3 migration scripts are archived under `archive/legacy_scripts/`.
 
 ## Credits & Acknowledgments
 

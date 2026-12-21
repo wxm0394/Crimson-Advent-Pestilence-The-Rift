@@ -7175,6 +7175,13 @@ scripts = [
 	(party_set_slot, "p_town_22", slot_center_salt_pans, 2), 		
 	#also produces 50 spice
 	
+	#Mars Citadel (pottery, salt, spice)
+	(party_set_slot, "p_town_23", slot_center_breweries, 0),
+	(party_set_slot, "p_town_23", slot_center_wine_presses, 0),
+	(party_set_slot, "p_town_23", slot_center_pottery_kilns, 12),
+	(party_set_slot, "p_town_23", slot_center_salt_pans, 2),
+	#also produces 50 spice
+	
     (try_for_range, ":village_no", villages_begin, villages_end),
       (try_begin),
 	    (this_or_next|eq, ":village_no", "p_village_93"), #mazigh
@@ -14847,6 +14854,9 @@ scripts = [
 				(assign, ":base_production", 50),
 			(else_try),
 				(eq, ":center_no", "p_town_22"), #Bariyye
+				(assign, ":base_production", 50),
+			(else_try),
+				(eq, ":center_no", "p_town_23"), #Mars Citadel
 				(assign, ":base_production", 50),
 			(else_try),
 				(this_or_next|eq, ":center_no", "p_village_11"), #Dusturil (village of Tulga)
@@ -41237,19 +41247,11 @@ scripts = [
 #			(display_message, "@Giving green-lined wimple to {s4}"),
 		(else_try),
 			(neq, ":faction_no", "fac_kingdom_3"),
-			(neq, ":faction_no", "fac_kingdom_6"),
+			(neg|is_between, ":faction_no", "fac_kingdom_6", "fac_kingdoms_end"),
 			(troop_add_item, ":lady_no", "itm_wimple_a", 0),
 
 			(str_store_troop_name, s4, ":lady_no"),
 #			(display_message, "@Giving red-lined wimple to {s4}"),
-		(else_try),
-			(eq, ":faction_no", "fac_kingdom_6"),
-			(try_begin),
-				(troop_has_item_equipped, ":lady_no", "itm_sarranid_lady_dress"),
-				(troop_add_item, ":lady_no", "itm_sarranid_head_cloth", 0),
-			(else_try),
-				(troop_add_item, ":lady_no", "itm_sarranid_head_cloth_b", 0),
-			(try_end),
 		(try_end),
 	(try_end),
 	(troop_equip_items, ":lady_no"),
@@ -48175,7 +48177,7 @@ scripts = [
        (assign, ":troop_of_merchant", "trp_rhodok_merchant"),
        #(assign, ":troop_of_bandit", "trp_mountain_bandit"),
      (else_try),  
-       (eq, ":starting_town_faction", "fac_kingdom_6"),
+       (is_between, ":starting_town_faction", "fac_kingdom_6", "fac_kingdoms_end"),
        (assign, ":troop_of_merchant", "trp_sarranid_merchant"),
        #(assign, ":troop_of_bandit", "trp_desert_bandit"),
      (try_end),
@@ -48501,6 +48503,9 @@ scripts = [
       (troop_add_merchandise_with_faction, ":cur_merchant", ":cur_faction", itp_type_thrown, 5),
       (troop_add_merchandise_with_faction, ":cur_merchant", ":cur_faction", itp_type_arrows, 2),
       (troop_add_merchandise_with_faction, ":cur_merchant", ":cur_faction", itp_type_bolts, 2),
+      (troop_add_merchandise_with_faction, ":cur_merchant", ":cur_faction", itp_type_pistol, 3),
+      (troop_add_merchandise_with_faction, ":cur_merchant", ":cur_faction", itp_type_musket, 3),
+      (troop_add_merchandise_with_faction, ":cur_merchant", ":cur_faction", itp_type_bullets, 2),
       (troop_ensure_inventory_space, ":cur_merchant", merchant_inventory_space),
       (troop_sort_inventory, ":cur_merchant"), 
       (store_troop_gold, reg6, ":cur_merchant"),

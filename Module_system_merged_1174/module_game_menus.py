@@ -3930,7 +3930,7 @@ game_menus = [
 			(eq, ":leader_troop_faction", fac_kingdom_5),
             (set_background_mesh, "mesh_pic_rhodock"),
 		  (else_try),
-			(eq, ":leader_troop_faction", fac_kingdom_6),
+			(is_between, ":leader_troop_faction", fac_kingdom_6, fac_kingdoms_end),
             (set_background_mesh, "mesh_pic_sarranid_encounter"),
 		  (try_end),
         (try_end),
@@ -9233,7 +9233,7 @@ game_menus = [
                  (eq, "$g_encountered_party_faction", "fac_kingdom_5"),
                  (assign, ":troop_of_merchant", "trp_rhodok_merchant"),
                (else_try),  
-                 (eq, "$g_encountered_party_faction", "fac_kingdom_6"),
+                 (is_between, "$g_encountered_party_faction", "fac_kingdom_6", "fac_kingdoms_end"),
                  (assign, ":troop_of_merchant", "trp_sarranid_merchant"),
                (try_end),
 			   (gt, ":troop_of_merchant", 0),	
@@ -14058,7 +14058,7 @@ game_menus = [
 	        (eq, ":starting_town_faction", "fac_kingdom_5"), #player selected Rhodok city as starting town.
 	        (assign, ":scene_to_use", "scn_lair_mountain_bandits"),
 	      (else_try),
-	        (eq, ":starting_town_faction", "fac_kingdom_6"), #player selected Sarranid city as starting town.
+	        (is_between, ":starting_town_faction", "fac_kingdom_6", "fac_kingdoms_end"), #player selected Southern city as starting town.
 	        (assign, ":scene_to_use", "scn_lair_desert_bandits"),	    
 	      (try_end),  
 	    (try_end),

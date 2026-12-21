@@ -2194,7 +2194,7 @@ dialogs = [
       (eq, ":starting_town_faction", "fac_kingdom_5"),
       (assign, ":troop_of_merchant", "trp_rhodok_merchant"),
     (else_try),  
-      (eq, ":starting_town_faction", "fac_kingdom_6"),
+      (is_between, ":starting_town_faction", "fac_kingdom_6", "fac_kingdoms_end"),
       (assign, ":troop_of_merchant", "trp_sarranid_merchant"),
     (try_end),
     
@@ -2270,7 +2270,7 @@ dialogs = [
       (eq, ":starting_town_faction", "fac_kingdom_5"),
       (assign, ":troop_of_merchant", "trp_rhodok_merchant"),
     (else_try),  
-      (eq, ":starting_town_faction", "fac_kingdom_6"),
+      (is_between, ":starting_town_faction", "fac_kingdom_6", "fac_kingdoms_end"),
       (assign, ":troop_of_merchant", "trp_sarranid_merchant"),
     (try_end),
     (str_store_troop_name, s10, ":troop_of_merchant"),
