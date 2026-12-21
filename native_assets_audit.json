@@ -1,0 +1,2538 @@
+{
+  "section_1_cda_vs_dd_87_textures": {
+    "counts_overview": {
+      "native_1174_dds": 1893,
+      "cda_dds": 135,
+      "dd_dds": 135,
+      "rp_dds": 224,
+      "merged_mod_dds": 369,
+      "cda_overwrote_dd_total": 87,
+      "a_cda_eq_native_dd_repainted": 0,
+      "b_dd_eq_native_cda_repainted": 0,
+      "c_both_repainted_different": 7,
+      "d_cda_eq_dd_total": 80,
+      "d1_both_eq_native": 0,
+      "d2_both_same_repaint": 80
+    },
+    "a_cda_eq_native_dd_repainted_files": [],
+    "a_cda_eq_native_dd_repainted_details": [],
+    "b_dd_eq_native_cda_repainted_files": [],
+    "c_both_repainted_different_files": [
+      "costumes10.dds",
+      "costumes11.dds",
+      "costumes13.dds",
+      "costumes2.dds",
+      "costumes3.dds",
+      "costumes7.dds",
+      "womanface_african_aged.dds"
+    ],
+    "c_both_repainted_different_details": [
+      {
+        "filename": "costumes10.dds",
+        "in_native_1174": true,
+        "native_size": 699192,
+        "cda_size": 1398256,
+        "dd_size": 1398256,
+        "cda_eq_native": false,
+        "dd_eq_native": false,
+        "cda_eq_dd": false
+      },
+      {
+        "filename": "costumes11.dds",
+        "in_native_1174": true,
+        "native_size": 699192,
+        "cda_size": 1398256,
+        "dd_size": 1398256,
+        "cda_eq_native": false,
+        "dd_eq_native": false,
+        "cda_eq_dd": false
+      },
+      {
+        "filename": "costumes13.dds",
+        "in_native_1174": true,
+        "native_size": 1398256,
+        "cda_size": 1398256,
+        "dd_size": 1398256,
+        "cda_eq_native": false,
+        "dd_eq_native": false,
+        "cda_eq_dd": false
+      },
+      {
+        "filename": "costumes2.dds",
+        "in_native_1174": true,
+        "native_size": 699192,
+        "cda_size": 1398256,
+        "dd_size": 1398256,
+        "cda_eq_native": false,
+        "dd_eq_native": false,
+        "cda_eq_dd": false
+      },
+      {
+        "filename": "costumes3.dds",
+        "in_native_1174": true,
+        "native_size": 699192,
+        "cda_size": 1398256,
+        "dd_size": 1398256,
+        "cda_eq_native": false,
+        "dd_eq_native": false,
+        "cda_eq_dd": false
+      },
+      {
+        "filename": "costumes7.dds",
+        "in_native_1174": true,
+        "native_size": 699192,
+        "cda_size": 1398256,
+        "dd_size": 1398256,
+        "cda_eq_native": false,
+        "dd_eq_native": false,
+        "cda_eq_dd": false
+      },
+      {
+        "filename": "womanface_african_aged.dds",
+        "in_native_1174": true,
+        "native_size": 174904,
+        "cda_size": 349680,
+        "dd_size": 349680,
+        "cda_eq_native": false,
+        "dd_eq_native": false,
+        "cda_eq_dd": false
+      }
+    ],
+    "d_cda_eq_dd_files": [
+      "bark.dds",
+      "bark_b.dds",
+      "bark_c.dds",
+      "building_details.dds",
+      "desert.dds",
+      "dry_grass.dds",
+      "empty.dds",
+      "fake_houses.dds",
+      "fake_houses_snowy.dds",
+      "gauntlets.dds",
+      "ground1.dds",
+      "ground_earth.dds",
+      "ground_forest.dds",
+      "ground_path.dds",
+      "ground_stone1.dds",
+      "ground_village.dds",
+      "horse_a.dds",
+      "horse_b.dds",
+      "hunting_horse.dds",
+      "man_body8.dds",
+      "manface_1_aged.dds",
+      "manface_2_aged.dds",
+      "manface_3_aged.dds",
+      "manface_4_aged.dds",
+      "manface_5_aged.dds",
+      "manface_6_aged.dds",
+      "manface_7.dds",
+      "manface_7_aged.dds",
+      "manface_african.dds",
+      "manface_african_old.dds",
+      "manface_midage.dds",
+      "manface_midage_2.dds",
+      "manface_old.dds",
+      "manface_old_2.dds",
+      "manface_rugged.dds",
+      "manface_young.dds",
+      "manface_young_2.dds",
+      "manface_young_3.dds",
+      "manface_young_4.dds",
+      "map_steppe.dds",
+      "mountain.dds",
+      "ocean.dds",
+      "plain.dds",
+      "planks.dds",
+      "planks_2.dds",
+      "planks_3.dds",
+      "planks_4.dds",
+      "river.dds",
+      "skybox.dds",
+      "skybox_cloud_1.dds",
+      "skybox_cloud_2.dds",
+      "skybox_sunset_1.dds",
+      "steppe_horse.dds",
+      "stone.dds",
+      "stone_wall_2.dds",
+      "stone_wall_3.dds",
+      "stone_wall_5.dds",
+      "stone_wall_7.dds",
+      "stone_wall_8.dds",
+      "stone_wall_9.dds",
+      "stucco_2.dds",
+      "stucco_4.dds",
+      "stucco_snowy.dds",
+      "sumpter_horse.dds",
+      "terrain_grassy.dds",
+      "terrain_snowy.dds",
+      "terrain_steppe.dds",
+      "wall3.dds",
+      "wall4.dds",
+      "wall5.dds",
+      "wall_snowy.dds",
+      "womanface_1_aged.dds",
+      "womanface_2_aged.dds",
+      "womanface_3_aged.dds",
+      "womanface_4_aged.dds",
+      "womanface_a.dds",
+      "womanface_african.dds",
+      "womanface_b.dds",
+      "womanface_brown.dds",
+      "womanface_young.dds"
+    ],
+    "d1_both_eq_native_files": [],
+    "d2_both_same_repaint_files": [
+      "bark.dds",
+      "bark_b.dds",
+      "bark_c.dds",
+      "building_details.dds",
+      "desert.dds",
+      "dry_grass.dds",
+      "empty.dds",
+      "fake_houses.dds",
+      "fake_houses_snowy.dds",
+      "gauntlets.dds",
+      "ground1.dds",
+      "ground_earth.dds",
+      "ground_forest.dds",
+      "ground_path.dds",
+      "ground_stone1.dds",
+      "ground_village.dds",
+      "horse_a.dds",
+      "horse_b.dds",
+      "hunting_horse.dds",
+      "man_body8.dds",
+      "manface_1_aged.dds",
+      "manface_2_aged.dds",
+      "manface_3_aged.dds",
+      "manface_4_aged.dds",
+      "manface_5_aged.dds",
+      "manface_6_aged.dds",
+      "manface_7.dds",
+      "manface_7_aged.dds",
+      "manface_african.dds",
+      "manface_african_old.dds",
+      "manface_midage.dds",
+      "manface_midage_2.dds",
+      "manface_old.dds",
+      "manface_old_2.dds",
+      "manface_rugged.dds",
+      "manface_young.dds",
+      "manface_young_2.dds",
+      "manface_young_3.dds",
+      "manface_young_4.dds",
+      "map_steppe.dds",
+      "mountain.dds",
+      "ocean.dds",
+      "plain.dds",
+      "planks.dds",
+      "planks_2.dds",
+      "planks_3.dds",
+      "planks_4.dds",
+      "river.dds",
+      "skybox.dds",
+      "skybox_cloud_1.dds",
+      "skybox_cloud_2.dds",
+      "skybox_sunset_1.dds",
+      "steppe_horse.dds",
+      "stone.dds",
+      "stone_wall_2.dds",
+      "stone_wall_3.dds",
+      "stone_wall_5.dds",
+      "stone_wall_7.dds",
+      "stone_wall_8.dds",
+      "stone_wall_9.dds",
+      "stucco_2.dds",
+      "stucco_4.dds",
+      "stucco_snowy.dds",
+      "sumpter_horse.dds",
+      "terrain_grassy.dds",
+      "terrain_snowy.dds",
+      "terrain_steppe.dds",
+      "wall3.dds",
+      "wall4.dds",
+      "wall5.dds",
+      "wall_snowy.dds",
+      "womanface_1_aged.dds",
+      "womanface_2_aged.dds",
+      "womanface_3_aged.dds",
+      "womanface_4_aged.dds",
+      "womanface_a.dds",
+      "womanface_african.dds",
+      "womanface_b.dds",
+      "womanface_brown.dds",
+      "womanface_young.dds"
+    ],
+    "dd_missed_in_uncovered_native_count": 0,
+    "dd_missed_in_uncovered_native_files": [],
+    "dd_only_not_in_cda_breakdown": {
+      "total": 48,
+      "brand_new_count": 18,
+      "modified_native_count": 30,
+      "unchanged_native_count": 0,
+      "unchanged_native_files": []
+    }
+  },
+  "section_2_rp_sarranid_k6_feasibility": {
+    "rp_38_conflicted_textures_count": 38,
+    "rp_38_conflicted_textures": [
+      {
+        "filename": "bark_b.dds",
+        "rp_size": 349680,
+        "in_native": true,
+        "rp_eq_native": false,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "conflicts_with": [
+          "cda",
+          "dd"
+        ]
+      },
+      {
+        "filename": "bark_c.dds",
+        "rp_size": 349680,
+        "in_native": true,
+        "rp_eq_native": false,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "conflicts_with": [
+          "cda",
+          "dd"
+        ]
+      },
+      {
+        "filename": "costumes7.dds",
+        "rp_size": 1398256,
+        "in_native": true,
+        "rp_eq_native": false,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "conflicts_with": [
+          "cda",
+          "dd"
+        ]
+      },
+      {
+        "filename": "costumes8.dds",
+        "rp_size": 1398256,
+        "in_native": true,
+        "rp_eq_native": false,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "conflicts_with": [
+          "dd"
+        ]
+      },
+      {
+        "filename": "costumes9.dds",
+        "rp_size": 1398256,
+        "in_native": true,
+        "rp_eq_native": false,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "conflicts_with": [
+          "dd"
+        ]
+      },
+      {
+        "filename": "desert.dds",
+        "rp_size": 349680,
+        "in_native": true,
+        "rp_eq_native": false,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "conflicts_with": [
+          "cda",
+          "dd"
+        ]
+      },
+      {
+        "filename": "dry_grass.dds",
+        "rp_size": 349680,
+        "in_native": true,
+        "rp_eq_native": false,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "conflicts_with": [
+          "cda",
+          "dd"
+        ]
+      },
+      {
+        "filename": "ground1.dds",
+        "rp_size": 349680,
+        "in_native": true,
+        "rp_eq_native": false,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "conflicts_with": [
+          "cda",
+          "dd"
+        ]
+      },
+      {
+        "filename": "ground_earth.dds",
+        "rp_size": 1398256,
+        "in_native": true,
+        "rp_eq_native": false,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "conflicts_with": [
+          "cda",
+          "dd"
+        ]
+      },
+      {
+        "filename": "ground_forest.dds",
+        "rp_size": 1398256,
+        "in_native": true,
+        "rp_eq_native": false,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "conflicts_with": [
+          "cda",
+          "dd"
+        ]
+      },
+      {
+        "filename": "ground_path.dds",
+        "rp_size": 349680,
+        "in_native": true,
+        "rp_eq_native": false,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "conflicts_with": [
+          "cda",
+          "dd"
+        ]
+      },
+      {
+        "filename": "man_body8.dds",
+        "rp_size": 1398256,
+        "in_native": true,
+        "rp_eq_native": false,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "conflicts_with": [
+          "cda",
+          "dd"
+        ]
+      },
+      {
+        "filename": "manface_1_aged.dds",
+        "rp_size": 349680,
+        "in_native": true,
+        "rp_eq_native": false,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "conflicts_with": [
+          "cda",
+          "dd"
+        ]
+      },
+      {
+        "filename": "manface_2_aged.dds",
+        "rp_size": 349680,
+        "in_native": true,
+        "rp_eq_native": false,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "conflicts_with": [
+          "cda",
+          "dd"
+        ]
+      },
+      {
+        "filename": "manface_3_aged.dds",
+        "rp_size": 349680,
+        "in_native": true,
+        "rp_eq_native": false,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "conflicts_with": [
+          "cda",
+          "dd"
+        ]
+      },
+      {
+        "filename": "manface_4_aged.dds",
+        "rp_size": 349680,
+        "in_native": true,
+        "rp_eq_native": false,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "conflicts_with": [
+          "cda",
+          "dd"
+        ]
+      },
+      {
+        "filename": "manface_5_aged.dds",
+        "rp_size": 349680,
+        "in_native": true,
+        "rp_eq_native": false,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "conflicts_with": [
+          "cda",
+          "dd"
+        ]
+      },
+      {
+        "filename": "manface_midage_2.dds",
+        "rp_size": 349680,
+        "in_native": true,
+        "rp_eq_native": false,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "conflicts_with": [
+          "cda",
+          "dd"
+        ]
+      },
+      {
+        "filename": "manface_young.dds",
+        "rp_size": 349680,
+        "in_native": true,
+        "rp_eq_native": false,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "conflicts_with": [
+          "cda",
+          "dd"
+        ]
+      },
+      {
+        "filename": "manface_young_2.dds",
+        "rp_size": 349680,
+        "in_native": true,
+        "rp_eq_native": false,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "conflicts_with": [
+          "cda",
+          "dd"
+        ]
+      },
+      {
+        "filename": "manface_young_3.dds",
+        "rp_size": 349680,
+        "in_native": true,
+        "rp_eq_native": false,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "conflicts_with": [
+          "cda",
+          "dd"
+        ]
+      },
+      {
+        "filename": "map_steppe.dds",
+        "rp_size": 349680,
+        "in_native": true,
+        "rp_eq_native": false,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "conflicts_with": [
+          "cda",
+          "dd"
+        ]
+      },
+      {
+        "filename": "mountain.dds",
+        "rp_size": 349680,
+        "in_native": true,
+        "rp_eq_native": false,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "conflicts_with": [
+          "cda",
+          "dd"
+        ]
+      },
+      {
+        "filename": "ocean.dds",
+        "rp_size": 349680,
+        "in_native": true,
+        "rp_eq_native": false,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "conflicts_with": [
+          "cda",
+          "dd"
+        ]
+      },
+      {
+        "filename": "plain.dds",
+        "rp_size": 349680,
+        "in_native": true,
+        "rp_eq_native": false,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "conflicts_with": [
+          "cda",
+          "dd"
+        ]
+      },
+      {
+        "filename": "river.dds",
+        "rp_size": 349680,
+        "in_native": true,
+        "rp_eq_native": false,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "conflicts_with": [
+          "cda",
+          "dd"
+        ]
+      },
+      {
+        "filename": "skybox.dds",
+        "rp_size": 1398256,
+        "in_native": true,
+        "rp_eq_native": false,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "conflicts_with": [
+          "cda",
+          "dd"
+        ]
+      },
+      {
+        "filename": "skybox_cloud_1.dds",
+        "rp_size": 2796368,
+        "in_native": true,
+        "rp_eq_native": false,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "conflicts_with": [
+          "cda",
+          "dd"
+        ]
+      },
+      {
+        "filename": "skybox_cloud_2.dds",
+        "rp_size": 2796368,
+        "in_native": true,
+        "rp_eq_native": false,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "conflicts_with": [
+          "cda",
+          "dd"
+        ]
+      },
+      {
+        "filename": "skybox_sunset_1.dds",
+        "rp_size": 2796368,
+        "in_native": true,
+        "rp_eq_native": false,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "conflicts_with": [
+          "cda",
+          "dd"
+        ]
+      },
+      {
+        "filename": "terrain_grassy.dds",
+        "rp_size": 699216,
+        "in_native": true,
+        "rp_eq_native": false,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "conflicts_with": [
+          "cda",
+          "dd"
+        ]
+      },
+      {
+        "filename": "terrain_snowy.dds",
+        "rp_size": 699216,
+        "in_native": true,
+        "rp_eq_native": false,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "conflicts_with": [
+          "cda",
+          "dd"
+        ]
+      },
+      {
+        "filename": "terrain_steppe.dds",
+        "rp_size": 699216,
+        "in_native": true,
+        "rp_eq_native": false,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "conflicts_with": [
+          "cda",
+          "dd"
+        ]
+      },
+      {
+        "filename": "womanface_2_aged.dds",
+        "rp_size": 349680,
+        "in_native": true,
+        "rp_eq_native": false,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "conflicts_with": [
+          "cda",
+          "dd"
+        ]
+      },
+      {
+        "filename": "womanface_3_aged.dds",
+        "rp_size": 349680,
+        "in_native": true,
+        "rp_eq_native": false,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "conflicts_with": [
+          "cda",
+          "dd"
+        ]
+      },
+      {
+        "filename": "womanface_a.dds",
+        "rp_size": 349680,
+        "in_native": true,
+        "rp_eq_native": false,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "conflicts_with": [
+          "cda",
+          "dd"
+        ]
+      },
+      {
+        "filename": "womanface_african.dds",
+        "rp_size": 349680,
+        "in_native": true,
+        "rp_eq_native": false,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "conflicts_with": [
+          "cda",
+          "dd"
+        ]
+      },
+      {
+        "filename": "womanface_b.dds",
+        "rp_size": 349680,
+        "in_native": true,
+        "rp_eq_native": false,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "conflicts_with": [
+          "cda",
+          "dd"
+        ]
+      }
+    ],
+    "sarranid_native_textures": [
+      "CWE_arabian_armors_n.dds",
+      "CWE_arabian_armors_s.dds",
+      "arabian_armor_a.dds",
+      "arabian_armor_a_degraded_.dds",
+      "arabian_armor_a_normalmap.dds",
+      "arabian_armor_a_normalmap_degraded_.dds",
+      "arabian_armor_a_specular.dds",
+      "arabian_armor_b.dds",
+      "arabian_armor_b_degraded_.dds",
+      "arabian_armor_b_normalmap.dds",
+      "arabian_armor_b_normalmap_degraded_.dds",
+      "arabian_armor_b_specular.dds",
+      "arabian_armor_b_specular_degraded_.dds",
+      "arabian_horse_a.dds",
+      "arabian_horse_a_degraded_.dds",
+      "arabian_horse_a_n.dds",
+      "arabian_horse_a_n_degraded_.dds",
+      "arabian_horse_a_s.dds",
+      "arabian_horse_a_s_degraded_.dds",
+      "arabian_horse_b.dds",
+      "arabian_horse_b_degraded_.dds",
+      "bark_palm.dds",
+      "bark_palm_degraded_.dds",
+      "bark_palm_n.dds",
+      "bark_palm_n_degraded_.dds",
+      "desert.dds",
+      "desert_bump.dds",
+      "desert_bump_degraded_.dds",
+      "desert_degraded_.dds",
+      "desert_trees.dds",
+      "desert_trees_degraded_.dds",
+      "dry_grass.dds",
+      "dry_grass_bump.dds",
+      "dry_grass_bump_degraded_.dds",
+      "dry_grass_degraded_.dds",
+      "map_steppe.dds",
+      "map_steppe_degraded_.dds",
+      "palm_tree.dds",
+      "palm_tree_degraded_.dds",
+      "pic_deserters.dds",
+      "pic_sarranid_arms.dds",
+      "pic_sarranid_encounter.dds",
+      "sarranid_cloth_robe.dds",
+      "sarranid_cloth_robe_b.dds",
+      "sarranid_cloth_robe_b_degraded_.dds",
+      "sarranid_cloth_robe_degraded_.dds",
+      "sarranid_cloth_robe_normalmap.dds",
+      "sarranid_cloth_robe_normalmap_degraded_.dds",
+      "sarranid_elite_cavalary_diff.dds",
+      "sarranid_elite_cavalary_diff_degraded_.dds",
+      "sarranid_elite_cavalary_normal.dds",
+      "sarranid_elite_cavalary_normal_degraded_.dds",
+      "sarranid_elite_cavalary_spec.dds",
+      "sarranid_elite_cavalary_spec_degraded_.dds",
+      "sarranid_helmets.dds",
+      "sarranid_helmets_degraded_.dds",
+      "sarranid_helmets_normalmap.dds",
+      "sarranid_helmets_normalmap_degraded_.dds",
+      "sarranid_helmets_specular.dds",
+      "sarranid_helmets_specular_degraded_.dds",
+      "sarranid_lady_dress.dds",
+      "sarranid_lady_dress_b.dds",
+      "sarranid_lady_dress_b_degraded_.dds",
+      "sarranid_lady_dress_degraded_.dds",
+      "sarranid_lady_dress_normalmap.dds",
+      "sarranid_lady_dress_normalmap_degraded_.dds",
+      "sarranid_leather_armor.dds",
+      "sarranid_leather_armor_degraded_.dds",
+      "sarranid_leather_armor_normalmap.dds",
+      "sarranid_leather_armor_normalmap_degraded_.dds",
+      "sarranid_leather_armor_specular.dds",
+      "sarranid_leather_armor_specular_degraded_.dds",
+      "terrain_desert.dds",
+      "terrain_desert_degraded_.dds",
+      "warhorse_sarranid.dds",
+      "warhorse_sarranid_degraded_.dds",
+      "warhorse_sarranid_normalmap.dds",
+      "warhorse_sarranid_normalmap_degraded_.dds",
+      "warhorse_sarranid_specular.dds",
+      "warhorse_sarranid_specular_degraded_.dds"
+    ],
+    "desert_ground_specs": [
+      "steppe 7 ground_steppe 3.000000 ground_earth_under_steppe 0.850000 0.730000 0.360000",
+      "desert 7 ground_desert 2.500000 none 1.400000 1.200000 0.400000"
+    ],
+    "flora_kinds_path": "/home/wxm/GOG Games/Mount Blade Warband/game/Data/flora_kinds.txt",
+    "flora_kinds_total": 82,
+    "flora_desert_entries_count": 4,
+    "flora_desert_entries": [
+      {
+        "id": "grass_steppe",
+        "flags": "0x5dc011e0808",
+        "meshes": [
+          "grass_yellow_a",
+          "grass_yellow_b",
+          "grass_yellow_c",
+          "grass_yellow_d",
+          "grass_yellow_e"
+        ]
+      },
+      {
+        "id": "palm",
+        "flags": "0x400402000",
+        "meshes": [
+          "palm_a"
+        ]
+      },
+      {
+        "id": "dry_bush",
+        "flags": "0x4600000c0c",
+        "meshes": [
+          "dry_bush"
+        ]
+      },
+      {
+        "id": "dry_leaves",
+        "flags": "0x4600000c0c",
+        "meshes": [
+          "dry_leaves"
+        ]
+      }
+    ],
+    "rp_10_override_brfs": [
+      {
+        "brf": "tree_meshes.brf",
+        "rp_exists": true,
+        "commonres_exists": true,
+        "rp_size": 74366,
+        "commonres_size": 73663,
+        "file_identical_to_commonres": false,
+        "identical_to_native_1010_commonres": null,
+        "total_meshes": 30,
+        "new_meshes_count": 0,
+        "material_changed_meshes_count": 21,
+        "same_material_meshes_count": 9,
+        "unique_materials_referenced": [
+          "bark_b",
+          "bushes",
+          "patch_rock",
+          "rock_a"
+        ],
+        "mesh_names_sample": [
+          "small_plant",
+          "small_plant_b",
+          "small_plant_c",
+          "buddy_plant",
+          "buddy_plant_b",
+          "yellow_flower",
+          "yellow_flower_b",
+          "seedy_plant_a",
+          "ground_bush",
+          "chestnut",
+          "chestnut.1",
+          "oak_a",
+          "oak_a.1",
+          "oak_b",
+          "oak_b.1",
+          "pine",
+          "pine_b",
+          "fir",
+          "plane_tree_a",
+          "plane_tree_a.1"
+        ],
+        "new_meshes_sample": [],
+        "material_changed_meshes_sample": [
+          {
+            "name": "chestnut",
+            "rp_mat": "rock_a",
+            "cr_mat": "trees"
+          },
+          {
+            "name": "chestnut.1",
+            "rp_mat": "rock_a",
+            "cr_mat": "bark"
+          },
+          {
+            "name": "oak_a",
+            "rp_mat": "rock_a",
+            "cr_mat": "bark"
+          },
+          {
+            "name": "oak_a.1",
+            "rp_mat": "rock_a",
+            "cr_mat": "trees"
+          },
+          {
+            "name": "oak_b",
+            "rp_mat": "rock_a",
+            "cr_mat": "trees"
+          },
+          {
+            "name": "oak_b.1",
+            "rp_mat": "rock_a",
+            "cr_mat": "bark"
+          },
+          {
+            "name": "pine",
+            "rp_mat": "patch_rock",
+            "cr_mat": "trees"
+          },
+          {
+            "name": "pine_b",
+            "rp_mat": "patch_rock",
+            "cr_mat": "trees"
+          },
+          {
+            "name": "fir",
+            "rp_mat": "patch_rock",
+            "cr_mat": "trees"
+          },
+          {
+            "name": "plane_tree_a",
+            "rp_mat": "rock_a",
+            "cr_mat": "trees"
+          },
+          {
+            "name": "plane_tree_a.1",
+            "rp_mat": "rock_a",
+            "cr_mat": "bark"
+          },
+          {
+            "name": "plane_tree_b",
+            "rp_mat": "rock_a",
+            "cr_mat": "trees"
+          },
+          {
+            "name": "plane_tree_b.1",
+            "rp_mat": "rock_a",
+            "cr_mat": "bark"
+          },
+          {
+            "name": "plane_tree_c",
+            "rp_mat": "rock_a",
+            "cr_mat": "trees"
+          },
+          {
+            "name": "plane_tree_c.1",
+            "rp_mat": "rock_a",
+            "cr_mat": "bark"
+          },
+          {
+            "name": "beech",
+            "rp_mat": "rock_a",
+            "cr_mat": "bark"
+          },
+          {
+            "name": "beech.1",
+            "rp_mat": "rock_a",
+            "cr_mat": "trees"
+          },
+          {
+            "name": "beech_b",
+            "rp_mat": "bark_b",
+            "cr_mat": "bark"
+          },
+          {
+            "name": "beech_b.1",
+            "rp_mat": "bark_b",
+            "cr_mat": "trees"
+          },
+          {
+            "name": "beech_c",
+            "rp_mat": "bark_b",
+            "cr_mat": "bark"
+          },
+          {
+            "name": "beech_c.1",
+            "rp_mat": "bark_b",
+            "cr_mat": "trees"
+          }
+        ],
+        "materials_defined": [],
+        "bodies": {
+          "total": 7,
+          "new": 0,
+          "modified": 0,
+          "identical": 7,
+          "new_sample": []
+        }
+      },
+      {
+        "brf": "xtree_meshes.brf",
+        "rp_exists": true,
+        "commonres_exists": true,
+        "rp_size": 454813,
+        "commonres_size": 475567,
+        "file_identical_to_commonres": false,
+        "identical_to_native_1010_commonres": null,
+        "total_meshes": 83,
+        "new_meshes_count": 0,
+        "material_changed_meshes_count": 30,
+        "same_material_meshes_count": 53,
+        "unique_materials_referenced": [
+          "bark",
+          "bark_b",
+          "rock_a",
+          "snow",
+          "tree_a",
+          "tree_b",
+          "tree_c",
+          "trees"
+        ],
+        "mesh_names_sample": [
+          "rock_snowy_a.3",
+          "rock_snowy_a.4",
+          "rock_snowy_b.3",
+          "rock_snowy_b.4",
+          "tree_plane_a",
+          "tree_plane_a.1",
+          "tall_tree_a",
+          "tall_tree_a.1",
+          "tree_plane_b",
+          "tree_plane_b.1",
+          "tree_plane_c",
+          "tree_plane_c.1",
+          "tree_4_b",
+          "tree_4_b.1",
+          "tree_3_b",
+          "tree_3_b.1",
+          "tree_1_b",
+          "tree_1_b.1",
+          "pine_1_b",
+          "pine_1_b.8"
+        ],
+        "new_meshes_sample": [],
+        "material_changed_meshes_sample": [
+          {
+            "name": "tree_snowy_a",
+            "rp_mat": "snow",
+            "cr_mat": "trees"
+          },
+          {
+            "name": "tree_snowy_a.8",
+            "rp_mat": "rock_a",
+            "cr_mat": "bark_b"
+          },
+          {
+            "name": "pine_1_a",
+            "rp_mat": "rock_a",
+            "cr_mat": "trees"
+          },
+          {
+            "name": "pine_1_a.8",
+            "rp_mat": "rock_a",
+            "cr_mat": "bark_b"
+          },
+          {
+            "name": "pine_2_a",
+            "rp_mat": "rock_a",
+            "cr_mat": "trees"
+          },
+          {
+            "name": "pine_2_a.8",
+            "rp_mat": "rock_a",
+            "cr_mat": "bark_b"
+          },
+          {
+            "name": "pine_3_a",
+            "rp_mat": "rock_a",
+            "cr_mat": "trees"
+          },
+          {
+            "name": "pine_3_a.8",
+            "rp_mat": "rock_a",
+            "cr_mat": "bark_b"
+          },
+          {
+            "name": "pine_6_a",
+            "rp_mat": "rock_a",
+            "cr_mat": "trees"
+          },
+          {
+            "name": "pine_6_a.8",
+            "rp_mat": "rock_a",
+            "cr_mat": "bark_b"
+          },
+          {
+            "name": "pine_4_a",
+            "rp_mat": "rock_a",
+            "cr_mat": "trees"
+          },
+          {
+            "name": "pine_4_a.8",
+            "rp_mat": "rock_a",
+            "cr_mat": "bark_b"
+          },
+          {
+            "name": "tree_4_a",
+            "rp_mat": "rock_a",
+            "cr_mat": "bark"
+          },
+          {
+            "name": "tree_4_a.1",
+            "rp_mat": "rock_a",
+            "cr_mat": "trees"
+          },
+          {
+            "name": "tree_3_a",
+            "rp_mat": "rock_a",
+            "cr_mat": "bark"
+          },
+          {
+            "name": "tree_3_a.1",
+            "rp_mat": "rock_a",
+            "cr_mat": "trees"
+          },
+          {
+            "name": "tree_2_a",
+            "rp_mat": "rock_a",
+            "cr_mat": "bark"
+          },
+          {
+            "name": "tree_2_a.1",
+            "rp_mat": "rock_a",
+            "cr_mat": "trees"
+          },
+          {
+            "name": "tree_1_a",
+            "rp_mat": "rock_a",
+            "cr_mat": "bark"
+          },
+          {
+            "name": "tree_1_a.1",
+            "rp_mat": "rock_a",
+            "cr_mat": "trees"
+          },
+          {
+            "name": "aspen_c",
+            "rp_mat": "rock_a",
+            "cr_mat": "trees"
+          },
+          {
+            "name": "aspen_c.9",
+            "rp_mat": "rock_a",
+            "cr_mat": "bark"
+          },
+          {
+            "name": "tree_2_b",
+            "rp_mat": "rock_a",
+            "cr_mat": "bark"
+          },
+          {
+            "name": "tree_2_b.1",
+            "rp_mat": "rock_a",
+            "cr_mat": "trees"
+          },
+          {
+            "name": "aspen_a",
+            "rp_mat": "rock_a",
+            "cr_mat": "trees"
+          }
+        ],
+        "materials_defined": [],
+        "bodies": {
+          "total": 37,
+          "new": 0,
+          "modified": 30,
+          "identical": 7,
+          "new_sample": []
+        }
+      },
+      {
+        "brf": "xtree_meshes_b.brf",
+        "rp_exists": true,
+        "commonres_exists": true,
+        "rp_size": 284373,
+        "commonres_size": 324857,
+        "file_identical_to_commonres": false,
+        "identical_to_native_1010_commonres": null,
+        "total_meshes": 88,
+        "new_meshes_count": 0,
+        "material_changed_meshes_count": 16,
+        "same_material_meshes_count": 72,
+        "unique_materials_referenced": [
+          "bark",
+          "bark_b",
+          "bark_c",
+          "bushes",
+          "grape",
+          "objects",
+          "rock_a",
+          "tree_a",
+          "tree_b",
+          "trees",
+          "vine",
+          "weapons2"
+        ],
+        "mesh_names_sample": [
+          "rock_i",
+          "rock_k",
+          "rock_c",
+          "rock_d",
+          "rock_e",
+          "rock_f",
+          "rock_g",
+          "rock_h",
+          "tree_stump_a",
+          "tree_stump_a.4",
+          "bushes07_a",
+          "bushes08_a",
+          "bushes06_a",
+          "bushes05_a",
+          "bushes04_a",
+          "bushes03_a",
+          "bushes02_a",
+          "bushes02_a.1",
+          "bushes09_a",
+          "bushes10_a"
+        ],
+        "new_meshes_sample": [],
+        "material_changed_meshes_sample": [
+          {
+            "name": "tree_8_a",
+            "rp_mat": "rock_a",
+            "cr_mat": "bark_c"
+          },
+          {
+            "name": "tree_8_a.1",
+            "rp_mat": "rock_a",
+            "cr_mat": "tree_e"
+          },
+          {
+            "name": "beech_e",
+            "rp_mat": "rock_a",
+            "cr_mat": "bark_c"
+          },
+          {
+            "name": "beech_e.1",
+            "rp_mat": "rock_a",
+            "cr_mat": "vine"
+          },
+          {
+            "name": "beech_d",
+            "rp_mat": "rock_a",
+            "cr_mat": "bark_c"
+          },
+          {
+            "name": "beech_d.1",
+            "rp_mat": "rock_a",
+            "cr_mat": "vine"
+          },
+          {
+            "name": "tree_8_b",
+            "rp_mat": "rock_a",
+            "cr_mat": "bark_c"
+          },
+          {
+            "name": "tree_8_b.1",
+            "rp_mat": "rock_a",
+            "cr_mat": "tree_e"
+          },
+          {
+            "name": "tree_8_c",
+            "rp_mat": "rock_a",
+            "cr_mat": "bark_c"
+          },
+          {
+            "name": "tree_8_c.1",
+            "rp_mat": "rock_a",
+            "cr_mat": "tree_e"
+          },
+          {
+            "name": "tree_11_c",
+            "rp_mat": "rock_a",
+            "cr_mat": "bark_c"
+          },
+          {
+            "name": "tree_11_c.1",
+            "rp_mat": "rock_a",
+            "cr_mat": "trees"
+          },
+          {
+            "name": "tree_9_a",
+            "rp_mat": "rock_a",
+            "cr_mat": "bark_c"
+          },
+          {
+            "name": "tree_9_a.1",
+            "rp_mat": "rock_a",
+            "cr_mat": "tree_a"
+          },
+          {
+            "name": "tree_9_b",
+            "rp_mat": "rock_a",
+            "cr_mat": "bark_c"
+          },
+          {
+            "name": "tree_9_b.1",
+            "rp_mat": "rock_a",
+            "cr_mat": "tree_a"
+          }
+        ],
+        "materials_defined": [],
+        "bodies": {
+          "total": 28,
+          "new": 0,
+          "modified": 14,
+          "identical": 14,
+          "new_sample": []
+        }
+      },
+      {
+        "brf": "xtree_meshes_c.brf",
+        "rp_exists": true,
+        "commonres_exists": true,
+        "rp_size": 195066,
+        "commonres_size": 216703,
+        "file_identical_to_commonres": false,
+        "identical_to_native_1010_commonres": null,
+        "total_meshes": 36,
+        "new_meshes_count": 0,
+        "material_changed_meshes_count": 8,
+        "same_material_meshes_count": 28,
+        "unique_materials_referenced": [
+          "bark",
+          "bark_c",
+          "rock_a",
+          "snow",
+          "trees"
+        ],
+        "mesh_names_sample": [
+          "tree_14_c",
+          "tree_14_c.1",
+          "tree_14_b",
+          "tree_14_b.1",
+          "tree_14_a",
+          "tree_14_a.1",
+          "tree_15_a",
+          "tree_15_a.1",
+          "tree_15_b",
+          "tree_15_b.1",
+          "tree_15_c",
+          "tree_15_c.1",
+          "tree_16_a",
+          "tree_16_a.1",
+          "tree_16_b",
+          "tree_16_b.1",
+          "tree_17_a",
+          "tree_17_a.1",
+          "tree_17_b",
+          "tree_17_b.1"
+        ],
+        "new_meshes_sample": [],
+        "material_changed_meshes_sample": [
+          {
+            "name": "tree_15_a",
+            "rp_mat": "rock_a",
+            "cr_mat": "trees"
+          },
+          {
+            "name": "tree_15_a.1",
+            "rp_mat": "rock_a",
+            "cr_mat": "bark"
+          },
+          {
+            "name": "tree_15_b",
+            "rp_mat": "rock_a",
+            "cr_mat": "trees"
+          },
+          {
+            "name": "tree_15_b.1",
+            "rp_mat": "rock_a",
+            "cr_mat": "bark"
+          },
+          {
+            "name": "tree_15_c",
+            "rp_mat": "rock_a",
+            "cr_mat": "trees"
+          },
+          {
+            "name": "tree_15_c.1",
+            "rp_mat": "rock_a",
+            "cr_mat": "bark"
+          },
+          {
+            "name": "snowy_pine_2",
+            "rp_mat": "snow",
+            "cr_mat": "trees"
+          },
+          {
+            "name": "snowy_pine_2.2",
+            "rp_mat": "rock_a",
+            "cr_mat": "bark_b"
+          }
+        ],
+        "materials_defined": [],
+        "bodies": {
+          "total": 18,
+          "new": 0,
+          "modified": 0,
+          "identical": 18,
+          "new_sample": []
+        }
+      },
+      {
+        "brf": "grass_meshes.brf",
+        "rp_exists": true,
+        "commonres_exists": true,
+        "rp_size": 29658,
+        "commonres_size": 32162,
+        "file_identical_to_commonres": false,
+        "identical_to_native_1010_commonres": null,
+        "total_meshes": 22,
+        "new_meshes_count": 0,
+        "material_changed_meshes_count": 0,
+        "same_material_meshes_count": 22,
+        "unique_materials_referenced": [
+          "grass",
+          "wheat"
+        ],
+        "mesh_names_sample": [
+          "grass_b",
+          "grass_yellow_a",
+          "grass_yellow_b",
+          "grass_c",
+          "grass_yellow_c",
+          "grass_yellow_d",
+          "grass_d",
+          "grass_e",
+          "grass_yellow_e",
+          "grass_a",
+          "grass_bush_a",
+          "grass_bush_b",
+          "grass_bush_c",
+          "grass_bush_d",
+          "grass_bush_e",
+          "grass_bush_f",
+          "fern_a",
+          "fern_b",
+          "wheat_a",
+          "wheat_b"
+        ],
+        "new_meshes_sample": [],
+        "material_changed_meshes_sample": [],
+        "materials_defined": []
+      },
+      {
+        "brf": "grass_meshes_b.brf",
+        "rp_exists": true,
+        "commonres_exists": true,
+        "rp_size": 21801,
+        "commonres_size": 23471,
+        "file_identical_to_commonres": false,
+        "identical_to_native_1010_commonres": null,
+        "total_meshes": 18,
+        "new_meshes_count": 0,
+        "material_changed_meshes_count": 2,
+        "same_material_meshes_count": 16,
+        "unique_materials_referenced": [
+          "bushes_b",
+          "grass"
+        ],
+        "mesh_names_sample": [
+          "grass_bush_g01",
+          "grass_bush_g02",
+          "grass_bush_g03",
+          "grass_bush_h01",
+          "grass_bush_h02",
+          "grass_bush_h03",
+          "grass_bush_i01",
+          "grass_bush_i02",
+          "grass_bush_j01",
+          "grass_bush_j02",
+          "grass_bush_k01",
+          "grass_bush_k02",
+          "thorn_a",
+          "thorn_b",
+          "thorn_c",
+          "thorn_d",
+          "grass_bush_l01",
+          "grass_bush_l02"
+        ],
+        "new_meshes_sample": [],
+        "material_changed_meshes_sample": [
+          {
+            "name": "grass_bush_l01",
+            "rp_mat": "grass",
+            "cr_mat": "bushes_b"
+          },
+          {
+            "name": "grass_bush_l02",
+            "rp_mat": "grass",
+            "cr_mat": "bushes_b"
+          }
+        ],
+        "materials_defined": []
+      },
+      {
+        "brf": "plant_meshes.brf",
+        "rp_exists": true,
+        "commonres_exists": true,
+        "rp_size": 4768,
+        "commonres_size": 5152,
+        "file_identical_to_commonres": false,
+        "identical_to_native_1010_commonres": null,
+        "total_meshes": 5,
+        "new_meshes_count": 0,
+        "material_changed_meshes_count": 0,
+        "same_material_meshes_count": 5,
+        "unique_materials_referenced": [
+          "bushes"
+        ],
+        "mesh_names_sample": [
+          "blue_flower",
+          "spiky_plant",
+          "common_plant",
+          "basak",
+          "big_bush"
+        ],
+        "new_meshes_sample": [],
+        "material_changed_meshes_sample": [],
+        "materials_defined": []
+      },
+      {
+        "brf": "tree_e_meshes.brf",
+        "rp_exists": true,
+        "commonres_exists": true,
+        "rp_size": 48123,
+        "commonres_size": 80131,
+        "file_identical_to_commonres": false,
+        "identical_to_native_1010_commonres": null,
+        "total_meshes": 12,
+        "new_meshes_count": 0,
+        "material_changed_meshes_count": 12,
+        "same_material_meshes_count": 0,
+        "unique_materials_referenced": [
+          "rock_a"
+        ],
+        "mesh_names_sample": [
+          "tree_e_1",
+          "tree_e_1.1",
+          "tree_e_2",
+          "tree_e_2.1",
+          "tree_e_3",
+          "tree_e_3.1",
+          "tree_f_3",
+          "tree_f_3.1",
+          "tree_f_1",
+          "tree_f_1.1",
+          "tree_f_2",
+          "tree_f_2.1"
+        ],
+        "new_meshes_sample": [],
+        "material_changed_meshes_sample": [
+          {
+            "name": "tree_e_1",
+            "rp_mat": "rock_a",
+            "cr_mat": "bark_c"
+          },
+          {
+            "name": "tree_e_1.1",
+            "rp_mat": "rock_a",
+            "cr_mat": "tree_e"
+          },
+          {
+            "name": "tree_e_2",
+            "rp_mat": "rock_a",
+            "cr_mat": "bark_c"
+          },
+          {
+            "name": "tree_e_2.1",
+            "rp_mat": "rock_a",
+            "cr_mat": "tree_e"
+          },
+          {
+            "name": "tree_e_3",
+            "rp_mat": "rock_a",
+            "cr_mat": "bark_c"
+          },
+          {
+            "name": "tree_e_3.1",
+            "rp_mat": "rock_a",
+            "cr_mat": "tree_e"
+          },
+          {
+            "name": "tree_f_3",
+            "rp_mat": "rock_a",
+            "cr_mat": "tree_f"
+          },
+          {
+            "name": "tree_f_3.1",
+            "rp_mat": "rock_a",
+            "cr_mat": "bark"
+          },
+          {
+            "name": "tree_f_1",
+            "rp_mat": "rock_a",
+            "cr_mat": "tree_f"
+          },
+          {
+            "name": "tree_f_1.1",
+            "rp_mat": "rock_a",
+            "cr_mat": "bark"
+          },
+          {
+            "name": "tree_f_2",
+            "rp_mat": "rock_a",
+            "cr_mat": "tree_f"
+          },
+          {
+            "name": "tree_f_2.1",
+            "rp_mat": "rock_a",
+            "cr_mat": "bark"
+          }
+        ],
+        "materials_defined": [],
+        "bodies": {
+          "total": 4,
+          "new": 0,
+          "modified": 0,
+          "identical": 4,
+          "new_sample": []
+        }
+      },
+      {
+        "brf": "hair.brf",
+        "rp_exists": true,
+        "commonres_exists": true,
+        "rp_size": 316327,
+        "commonres_size": 299291,
+        "file_identical_to_commonres": false,
+        "identical_to_native_1010_commonres": null,
+        "total_meshes": 14,
+        "new_meshes_count": 0,
+        "material_changed_meshes_count": 0,
+        "same_material_meshes_count": 14,
+        "unique_materials_referenced": [
+          "hair_blonde"
+        ],
+        "mesh_names_sample": [
+          "woman_hair_o",
+          "man_hair_o",
+          "woman_hair_q",
+          "woman_hair_r",
+          "woman_hair_t",
+          "man_hair_n",
+          "man_hair_p",
+          "woman_hair_n",
+          "man_hair_q",
+          "man_hair_r",
+          "man_hair_s",
+          "woman_hair_s",
+          "man_hair_m",
+          "woman_hair_p"
+        ],
+        "new_meshes_sample": [],
+        "material_changed_meshes_sample": [],
+        "materials_defined": []
+      },
+      {
+        "brf": "object_bodies.brf",
+        "rp_exists": true,
+        "commonres_exists": true,
+        "rp_size": 5102,
+        "commonres_size": 4755,
+        "file_identical_to_commonres": false,
+        "identical_to_native_1010_commonres": null,
+        "total_meshes": 1,
+        "new_meshes_count": 0,
+        "material_changed_meshes_count": 1,
+        "same_material_meshes_count": 0,
+        "unique_materials_referenced": [
+          "lightsaber_blend"
+        ],
+        "mesh_names_sample": [
+          "flying_missile"
+        ],
+        "new_meshes_sample": [],
+        "material_changed_meshes_sample": [
+          {
+            "name": "flying_missile",
+            "rp_mat": "lightsaber_blend",
+            "cr_mat": "particle_blend"
+          }
+        ],
+        "materials_defined": [
+          {
+            "name": "lightsaber_blend",
+            "shader": "no_shade",
+            "tex_refs": [
+              "lightsaber_blend"
+            ]
+          }
+        ],
+        "bodies": {
+          "total": 19,
+          "new": 0,
+          "modified": 0,
+          "identical": 19,
+          "new_sample": []
+        }
+      }
+    ],
+    "skyboxes": {
+      "skyboxes_txt_path": "/home/wxm/GOG Games/Mount Blade Warband/game/Data/skyboxes.txt",
+      "native_skybox_count": 14,
+      "native_skybox_names": [
+        "skybox_cloud_1",
+        "skybox_cloud_1",
+        "skybox_night_1",
+        "skybox_night_1",
+        "skybox_night_2",
+        "skybox_night_2",
+        "skybox_sunset_1",
+        "skybox_sunset_1",
+        "skybox_cloud_2",
+        "skybox_cloud_2",
+        "skybox_cloud_2",
+        "skybox_cloud_2",
+        "skybox_clearday",
+        "skybox_clearday"
+      ],
+      "rp_skybox_textures": [
+        {
+          "filename": "skybox.dds",
+          "size": 1398256,
+          "in_native": true,
+          "eq_native": false,
+          "in_cda": true,
+          "in_dd": true
+        },
+        {
+          "filename": "skybox_cloud_1.dds",
+          "size": 2796368,
+          "in_native": true,
+          "eq_native": false,
+          "in_cda": true,
+          "in_dd": true
+        },
+        {
+          "filename": "skybox_cloud_2.dds",
+          "size": 2796368,
+          "in_native": true,
+          "eq_native": false,
+          "in_cda": true,
+          "in_dd": true
+        },
+        {
+          "filename": "skybox_night_1.dds",
+          "size": 2796368,
+          "in_native": true,
+          "eq_native": false,
+          "in_cda": false,
+          "in_dd": false
+        },
+        {
+          "filename": "skybox_sunset_1.dds",
+          "size": 2796368,
+          "in_native": true,
+          "eq_native": false,
+          "in_cda": true,
+          "in_dd": true
+        }
+      ],
+      "feasible_to_append_blood_moon": true,
+      "note": "skyboxes.txt supports appending custom skybox_* entries referencing renamed RP skybox meshes/materials (or directly reusing skybox_* meshes with new materials) with low-weight/night/cloud flags without replacing native daytime skies."
+    },
+    "skins_and_faces": {
+      "module_skins_info": {
+        "path": "Module_system_merged_1174/module_skins.py",
+        "skin_ids": [
+          "man",
+          "manface_midage",
+          "manface_young",
+          "manface_young_3",
+          "manface_7",
+          "manface_midage_2",
+          "manface_rugged",
+          "manface_african",
+          "woman",
+          "womanface_b",
+          "womanface_a",
+          "womanface_brown",
+          "womanface_african"
+        ],
+        "man_face_textures_count": 11,
+        "woman_face_textures_count": 6
+      },
+      "rp_face_textures_count": 15,
+      "rp_face_textures": [
+        {
+          "filename": "manface_1_aged.dds",
+          "size": 349680,
+          "in_native": true,
+          "eq_native": false,
+          "conflicts_cda_dd": true
+        },
+        {
+          "filename": "manface_2_aged.dds",
+          "size": 349680,
+          "in_native": true,
+          "eq_native": false,
+          "conflicts_cda_dd": true
+        },
+        {
+          "filename": "manface_3_aged.dds",
+          "size": 349680,
+          "in_native": true,
+          "eq_native": false,
+          "conflicts_cda_dd": true
+        },
+        {
+          "filename": "manface_4_aged.dds",
+          "size": 349680,
+          "in_native": true,
+          "eq_native": false,
+          "conflicts_cda_dd": true
+        },
+        {
+          "filename": "manface_5_aged.dds",
+          "size": 349680,
+          "in_native": true,
+          "eq_native": false,
+          "conflicts_cda_dd": true
+        },
+        {
+          "filename": "manface_midage_2.dds",
+          "size": 349680,
+          "in_native": true,
+          "eq_native": false,
+          "conflicts_cda_dd": true
+        },
+        {
+          "filename": "manface_young.dds",
+          "size": 349680,
+          "in_native": true,
+          "eq_native": false,
+          "conflicts_cda_dd": true
+        },
+        {
+          "filename": "manface_young_2.dds",
+          "size": 349680,
+          "in_native": true,
+          "eq_native": false,
+          "conflicts_cda_dd": true
+        },
+        {
+          "filename": "manface_young_3.dds",
+          "size": 349680,
+          "in_native": true,
+          "eq_native": false,
+          "conflicts_cda_dd": true
+        },
+        {
+          "filename": "womanface_2_aged.dds",
+          "size": 349680,
+          "in_native": true,
+          "eq_native": false,
+          "conflicts_cda_dd": true
+        },
+        {
+          "filename": "womanface_3_aged.dds",
+          "size": 349680,
+          "in_native": true,
+          "eq_native": false,
+          "conflicts_cda_dd": true
+        },
+        {
+          "filename": "womanface_a.dds",
+          "size": 349680,
+          "in_native": true,
+          "eq_native": false,
+          "conflicts_cda_dd": true
+        },
+        {
+          "filename": "womanface_african.dds",
+          "size": 349680,
+          "in_native": true,
+          "eq_native": false,
+          "conflicts_cda_dd": true
+        },
+        {
+          "filename": "womanface_african_old.dds",
+          "size": 349680,
+          "in_native": false,
+          "eq_native": false,
+          "conflicts_cda_dd": false
+        },
+        {
+          "filename": "womanface_b.dds",
+          "size": 349680,
+          "in_native": true,
+          "eq_native": false,
+          "conflicts_cda_dd": true
+        }
+      ],
+      "feasible_for_k6": true,
+      "note": "Warband supports up to 16 skins in module_skins.py (Native uses 2: man, woman). Adding a 3rd skin (e.g. tf_k6_mech_alien = 2) or appending RP manface_* materials + renamed RP hair meshes to a dedicated K6 skin lets K6 troops/lords use alien faces & hair without affecting Northern 5 kingdoms."
+    }
+  },
+  "section_3_mod_brf_6_missing_materials": {
+    "all_brfs_summary": {
+      "total": 7058,
+      "matched": 6830,
+      "missing": 228,
+      "hit_rate_pct": 96.77
+    },
+    "mod_brfs_summary": {
+      "total": 2866,
+      "matched": 2860,
+      "missing": 6,
+      "hit_rate_pct": 99.79
+    },
+    "mod_missing_6_details": [
+      {
+        "brf": "load_mod_resource:village_houses_a",
+        "mesh": "mp_flag_pole",
+        "missing_material": "mp_flags_rbw",
+        "referenced_in_txt": [
+          "scene_props.txt(exact)"
+        ],
+        "material_found_in_source_brfs": [
+          "CommonRes:core_materials.brf"
+        ],
+        "verdict": "USED_MISSING_MATERIAL"
+      },
+      {
+        "brf": "load_mod_resource:village_houses_a",
+        "mesh": "mp_flag_red",
+        "missing_material": "mp_flags_rbw",
+        "referenced_in_txt": [
+          "scene_props.txt(exact)"
+        ],
+        "material_found_in_source_brfs": [
+          "CommonRes:core_materials.brf"
+        ],
+        "verdict": "USED_MISSING_MATERIAL"
+      },
+      {
+        "brf": "load_mod_resource:village_houses_a",
+        "mesh": "mp_flag_blue",
+        "missing_material": "mp_flags_rbw",
+        "referenced_in_txt": [
+          "scene_props.txt(exact)"
+        ],
+        "material_found_in_source_brfs": [
+          "CommonRes:core_materials.brf"
+        ],
+        "verdict": "USED_MISSING_MATERIAL"
+      },
+      {
+        "brf": "load_mod_resource:village_houses_a",
+        "mesh": "mp_flag_white",
+        "missing_material": "mp_flags_rbw",
+        "referenced_in_txt": [
+          "scene_props.txt(exact)"
+        ],
+        "material_found_in_source_brfs": [
+          "CommonRes:core_materials.brf"
+        ],
+        "verdict": "USED_MISSING_MATERIAL"
+      },
+      {
+        "brf": "load_mod_resource:thieves",
+        "mesh": "transparent_hand_L",
+        "missing_material": "empty",
+        "referenced_in_txt": [
+          "item_kinds1.txt(exact)"
+        ],
+        "material_found_in_source_brfs": [],
+        "verdict": "USED_MATERIAL_NONEXISTENT_ANYWHERE"
+      },
+      {
+        "brf": "load_mod_resource:thieves",
+        "mesh": "transparent_hand_R",
+        "missing_material": "empty",
+        "referenced_in_txt": [],
+        "material_found_in_source_brfs": [],
+        "verdict": "DEAD_OR_UNREFERENCED_MESH"
+      }
+    ]
+  },
+  "section_4_native_panorama_and_leftovers": {
+    "native_1174_total_dds": 1893,
+    "merged_mod_total_dds": 369,
+    "native_covered_by_filename_count": 140,
+    "native_covered_by_filename_pct": 7.4,
+    "native_truly_replaced_by_hash_count": 140,
+    "native_truly_replaced_by_hash_pct": 7.4,
+    "native_covered_but_identical_to_native_count": 0,
+    "native_still_uncovered_count": 1753,
+    "native_still_uncovered_pct": 92.6,
+    "mod_brand_new_dds_count": 229,
+    "uncovered_native_by_category": {
+      "ui_and_menus": {
+        "count": 157,
+        "sample_20": [
+          "CWE_fontan_dekor_a.dds",
+          "CWE_fontan_dekor_a_normalmap.dds",
+          "CWE_window_Akr.dds",
+          "CWE_window_Akr_normalmap.dds",
+          "CWE_window_Akr_specular.dds",
+          "CWE_window_Al_Aksa.dds",
+          "CWE_window_Al_Aksa_normalmap.dds",
+          "banners_a.dds",
+          "banners_a_degraded_.dds",
+          "banners_b.dds",
+          "banners_b_degraded_.dds",
+          "banners_c.dds",
+          "banners_d.dds",
+          "banners_default.dds",
+          "banners_e.dds",
+          "banners_f.dds",
+          "banners_g.dds",
+          "banners_kingdoms.dds",
+          "bg2.dds",
+          "button_drop.dds"
+        ]
+      },
+      "sarranid_desert_buildings_and_gear": {
+        "count": 82,
+        "sample_20": [
+          "CWE_arabian_armors_n.dds",
+          "CWE_arabian_armors_s.dds",
+          "arabian_armor_a.dds",
+          "arabian_armor_a_degraded_.dds",
+          "arabian_armor_a_normalmap.dds",
+          "arabian_armor_a_normalmap_degraded_.dds",
+          "arabian_armor_a_specular.dds",
+          "arabian_armor_b.dds",
+          "arabian_armor_b_degraded_.dds",
+          "arabian_armor_b_normalmap.dds",
+          "arabian_armor_b_normalmap_degraded_.dds",
+          "arabian_armor_b_specular.dds",
+          "arabian_armor_b_specular_degraded_.dds",
+          "arabian_horse_a.dds",
+          "arabian_horse_a_degraded_.dds",
+          "arabian_horse_a_n.dds",
+          "arabian_horse_a_n_degraded_.dds",
+          "arabian_horse_a_s.dds",
+          "arabian_horse_a_s_degraded_.dds",
+          "arabian_horse_b.dds"
+        ]
+      },
+      "medieval_weapons_armor_and_shields": {
+        "count": 728,
+        "sample_20": [
+          "Avelium_shield_of_tuor_Normal.dds",
+          "Avelium_shield_of_tuor_Specular.dds",
+          "CWE_arnor_swords.dds",
+          "CWE_arnor_swords_n.dds",
+          "CWE_arnor_swords_s.dds",
+          "CWE_cloth_Holy_Cross_a_normalmap.dds",
+          "CWE_cloth_Holy_Cross_a_specular.dds",
+          "CWE_cloth_Holy_Cross_b_normalmap.dds",
+          "CWE_cloth_a_normalmap.dds",
+          "CWE_tyrk_heavy_armor_n.dds",
+          "CWE_tyrk_heavy_armor_s.dds",
+          "DwarfHelmTextures_n.dds",
+          "DwarfHelmTextures_s.dds",
+          "DwarfWeaponTexture_n.dds",
+          "DwarfWeaponTexture_s.dds",
+          "ElfBows_n.dds",
+          "ElfBows_s.dds",
+          "GondorSwords_n.dds",
+          "GondorSwords_s.dds",
+          "Narf_CWE_gauntlets_mod_a_normalmap.DDS"
+        ]
+      },
+      "horses_and_mounts": {
+        "count": 87,
+        "sample_20": [
+          "CWE_horse_light_a_normalmap.DDS",
+          "CWE_horse_light_a_specular.DDS",
+          "CWE_mt_warhorse_gondor_01_n.dds",
+          "CWE_mt_warhorse_gondor_01_s.DDS",
+          "CWE_mt_warhorse_gondor_02_n.dds",
+          "CWE_mt_warhorse_gondor_02_s.dds",
+          "FI_horse1_n.dds",
+          "FI_horse1_s.dds",
+          "RhunHorseTexture_n.dds",
+          "RhunHorseTexture_s.dds",
+          "bry_rus_horse2_n.dds",
+          "bry_rus_horse_n.dds",
+          "bry_rus_horse_normalmap.dds",
+          "charger_degraded_.dds",
+          "charger_normalmap.dds",
+          "charger_normalmap_degraded_.dds",
+          "charger_specular.dds",
+          "charger_specular_degraded_.dds",
+          "courser_degraded_.dds",
+          "dbwarhorse2x_n.dds"
+        ]
+      },
+      "terrain_vegetation_sky_and_particles": {
+        "count": 138,
+        "sample_20": [
+          "bark_b_degraded_.dds",
+          "bark_b_n.dds",
+          "bark_b_normalmap.dds",
+          "bark_b_normalmap_degraded_.dds",
+          "bark_c_n.dds",
+          "bark_c_normalmap.dds",
+          "bark_c_snowy.dds",
+          "bark_degraded_.dds",
+          "bark_n.dds",
+          "bark_normalmap.dds",
+          "bark_normalmap_degraded_.dds",
+          "bush_a.dds",
+          "bush_a_degraded_.dds",
+          "bush_b.dds",
+          "bush_c.dds",
+          "bushes_b_degraded_.dds",
+          "bushes_degraded_.dds",
+          "dry_grass_bump.dds",
+          "dry_grass_bump_degraded_.dds",
+          "dry_grass_degraded_.dds"
+        ]
+      },
+      "faces_hair_and_bodies": {
+        "count": 36,
+        "sample_20": [
+          "beard_blonde.dds",
+          "body_normalmap.dds",
+          "body_normalmap_degraded_.dds",
+          "dunland_unskinned_n.dds",
+          "dunland_unskinned_s.dds",
+          "dwarf_animals_skin_normalmap.dds",
+          "face_gen_window.dds",
+          "fk_evil_head_giles_n.dds",
+          "head_wrapping.dds",
+          "head_wrapping_normalmap.dds",
+          "helmets_khand_n.dds",
+          "helmets_khand_s.dds",
+          "khand_light_n.dds",
+          "khand_light_s.dds",
+          "man_body8_degraded_.dds",
+          "orc_body2_n.dds",
+          "orc_body2_s.dds",
+          "orc_body_n.dds",
+          "orc_body_s.dds",
+          "orc_leg_hand_n.dds"
+        ]
+      },
+      "castles_towns_villages_and_props": {
+        "count": 186,
+        "sample_20": [
+          "CWE_Jerusalem_MarbleGreen_2_normalmap.dds",
+          "CWE_Jerusalem_MarbleGreen_2_specular.dds",
+          "CWE_Jerusalem_MarbleGreen_normalmap.dds",
+          "CWE_Jerusalem_MarbleGreen_specular.dds",
+          "CWE_Jerusalem_MarbleRed_normalmap.dds",
+          "CWE_Jerusalem_MarbleRed_specular.dds",
+          "CWE_Jerusalem_MarbleWhite_normalmap.dds",
+          "CWE_Jerusalem_MarbleWhite_specular.dds",
+          "CWE_columns_normalmap.dds",
+          "CWE_met_gold_gate_normalmap.dds",
+          "CWE_met_gold_gate_specular.dds",
+          "CWE_tile_Jerusalem_c.dds",
+          "CWE_tile_Jerusalem_c_normalmap.dds",
+          "CorsairShipTexture_n.dds",
+          "GondorShipTexture_n.dds",
+          "HD_texture_cobblestone_pattern_n.dds",
+          "HD_texture_interior_pattern_n.dds",
+          "WB_roof_a_gold.dds",
+          "WB_roof_a_metallic.dds",
+          "ado_fabric_plain_windmill_norm.dds"
+        ]
+      },
+      "other_misc": {
+        "count": 339,
+        "sample_20": [
+          "CWE_Cep_b_specular.dds",
+          "CWE_beest.dds",
+          "CWE_cow_mod_a_normalmap.DDS",
+          "CWE_cow_mod_a_specular.DDS",
+          "CWE_crusader_koif_a.DDS",
+          "CWE_crusader_koif_a_normalmap.DDS",
+          "CWE_crusader_koif_a_specular.DDS",
+          "CWE_damask_kamen_kladka_1_normalmap.dds",
+          "CWE_damask_kamen_kladka_7_normalmap.dds",
+          "CWE_damask_kamen_kladka_7a.dds",
+          "CWE_damask_kamen_kladka_7a_normalmap.dds",
+          "CWE_damask_mechet_kypol_1.dds",
+          "CWE_damask_mechet_kypol_1_normalmap.dds",
+          "CWE_damask_mechet_pol.dds",
+          "CWE_damask_mechet_pol_normalmap.dds",
+          "CWE_decor_bronz_normalmap.dds",
+          "CWE_decor_bronz_specular.dds",
+          "CWE_dekor_Akr_a.dds",
+          "CWE_dekor_Akr_a_normalmap.dds",
+          "CWE_detali_OsB.dds"
+        ]
+      }
+    },
+    "unused_leftover_resources_by_mod": {
+      "cda": {
+        "unused_brfs": [
+          {
+            "file": "core_materials.brf",
+            "size": 3857
+          },
+          {
+            "file": "materials.brf",
+            "size": 38126
+          },
+          {
+            "file": "textures.brf",
+            "size": 7875
+          }
+        ],
+        "main_bmp": {
+          "size": 280556,
+          "sha256": "28414b71174a6ab5",
+          "same_as_native_1174": false
+        },
+        "sounds_files_count": 0,
+        "sounds_files_sample": [],
+        "music_files_count": 0,
+        "music_files_sample": [],
+        "top_level_non_txt_files": [
+          {
+            "file": "Thumbs.db",
+            "size": 9728
+          },
+          {
+            "file": "item_kinds1.txt_20090801_161503",
+            "size": 82036
+          },
+          {
+            "file": "item_kinds1.txt_20090801_173536",
+            "size": 82035
+          },
+          {
+            "file": "main.bmp",
+            "size": 280556
+          },
+          {
+            "file": "module.ini",
+            "size": 6921
+          }
+        ]
+      },
+      "dd": {
+        "unused_brfs": [
+          {
+            "file": "materials.brf",
+            "size": 36479
+          },
+          {
+            "file": "talak_materials.brf",
+            "size": 36502
+          }
+        ],
+        "main_bmp": {
+          "size": 306054,
+          "sha256": "3f3671f1e1f48b63",
+          "same_as_native_1174": false
+        },
+        "sounds_files_count": 0,
+        "sounds_files_sample": [],
+        "music_files_count": 0,
+        "music_files_sample": [],
+        "top_level_non_txt_files": [
+          {
+            "file": "Uninstal.exe",
+            "size": 103959
+          },
+          {
+            "file": "item_kinds1.txt_20080924_171033",
+            "size": 70317
+          },
+          {
+            "file": "item_kinds1.txt_20080924_203633",
+            "size": 70891
+          },
+          {
+            "file": "item_kinds1.txt_20080924_203937",
+            "size": 71153
+          },
+          {
+            "file": "item_kinds1.txt_20080924_204041",
+            "size": 71168
+          },
+          {
+            "file": "item_kinds1.txt_20080924_204305",
+            "size": 71168
+          },
+          {
+            "file": "item_kinds1.txt_20080924_204615",
+            "size": 71153
+          },
+          {
+            "file": "item_kinds1.txt_20080924_204827",
+            "size": 71312
+          },
+          {
+            "file": "item_kinds1.txt_20080924_205812",
+            "size": 71516
+          },
+          {
+            "file": "item_kinds1.txt_20080925_121759",
+            "size": 71357
+          },
+          {
+            "file": "item_kinds1.txt_20080925_122056",
+            "size": 71514
+          },
+          {
+            "file": "item_kinds1.txt_20080925_122112",
+            "size": 71661
+          },
+          {
+            "file": "item_kinds1.txt_20080925_143810",
+            "size": 71661
+          },
+          {
+            "file": "item_kinds1.txt_20080925_144000",
+            "size": 71799
+          },
+          {
+            "file": "item_kinds1.txt_20080925_144015",
+            "size": 71950
+          },
+          {
+            "file": "item_kinds1.txt_20080925_144116",
+            "size": 71946
+          },
+          {
+            "file": "item_kinds1.txt_20080925_175240",
+            "size": 71948
+          },
+          {
+            "file": "item_kinds1.txt_20080925_181102",
+            "size": 72084
+          },
+          {
+            "file": "item_kinds1.txt_20080925_181330",
+            "size": 72085
+          },
+          {
+            "file": "item_kinds1.txt_20080925_203608",
+            "size": 72085
+          },
+          {
+            "file": "item_kinds1.txt_20080925_204658",
+            "size": 72088
+          },
+          {
+            "file": "item_kinds1.txt_20080925_204719",
+            "size": 72088
+          },
+          {
+            "file": "item_kinds1.txt_20080925_204730",
+            "size": 72089
+          },
+          {
+            "file": "item_kinds1.txt_20080925_223904",
+            "size": 72090
+          },
+          {
+            "file": "item_kinds1.txt_20080925_224003",
+            "size": 72244
+          },
+          {
+            "file": "item_kinds1.txt_20080925_224013",
+            "size": 72390
+          },
+          {
+            "file": "item_kinds1.txt_20080926_001150",
+            "size": 72390
+          },
+          {
+            "file": "item_kinds1.txt_20080926_120659",
+            "size": 72522
+          },
+          {
+            "file": "item_kinds1.txt_20080926_120850",
+            "size": 72518
+          },
+          {
+            "file": "item_kinds1.txt_20080926_121245",
+            "size": 72670
+          },
+          {
+            "file": "item_kinds1.txt_20080926_121453",
+            "size": 72860
+          },
+          {
+            "file": "item_kinds1.txt_20080926_121758",
+            "size": 72862
+          },
+          {
+            "file": "item_kinds1.txt_20080926_121821",
+            "size": 73031
+          },
+          {
+            "file": "item_kinds1.txt_20080926_122037",
+            "size": 73032
+          },
+          {
+            "file": "item_kinds1.txt_20080926_122127",
+            "size": 73167
+          },
+          {
+            "file": "item_kinds1.txt_20080926_134101",
+            "size": 73167
+          },
+          {
+            "file": "item_kinds1.txt_20080926_144833",
+            "size": 73158
+          },
+          {
+            "file": "item_kinds1.txt_20080926_144931",
+            "size": 73158
+          },
+          {
+            "file": "main.bmp",
+            "size": 306054
+          },
+          {
+            "file": "module.ini",
+            "size": 6857
+          }
+        ]
+      },
+      "rp": {
+        "unused_brfs": [
+          {
+            "file": "grass_meshes.brf",
+            "size": 29658
+          },
+          {
+            "file": "grass_meshes_b.brf",
+            "size": 21801
+          },
+          {
+            "file": "hair.brf",
+            "size": 316327
+          },
+          {
+            "file": "object_bodies.brf",
+            "size": 5102
+          },
+          {
+            "file": "plant_meshes.brf",
+            "size": 4768
+          },
+          {
+            "file": "tree_e_meshes.brf",
+            "size": 48123
+          },
+          {
+            "file": "tree_meshes.brf",
+            "size": 74366
+          },
+          {
+            "file": "xtree_meshes.brf",
+            "size": 454813
+          },
+          {
+            "file": "xtree_meshes_b.brf",
+            "size": 284373
+          },
+          {
+            "file": "xtree_meshes_c.brf",
+            "size": 195066
+          }
+        ],
+        "main_bmp": {
+          "size": 280554,
+          "sha256": "4c5cfe743c26fe79",
+          "same_as_native_1174": false
+        },
+        "sounds_files_count": 0,
+        "sounds_files_sample": [],
+        "music_files_count": 0,
+        "music_files_sample": [],
+        "top_level_non_txt_files": [
+          {
+            "file": "Thumbs.db",
+            "size": 5632
+          },
+          {
+            "file": "item_kinds1.txt_20090715_213421",
+            "size": 127335
+          },
+          {
+            "file": "item_kinds1.txt_20090715_231021",
+            "size": 127517
+          },
+          {
+            "file": "main.bmp",
+            "size": 280554
+          },
+          {
+            "file": "module.ini",
+            "size": 7210
+          }
+        ]
+      }
+    },
+    "workspace_root_archives_and_images": [
+      {
+        "file": "Calradia_Dark_Alleys.zip",
+        "size": 77015005
+      },
+      {
+        "file": "Red_Planet_Bandit_Wallpaper.zip",
+        "size": 6676776
+      }
+    ]
+  }
+}

@@ -1,0 +1,2037 @@
+{
+  "commonres_dir": "/home/wxm/GOG Games/Mount Blade Warband/game/CommonRes",
+  "blood_multiplier": "8.0",
+  "bare_ini_lines": 0,
+  "bare_ini_line_details": [],
+  "missing_brfs": 0,
+  "missing_brf_details": [],
+  "parse_errors": 0,
+  "parse_error_details": [],
+  "bad_rfver_headers": 0,
+  "bad_rfver_header_details": [],
+  "flora_parse_ok": true,
+  "flora_parse_details": {
+    "entries": 82,
+    "meshes": 211,
+    "errors": []
+  },
+  "skybox_parse_ok": true,
+  "skybox_parse_details": {
+    "entries": 22,
+    "errors": []
+  },
+  "skins_parse_ok": true,
+  "skins_parse_details": {
+    "skin_ids": [
+      "man",
+      "woman",
+      "rp_alien"
+    ],
+    "errors": []
+  },
+  "variation_violations": 0,
+  "variation_violation_details": [],
+  "duplicate_symbols": 0,
+  "duplicate_symbol_details": [],
+  "missing_shaders": 0,
+  "missing_shader_details": [],
+  "shader_remaps_count": 0,
+  "shader_remaps": [],
+  "mesh_material_check": {
+    "total_meshes_scanned": 7112,
+    "meshes_with_material": 7112,
+    "found": 6884,
+    "missing_count": 228,
+    "hit_rate_pct": 96.79,
+    "missing_sample": [
+      {
+        "brf": "load_resource:uimeshes",
+        "mesh": "fullscreen_rocks",
+        "material": "background"
+      },
+      {
+        "brf": "load_resource:uimeshes",
+        "mesh": "character_arch",
+        "material": "ui"
+      },
+      {
+        "brf": "load_resource:meshes_face_gen",
+        "mesh": "male_head",
+        "material": "default"
+      },
+      {
+        "brf": "load_resource:meshes_face_gen",
+        "mesh": "female_head",
+        "material": "default"
+      },
+      {
+        "brf": "load_resource:meshes_face_gen",
+        "mesh": "undead_head",
+        "material": "default"
+      },
+      {
+        "brf": "load_resource:meshes_face_gen",
+        "mesh": "male_head.lod1",
+        "material": "default"
+      },
+      {
+        "brf": "load_resource:meshes_face_gen",
+        "mesh": "male_head.lod2",
+        "material": "default"
+      },
+      {
+        "brf": "load_resource:meshes_face_gen",
+        "mesh": "male_head.lod3",
+        "material": "default"
+      },
+      {
+        "brf": "load_resource:meshes_face_gen",
+        "mesh": "female_head.lod1",
+        "material": "default"
+      },
+      {
+        "brf": "load_resource:meshes_face_gen",
+        "mesh": "undead_head.lod1",
+        "material": "default"
+      },
+      {
+        "brf": "load_resource:meshes_face_gen",
+        "mesh": "male_beard_a",
+        "material": "default"
+      },
+      {
+        "brf": "load_resource:meshes_face_gen",
+        "mesh": "male_beard_b",
+        "material": "default"
+      },
+      {
+        "brf": "load_resource:meshes_face_gen",
+        "mesh": "male_beard_c",
+        "material": "default"
+      },
+      {
+        "brf": "load_resource:meshes_face_gen",
+        "mesh": "male_beard_d",
+        "material": "default"
+      },
+      {
+        "brf": "load_resource:meshes_face_gen",
+        "mesh": "male_beard_e",
+        "material": "default"
+      },
+      {
+        "brf": "load_resource:meshes_face_gen",
+        "mesh": "male_beard_f",
+        "material": "default"
+      },
+      {
+        "brf": "load_resource:helpers",
+        "mesh": "barrier_20m",
+        "material": "ui_gadgets_add"
+      },
+      {
+        "brf": "load_resource:helpers",
+        "mesh": "barrier_4m",
+        "material": "ui_gadgets_add"
+      },
+      {
+        "brf": "load_resource:helpers",
+        "mesh": "barrier_8m",
+        "material": "ui_gadgets_add"
+      },
+      {
+        "brf": "load_resource:helpers",
+        "mesh": "barrier_16m",
+        "material": "ui_gadgets_add"
+      },
+      {
+        "brf": "load_resource:helpers",
+        "mesh": "barrier_2m",
+        "material": "ui_gadgets_add"
+      },
+      {
+        "brf": "load_resource:helpers",
+        "mesh": "question_mark",
+        "material": "ui_gadgets_add"
+      },
+      {
+        "brf": "load_resource:helpers",
+        "mesh": "barrier_40m",
+        "material": "ui_gadgets_add"
+      },
+      {
+        "brf": "load_resource:helpers",
+        "mesh": "light_sphere",
+        "material": "ui_gadgets_add"
+      },
+      {
+        "brf": "load_mod_resource:village_houses_a",
+        "mesh": "mp_flag_pole",
+        "material": "mp_flags_rbw"
+      },
+      {
+        "brf": "load_mod_resource:village_houses_a",
+        "mesh": "mp_flag_red",
+        "material": "mp_flags_rbw"
+      },
+      {
+        "brf": "load_mod_resource:village_houses_a",
+        "mesh": "mp_flag_blue",
+        "material": "mp_flags_rbw"
+      },
+      {
+        "brf": "load_mod_resource:village_houses_a",
+        "mesh": "mp_flag_white",
+        "material": "mp_flags_rbw"
+      },
+      {
+        "brf": "load_resource:user_interface_b",
+        "mesh": "character_window",
+        "material": "character_window"
+      },
+      {
+        "brf": "load_resource:user_interface_b",
+        "mesh": "status_background_player",
+        "material": "user_interface_b"
+      }
+    ],
+    "mod_meshes_with_material": 2920,
+    "mod_found": 2914,
+    "mod_missing_count": 6,
+    "mod_hit_rate_pct": 99.79,
+    "mod_missing_sample": [
+      {
+        "brf": "load_mod_resource:village_houses_a",
+        "mesh": "mp_flag_pole",
+        "material": "mp_flags_rbw"
+      },
+      {
+        "brf": "load_mod_resource:village_houses_a",
+        "mesh": "mp_flag_red",
+        "material": "mp_flags_rbw"
+      },
+      {
+        "brf": "load_mod_resource:village_houses_a",
+        "mesh": "mp_flag_blue",
+        "material": "mp_flags_rbw"
+      },
+      {
+        "brf": "load_mod_resource:village_houses_a",
+        "mesh": "mp_flag_white",
+        "material": "mp_flags_rbw"
+      },
+      {
+        "brf": "load_mod_resource:thieves",
+        "mesh": "transparent_hand_L",
+        "material": "empty"
+      },
+      {
+        "brf": "load_mod_resource:thieves",
+        "mesh": "transparent_hand_R",
+        "material": "empty"
+      }
+    ]
+  },
+  "total_brfs_in_module_ini": 233,
+  "load_mod_resource_count": 62,
+  "load_resource_count": 171,
+  "registered_symbol_counts": {
+    "texture": 931,
+    "material": 803,
+    "mesh": 7112,
+    "body": 881
+  },
+  "manifest_coverage": {
+    "item_meshes": {
+      "total": 639,
+      "found": 637,
+      "missing_count": 2,
+      "coverage_pct": 99.69,
+      "missing": [
+        "ale_barrel",
+        "amphora_slim"
+      ],
+      "frame_suffix_matched_count": 2,
+      "frame_suffix_matched": {
+        "ale_barrel": [
+          "ale_barrel.24"
+        ],
+        "amphora_slim": [
+          "amphora_slim.24"
+        ]
+      },
+      "effective_found": 639,
+      "effective_missing_count": 0,
+      "effective_coverage_pct": 100.0,
+      "effective_missing": []
+    },
+    "scene_prop_meshes": {
+      "total": 49,
+      "found": 49,
+      "missing_count": 0,
+      "coverage_pct": 100.0,
+      "missing": [],
+      "frame_suffix_matched_count": 0,
+      "frame_suffix_matched": {},
+      "effective_found": 49,
+      "effective_missing_count": 0,
+      "effective_coverage_pct": 100.0,
+      "effective_missing": []
+    },
+    "scene_prop_bodies": {
+      "total": 39,
+      "found": 39,
+      "missing_count": 0,
+      "coverage_pct": 100.0,
+      "missing": [],
+      "effective_found": 39,
+      "effective_missing_count": 0,
+      "effective_coverage_pct": 100.0,
+      "effective_missing": []
+    }
+  },
+  "base_summary": {
+    "preserved_compiled_txt_count": 32,
+    "copied_dirs": [
+      {
+        "dir": "Data",
+        "files_copied": 0
+      },
+      {
+        "dir": "SceneObj",
+        "files_copied": 538
+      },
+      {
+        "dir": "Sounds",
+        "files_copied": 0
+      },
+      {
+        "dir": "Music",
+        "files_copied": 0
+      },
+      {
+        "dir": "languages",
+        "files_copied": 0
+      }
+    ],
+    "copied_files": [],
+    "cda_sceneobj_modified": 5,
+    "cda_sceneobj_added": 0,
+    "cda_sceneobj_identical_skipped": 391,
+    "cda_sceneobj_overlaid_files": [
+      "scn_town_16_arena.sco",
+      "scn_town_16_center.sco",
+      "scn_town_4_center.sco",
+      "scn_town_6_center.sco",
+      "scn_town_7_center.sco"
+    ],
+    "dd_sceneobj_modified": 0,
+    "dd_sceneobj_added": 0,
+    "dd_sceneobj_identical_skipped": 0,
+    "dd_sceneobj_overlaid_files": [],
+    "dd_sceneobj_skipped_conflict": [],
+    "dd_sceneobj_skipped_protected": [],
+    "rp_sceneobj_modified": 0,
+    "rp_sceneobj_added": 0,
+    "rp_sceneobj_identical_skipped": 396,
+    "rp_sceneobj_overlaid_files": [],
+    "rp_sceneobj_skipped_conflict": [],
+    "rp_sceneobj_skipped_protected": [],
+    "main_bmp": {
+      "native_sha256": "6bd2aff1121c777d78d9e925eae2b6584e63dc1ca6e00347d93d559f05edbc19",
+      "selected": {
+        "mod": "CDA",
+        "source": "Calradia_Dark_Alleys_extracted/Calradia Dark Alleys/main.bmp",
+        "size": 280556,
+        "sha256": "28414b71174a6ab518625cb353c6b853d588290fe0ef9a05bd162c775b60d163"
+      },
+      "checked": [
+        {
+          "mod": "CDA",
+          "exists": true,
+          "size": 280556,
+          "sha256": "28414b71174a6ab518625cb353c6b853d588290fe0ef9a05bd162c775b60d163",
+          "is_custom": true
+        },
+        {
+          "mod": "DD",
+          "exists": true,
+          "size": 306054,
+          "sha256": "3f3671f1e1f48b634603e04e95d6a588147b37c71051ca950eb0f41524b086d5",
+          "is_custom": true
+        },
+        {
+          "mod": "RP",
+          "exists": true,
+          "size": 280554,
+          "sha256": "4c5cfe743c26fe79e49fc6f2156c8303df72d4ff8b454c30b45454df851f9588",
+          "is_custom": true
+        }
+      ]
+    },
+    "mars_flora_and_skyboxes": {
+      "flora_kinds": {
+        "source": "/home/wxm/GOG Games/Mount Blade Warband/game/Data/flora_kinds.txt",
+        "entry_count": 82,
+        "patched_desert_slots": {
+          "palm": {
+            "is_tree": true,
+            "meshes": [
+              {
+                "mesh": "rp_mars_tree_e_1",
+                "body": "bo_tree_e_1"
+              },
+              {
+                "mesh": "rp_mars_tree_e_2",
+                "body": "bo_tree_e_2"
+              },
+              {
+                "mesh": "rp_mars_tree_e_3",
+                "body": "bo_tree_e_3"
+              },
+              {
+                "mesh": "rp_mars_tree_f_1",
+                "body": "bo_tree_f_1"
+              }
+            ]
+          },
+          "dry_bush": {
+            "is_tree": false,
+            "meshes": [
+              {
+                "mesh": "rp_mars_tree_8_a",
+                "body": "0"
+              },
+              {
+                "mesh": "rp_mars_tree_8_b",
+                "body": "0"
+              },
+              {
+                "mesh": "rp_mars_beech_d",
+                "body": "0"
+              }
+            ]
+          },
+          "dry_leaves": {
+            "is_tree": false,
+            "meshes": [
+              {
+                "mesh": "rp_mars_tree_9_a",
+                "body": "0"
+              },
+              {
+                "mesh": "rp_mars_tree_9_b",
+                "body": "0"
+              },
+              {
+                "mesh": "rp_mars_beech_e",
+                "body": "0"
+              }
+            ]
+          }
+        }
+      },
+      "skyboxes": {
+        "source": "/home/wxm/GOG Games/Mount Blade Warband/game/Data/skyboxes.txt",
+        "original_count": 14,
+        "new_count": 22,
+        "appended": [
+          "rp_skybox_blood_1",
+          "rp_skybox_blood_1",
+          "rp_skybox_blood_2",
+          "rp_skybox_blood_2",
+          "rp_skybox_blood_3",
+          "rp_skybox_blood_3",
+          "rp_skybox_blood_4",
+          "rp_skybox_blood_4"
+        ]
+      }
+    }
+  },
+  "brf_summary": {
+    "valid_commonres_shader_count": 139,
+    "shader_remaps_count": 0,
+    "shader_remaps": [],
+    "osp_clothing_check": {
+      "ok": true,
+      "has_rfver": false,
+      "material_tag_count": 6,
+      "sections": {
+        "texture": 30,
+        "material": 30,
+        "mesh": 68,
+        "end": 0
+      }
+    },
+    "incremental_packs": [
+      {
+        "source": "Calradia_Dark_Alleys_extracted/Calradia Dark Alleys/Resource/textures.brf",
+        "output": "Merged_Mod_1174/Resource/cda_extra_textures.brf",
+        "has_rfver": false,
+        "material_tag_count": null,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 285,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 0,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 22,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "written": true
+      },
+      {
+        "source": "Calradia_Dark_Alleys_extracted/Calradia Dark Alleys/Resource/materials.brf",
+        "output": "Merged_Mod_1174/Resource/cda_extra_materials.brf",
+        "has_rfver": false,
+        "material_tag_count": 6,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 337,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 0,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 0,
+          "material": 19,
+          "mesh": 0,
+          "body": 0
+        },
+        "written": true
+      },
+      {
+        "source": "Death_and_Disease_1003_Mod/Resource/talak_materials.brf",
+        "output": "Merged_Mod_1174/Resource/dd_extra_materials.brf",
+        "has_rfver": false,
+        "material_tag_count": 6,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 344,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 0,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 1,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "written": true
+      }
+    ],
+    "cda_replaced_packs": [
+      {
+        "source": "Calradia_Dark_Alleys_extracted/Calradia Dark Alleys/Resource/village_houses_b.brf",
+        "output": "Merged_Mod_1174/Resource/village_houses_b.brf",
+        "has_rfver": false,
+        "material_tag_count": null,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 13,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 30,
+          "body": 9
+        },
+        "written": true
+      },
+      {
+        "source": "Calradia_Dark_Alleys_extracted/Calradia Dark Alleys/Resource/houses1.brf",
+        "output": "Merged_Mod_1174/Resource/houses1.brf",
+        "has_rfver": false,
+        "material_tag_count": null,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 97,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 162,
+          "body": 47
+        },
+        "written": true
+      },
+      {
+        "source": "Calradia_Dark_Alleys_extracted/Calradia Dark Alleys/Resource/town_houses.brf",
+        "output": "Merged_Mod_1174/Resource/town_houses.brf",
+        "has_rfver": false,
+        "material_tag_count": null,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 60,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 131,
+          "body": 34
+        },
+        "written": true
+      },
+      {
+        "source": "Calradia_Dark_Alleys_extracted/Calradia Dark Alleys/Resource/town_houses_b.brf",
+        "output": "Merged_Mod_1174/Resource/town_houses_b.brf",
+        "has_rfver": false,
+        "material_tag_count": null,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 21,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 30,
+          "body": 8
+        },
+        "written": true
+      },
+      {
+        "source": "Calradia_Dark_Alleys_extracted/Calradia Dark Alleys/Resource/fake_houses.brf",
+        "output": "Merged_Mod_1174/Resource/fake_houses.brf",
+        "has_rfver": false,
+        "material_tag_count": null,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 36,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 36,
+          "body": 4
+        },
+        "written": true
+      },
+      {
+        "source": "Calradia_Dark_Alleys_extracted/Calradia Dark Alleys/Resource/town_houses_c.brf",
+        "output": "Merged_Mod_1174/Resource/town_houses_c.brf",
+        "has_rfver": false,
+        "material_tag_count": null,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 42,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 70,
+          "body": 16
+        },
+        "written": true
+      },
+      {
+        "source": "Calradia_Dark_Alleys_extracted/Calradia Dark Alleys/Resource/town_houses_d.brf",
+        "output": "Merged_Mod_1174/Resource/town_houses_d.brf",
+        "has_rfver": false,
+        "material_tag_count": null,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 39,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 90,
+          "body": 23
+        },
+        "written": true
+      }
+    ],
+    "patched_commonres_packs": [
+      {
+        "source": "/home/wxm/GOG Games/Mount Blade Warband/game/CommonRes/arabian_castle.brf",
+        "output": "Merged_Mod_1174/Resource/arabian_castle.brf",
+        "has_rfver": true,
+        "material_tag_count": null,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 8,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 44,
+          "body": 14
+        },
+        "written": true
+      },
+      {
+        "source": "/home/wxm/GOG Games/Mount Blade Warband/game/CommonRes/village_houses.brf",
+        "output": "Merged_Mod_1174/Resource/village_houses.brf",
+        "has_rfver": true,
+        "material_tag_count": null,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 20,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 42,
+          "body": 11
+        },
+        "written": true
+      },
+      {
+        "source": "/home/wxm/GOG Games/Mount Blade Warband/game/CommonRes/village_houses_a.brf",
+        "output": "Merged_Mod_1174/Resource/village_houses_a.brf",
+        "has_rfver": true,
+        "material_tag_count": null,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 26,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 107,
+          "body": 27
+        },
+        "written": true
+      },
+      {
+        "source": "/home/wxm/GOG Games/Mount Blade Warband/game/CommonRes/interiors_a.brf",
+        "output": "Merged_Mod_1174/Resource/interiors_a.brf",
+        "has_rfver": true,
+        "material_tag_count": null,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 17,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 53,
+          "body": 17
+        },
+        "written": true
+      },
+      {
+        "source": "/home/wxm/GOG Games/Mount Blade Warband/game/CommonRes/interiors_b.brf",
+        "output": "Merged_Mod_1174/Resource/interiors_b.brf",
+        "has_rfver": true,
+        "material_tag_count": null,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 43,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 53,
+          "body": 13
+        },
+        "written": true
+      },
+      {
+        "source": "/home/wxm/GOG Games/Mount Blade Warband/game/CommonRes/interiors_c.brf",
+        "output": "Merged_Mod_1174/Resource/interiors_c.brf",
+        "has_rfver": true,
+        "material_tag_count": null,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 5,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 10,
+          "body": 2
+        },
+        "written": true
+      },
+      {
+        "source": "/home/wxm/GOG Games/Mount Blade Warband/game/CommonRes/arena.brf",
+        "output": "Merged_Mod_1174/Resource/arena.brf",
+        "has_rfver": true,
+        "material_tag_count": null,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 2,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 69,
+          "body": 13
+        },
+        "written": true
+      },
+      {
+        "source": "/home/wxm/GOG Games/Mount Blade Warband/game/CommonRes/dungeon.brf",
+        "output": "Merged_Mod_1174/Resource/dungeon.brf",
+        "has_rfver": true,
+        "material_tag_count": null,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 7,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 96,
+          "body": 27
+        },
+        "written": true
+      },
+      {
+        "source": "/home/wxm/GOG Games/Mount Blade Warband/game/CommonRes/stone_houses.brf",
+        "output": "Merged_Mod_1174/Resource/stone_houses.brf",
+        "has_rfver": true,
+        "material_tag_count": null,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 9,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 29,
+          "body": 9
+        },
+        "written": true
+      },
+      {
+        "source": "/home/wxm/GOG Games/Mount Blade Warband/game/CommonRes/snowy_houses.brf",
+        "output": "Merged_Mod_1174/Resource/snowy_houses.brf",
+        "has_rfver": true,
+        "material_tag_count": null,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 14,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 42,
+          "body": 13
+        },
+        "written": true
+      },
+      {
+        "source": "/home/wxm/GOG Games/Mount Blade Warband/game/CommonRes/square_keep.brf",
+        "output": "Merged_Mod_1174/Resource/square_keep.brf",
+        "has_rfver": true,
+        "material_tag_count": null,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 4,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 24,
+          "body": 7
+        },
+        "written": true
+      },
+      {
+        "source": "/home/wxm/GOG Games/Mount Blade Warband/game/CommonRes/wall_meshes1.brf",
+        "output": "Merged_Mod_1174/Resource/wall_meshes1.brf",
+        "has_rfver": true,
+        "material_tag_count": null,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 2,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 34,
+          "body": 15
+        },
+        "written": true
+      },
+      {
+        "source": "/home/wxm/GOG Games/Mount Blade Warband/game/CommonRes/churches.brf",
+        "output": "Merged_Mod_1174/Resource/churches.brf",
+        "has_rfver": true,
+        "material_tag_count": null,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 1,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 8,
+          "body": 2
+        },
+        "written": true
+      },
+      {
+        "source": "/home/wxm/GOG Games/Mount Blade Warband/game/CommonRes/castle_c.brf",
+        "output": "Merged_Mod_1174/Resource/castle_c.brf",
+        "has_rfver": true,
+        "material_tag_count": null,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 3,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 62,
+          "body": 21
+        },
+        "written": true
+      },
+      {
+        "source": "/home/wxm/GOG Games/Mount Blade Warband/game/CommonRes/castle_d.brf",
+        "output": "Merged_Mod_1174/Resource/castle_d.brf",
+        "has_rfver": true,
+        "material_tag_count": null,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 20,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 40,
+          "body": 9
+        },
+        "written": true
+      },
+      {
+        "source": "/home/wxm/GOG Games/Mount Blade Warband/game/CommonRes/castle_e.brf",
+        "output": "Merged_Mod_1174/Resource/castle_e.brf",
+        "has_rfver": true,
+        "material_tag_count": null,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 4,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 43,
+          "body": 16
+        },
+        "written": true
+      },
+      {
+        "source": "/home/wxm/GOG Games/Mount Blade Warband/game/CommonRes/castle_f.brf",
+        "output": "Merged_Mod_1174/Resource/castle_f.brf",
+        "has_rfver": true,
+        "material_tag_count": null,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 14,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 53,
+          "body": 22
+        },
+        "written": true
+      },
+      {
+        "source": "/home/wxm/GOG Games/Mount Blade Warband/game/CommonRes/castle_g.brf",
+        "output": "Merged_Mod_1174/Resource/castle_g.brf",
+        "has_rfver": true,
+        "material_tag_count": null,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 4,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 44,
+          "body": 14
+        },
+        "written": true
+      },
+      {
+        "source": "/home/wxm/GOG Games/Mount Blade Warband/game/CommonRes/castle_h.brf",
+        "output": "Merged_Mod_1174/Resource/castle_h.brf",
+        "has_rfver": true,
+        "material_tag_count": null,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 19,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 64,
+          "body": 18
+        },
+        "written": true
+      },
+      {
+        "source": "/home/wxm/GOG Games/Mount Blade Warband/game/CommonRes/castle_i.brf",
+        "output": "Merged_Mod_1174/Resource/castle_i.brf",
+        "has_rfver": true,
+        "material_tag_count": null,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 7,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 30,
+          "body": 9
+        },
+        "written": true
+      },
+      {
+        "source": "/home/wxm/GOG Games/Mount Blade Warband/game/CommonRes/gatehouse.brf",
+        "output": "Merged_Mod_1174/Resource/gatehouse.brf",
+        "has_rfver": true,
+        "material_tag_count": null,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 12,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 25,
+          "body": 7
+        },
+        "written": true
+      },
+      {
+        "source": "/home/wxm/GOG Games/Mount Blade Warband/game/CommonRes/viking_houses.brf",
+        "output": "Merged_Mod_1174/Resource/viking_houses.brf",
+        "has_rfver": true,
+        "material_tag_count": null,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 53,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 61,
+          "body": 19
+        },
+        "written": true
+      },
+      {
+        "source": "/home/wxm/GOG Games/Mount Blade Warband/game/CommonRes/particles_2.brf",
+        "output": "Merged_Mod_1174/Resource/particles_2.brf",
+        "has_rfver": true,
+        "material_tag_count": null,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 7,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 85,
+          "body": 15
+        },
+        "written": true
+      },
+      {
+        "source": "/home/wxm/GOG Games/Mount Blade Warband/game/CommonRes/prisons.brf",
+        "output": "Merged_Mod_1174/Resource/prisons.brf",
+        "has_rfver": true,
+        "material_tag_count": null,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 40,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 59,
+          "body": 16
+        },
+        "written": true
+      },
+      {
+        "source": "/home/wxm/GOG Games/Mount Blade Warband/game/CommonRes/prisons_b.brf",
+        "output": "Merged_Mod_1174/Resource/prisons_b.brf",
+        "has_rfver": true,
+        "material_tag_count": null,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 12,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 16,
+          "body": 4
+        },
+        "written": true
+      },
+      {
+        "source": "/home/wxm/GOG Games/Mount Blade Warband/game/CommonRes/interiors_d.brf",
+        "output": "Merged_Mod_1174/Resource/interiors_d.brf",
+        "has_rfver": true,
+        "material_tag_count": null,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 36,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 40,
+          "body": 10
+        },
+        "written": true
+      },
+      {
+        "source": "/home/wxm/GOG Games/Mount Blade Warband/game/CommonRes/interiors_steppe.brf",
+        "output": "Merged_Mod_1174/Resource/interiors_steppe.brf",
+        "has_rfver": true,
+        "material_tag_count": null,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 26,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 52,
+          "body": 17
+        },
+        "written": true
+      },
+      {
+        "source": "/home/wxm/GOG Games/Mount Blade Warband/game/CommonRes/arabian_props.brf",
+        "output": "Merged_Mod_1174/Resource/arabian_props.brf",
+        "has_rfver": true,
+        "material_tag_count": null,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 3,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 20,
+          "body": 6
+        },
+        "written": true
+      },
+      {
+        "source": "/home/wxm/GOG Games/Mount Blade Warband/game/CommonRes/ship.brf",
+        "output": "Merged_Mod_1174/Resource/ship.brf",
+        "has_rfver": true,
+        "material_tag_count": null,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 25,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 28,
+          "body": 6
+        },
+        "written": true
+      },
+      {
+        "source": "/home/wxm/GOG Games/Mount Blade Warband/game/CommonRes/arabian_houses.brf",
+        "output": "Merged_Mod_1174/Resource/arabian_houses.brf",
+        "has_rfver": true,
+        "material_tag_count": null,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 33,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 58,
+          "body": 17
+        },
+        "written": true
+      },
+      {
+        "source": "/home/wxm/GOG Games/Mount Blade Warband/game/CommonRes/object_c.brf",
+        "output": "Merged_Mod_1174/Resource/object_c.brf",
+        "has_rfver": true,
+        "material_tag_count": null,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 1,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 9,
+          "body": 3
+        },
+        "written": true
+      },
+      {
+        "source": "/home/wxm/GOG Games/Mount Blade Warband/game/CommonRes/interiors_arabian.brf",
+        "output": "Merged_Mod_1174/Resource/interiors_arabian.brf",
+        "has_rfver": true,
+        "material_tag_count": null,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 5,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 4,
+          "body": 1
+        },
+        "written": true
+      },
+      {
+        "source": "/home/wxm/GOG Games/Mount Blade Warband/game/CommonRes/arabian_village.brf",
+        "output": "Merged_Mod_1174/Resource/arabian_village.brf",
+        "has_rfver": true,
+        "material_tag_count": null,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 16,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 29,
+          "body": 8
+        },
+        "written": true
+      },
+      {
+        "source": "/home/wxm/GOG Games/Mount Blade Warband/game/CommonRes/valleyProps.brf",
+        "output": "Merged_Mod_1174/Resource/valleyProps.brf",
+        "has_rfver": true,
+        "material_tag_count": null,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 2,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 28,
+          "body": 19
+        },
+        "written": true
+      },
+      {
+        "source": "/home/wxm/GOG Games/Mount Blade Warband/game/CommonRes/workshops.brf",
+        "output": "Merged_Mod_1174/Resource/workshops.brf",
+        "has_rfver": true,
+        "material_tag_count": null,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 14,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 100,
+          "body": 37
+        },
+        "written": true
+      },
+      {
+        "source": "/home/wxm/GOG Games/Mount Blade Warband/game/CommonRes/town_houses_e.brf",
+        "output": "Merged_Mod_1174/Resource/town_houses_e.brf",
+        "has_rfver": true,
+        "material_tag_count": null,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 10,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 34,
+          "body": 9
+        },
+        "written": true
+      }
+    ],
+    "unique_mod_packs": [
+      {
+        "source": "Calradia_Dark_Alleys_extracted/Calradia Dark Alleys/Resource/thieves.brf",
+        "output": "Merged_Mod_1174/Resource/thieves.brf",
+        "has_rfver": false,
+        "material_tag_count": 6,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 0,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 24,
+          "material": 25,
+          "mesh": 122,
+          "body": 0
+        },
+        "written": true
+      },
+      {
+        "source": "Calradia_Dark_Alleys_extracted/Calradia Dark Alleys/Resource/SNMstuff.brf",
+        "output": "Merged_Mod_1174/Resource/SNMstuff.brf",
+        "has_rfver": false,
+        "material_tag_count": 6,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 0,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 1,
+          "material": 1,
+          "mesh": 1,
+          "body": 0
+        },
+        "written": true
+      },
+      {
+        "source": "Death_and_Disease_1003_Mod/Resource/scythe1.brf",
+        "output": "Merged_Mod_1174/Resource/scythe1.brf",
+        "has_rfver": false,
+        "material_tag_count": 6,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 0,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 1,
+          "material": 1,
+          "mesh": 1,
+          "body": 0
+        },
+        "written": true
+      },
+      {
+        "source": "Death_and_Disease_1003_Mod/Resource/bonus_costumes_a.brf",
+        "output": "Merged_Mod_1174/Resource/bonus_costumes_a.brf",
+        "has_rfver": false,
+        "material_tag_count": 6,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 1,
+          "body": 0
+        },
+        "removed_variations": 0,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 17,
+          "material": 17,
+          "mesh": 29,
+          "body": 0
+        },
+        "written": true
+      },
+      {
+        "source": "Red_Planet_1.65_Mod/Resource/mushroom_people.brf",
+        "output": "Merged_Mod_1174/Resource/mushroom_people.brf",
+        "has_rfver": false,
+        "material_tag_count": 6,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 0,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 5,
+          "material": 5,
+          "mesh": 19,
+          "body": 0
+        },
+        "written": true
+      },
+      {
+        "source": "Red_Planet_1.65_Mod/Resource/osp_clothing.brf",
+        "output": "Merged_Mod_1174/Resource/osp_clothing.brf",
+        "has_rfver": false,
+        "material_tag_count": 6,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 0,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 30,
+          "material": 30,
+          "mesh": 68,
+          "body": 0
+        },
+        "written": true
+      },
+      {
+        "source": "Red_Planet_1.65_Mod/Resource/red_planet.brf",
+        "output": "Merged_Mod_1174/Resource/red_planet.brf",
+        "has_rfver": false,
+        "material_tag_count": 6,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 3,
+          "body": 0
+        },
+        "removed_variations": 0,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 106,
+          "material": 106,
+          "mesh": 249,
+          "body": 0
+        },
+        "written": true
+      },
+      {
+        "source": "Red_Planet_1.65_Mod/Resource/werewolves.brf",
+        "output": "Merged_Mod_1174/Resource/werewolves.brf",
+        "has_rfver": false,
+        "material_tag_count": 6,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 0,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 2,
+          "material": 2,
+          "mesh": 2,
+          "body": 0
+        },
+        "written": true
+      },
+      {
+        "source": "Red_Planet_1.65_Mod/Resource/OSP_Firearms.brf",
+        "output": "Merged_Mod_1174/Resource/OSP_Firearms.brf",
+        "has_rfver": false,
+        "material_tag_count": 6,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 1,
+          "body": 0
+        },
+        "removed_variations": 0,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 3,
+          "material": 3,
+          "mesh": 20,
+          "body": 0
+        },
+        "written": true
+      },
+      {
+        "source": "Red_Planet_1.65_Mod/Resource/fishies.brf",
+        "output": "Merged_Mod_1174/Resource/fishies.brf",
+        "has_rfver": false,
+        "material_tag_count": 6,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 0,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 2,
+          "material": 2,
+          "mesh": 22,
+          "body": 0
+        },
+        "written": true
+      },
+      {
+        "source": "Red_Planet_1.65_Mod/Resource/lotrweapons.brf",
+        "output": "Merged_Mod_1174/Resource/lotrweapons.brf",
+        "has_rfver": false,
+        "material_tag_count": 6,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 0,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 3,
+          "material": 3,
+          "mesh": 14,
+          "body": 0
+        },
+        "written": true
+      },
+      {
+        "source": "Red_Planet_1.65_Mod/Resource/surrealarms.brf",
+        "output": "Merged_Mod_1174/Resource/surrealarms.brf",
+        "has_rfver": false,
+        "material_tag_count": 6,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 0,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 2,
+          "material": 2,
+          "mesh": 11,
+          "body": 0
+        },
+        "written": true
+      },
+      {
+        "source": "Red_Planet_1.65_Mod/Resource/arme_samurai_arm.brf",
+        "output": "Merged_Mod_1174/Resource/arme_samurai_arm.brf",
+        "has_rfver": false,
+        "material_tag_count": 6,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 0,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 4,
+          "material": 2,
+          "mesh": 134,
+          "body": 0
+        },
+        "written": true
+      },
+      {
+        "source": "Red_Planet_1.65_Mod/Resource/armure_samurai_arm.brf",
+        "output": "Merged_Mod_1174/Resource/armure_samurai_arm.brf",
+        "has_rfver": false,
+        "material_tag_count": 6,
+        "reached_end": true,
+        "removed_duplicates": {
+          "texture": 0,
+          "material": 0,
+          "mesh": 0,
+          "body": 0
+        },
+        "removed_variations": 0,
+        "remapped_shaders": [],
+        "kept_counts": {
+          "texture": 5,
+          "material": 5,
+          "mesh": 30,
+          "body": 0
+        },
+        "written": true
+      }
+    ],
+    "missing_meshes_pack": {
+      "created": false,
+      "extracted_textures": [],
+      "extracted_materials": [],
+      "extracted_meshes": [],
+      "extracted_bodies": []
+    },
+    "rp_sarranid_mars_pack": {
+      "brf": "rp_sarranid_mars.brf",
+      "size_bytes": 466525,
+      "has_rfver": false,
+      "reached_end": true,
+      "skyboxes_brf": "rp_mars_skyboxes.brf",
+      "skyboxes_size_bytes": 209500,
+      "skyboxes_has_rfver": true,
+      "skyboxes_reached_end": true,
+      "face_shader": "faceshader_high_specular",
+      "skybox_shader": "skybox_shader_new",
+      "mars_trees": [
+        "rp_mars_beech_d",
+        "rp_mars_beech_d.1",
+        "rp_mars_beech_e",
+        "rp_mars_beech_e.1",
+        "rp_mars_rock_c",
+        "rp_mars_rock_d",
+        "rp_mars_rock_e",
+        "rp_mars_rock_f",
+        "rp_mars_rock_g",
+        "rp_mars_rock_h",
+        "rp_mars_rock_i",
+        "rp_mars_rock_k",
+        "rp_mars_tree_11_c",
+        "rp_mars_tree_11_c.1",
+        "rp_mars_tree_8_a",
+        "rp_mars_tree_8_a.1",
+        "rp_mars_tree_8_b",
+        "rp_mars_tree_8_b.1",
+        "rp_mars_tree_8_c",
+        "rp_mars_tree_8_c.1",
+        "rp_mars_tree_9_a",
+        "rp_mars_tree_9_a.1",
+        "rp_mars_tree_9_b",
+        "rp_mars_tree_9_b.1",
+        "rp_mars_tree_e_1",
+        "rp_mars_tree_e_1.1",
+        "rp_mars_tree_e_2",
+        "rp_mars_tree_e_2.1",
+        "rp_mars_tree_e_3",
+        "rp_mars_tree_e_3.1",
+        "rp_mars_tree_f_1",
+        "rp_mars_tree_f_1.1",
+        "rp_mars_tree_f_2",
+        "rp_mars_tree_f_2.1",
+        "rp_mars_tree_f_3",
+        "rp_mars_tree_f_3.1"
+      ],
+      "rp_hair_meshes": [
+        "rp_hair_man_hair_m",
+        "rp_hair_man_hair_n",
+        "rp_hair_man_hair_o",
+        "rp_hair_man_hair_p",
+        "rp_hair_man_hair_q",
+        "rp_hair_man_hair_r",
+        "rp_hair_man_hair_s",
+        "rp_hair_woman_hair_n",
+        "rp_hair_woman_hair_o",
+        "rp_hair_woman_hair_p",
+        "rp_hair_woman_hair_q",
+        "rp_hair_woman_hair_r",
+        "rp_hair_woman_hair_s",
+        "rp_hair_woman_hair_t"
+      ],
+      "rp_manface_materials": [
+        "rp_manface_1_aged",
+        "rp_manface_2_aged",
+        "rp_manface_3_aged",
+        "rp_manface_4_aged",
+        "rp_manface_5_aged",
+        "rp_manface_midage_2",
+        "rp_manface_young",
+        "rp_manface_young_2",
+        "rp_manface_young_3"
+      ],
+      "extra_womanface_materials": [
+        "dd_womanface_african_aged",
+        "rp_womanface_2_aged",
+        "rp_womanface_3_aged",
+        "rp_womanface_a",
+        "rp_womanface_african",
+        "rp_womanface_african_old",
+        "rp_womanface_b"
+      ],
+      "woman_face_shader": "faceshader_high_specular",
+      "rp_skyboxes": [
+        "rp_skybox_blood_1",
+        "rp_skybox_blood_2",
+        "rp_skybox_blood_3",
+        "rp_skybox_blood_4"
+      ]
+    },
+    "total_mod_brf_files": 62
+  },
+  "textures_summary": {
+    "counts": {
+      "dd_copied": 135,
+      "cda_copied": 135,
+      "cda_overwrote_dd": 87,
+      "rp_copied": 186,
+      "rp_skipped_conflict": 38
+    },
+    "total_mod_dds_files": 390,
+    "rp_skipped_conflicts_sample": [
+      "bark_b.dds",
+      "bark_c.dds",
+      "costumes7.dds",
+      "costumes8.dds",
+      "costumes9.dds",
+      "desert.dds",
+      "dry_grass.dds",
+      "ground1.dds",
+      "ground_earth.dds",
+      "ground_forest.dds",
+      "ground_path.dds",
+      "man_body8.dds",
+      "manface_1_aged.dds",
+      "manface_2_aged.dds",
+      "manface_3_aged.dds",
+      "manface_4_aged.dds",
+      "manface_5_aged.dds",
+      "manface_midage_2.dds",
+      "manface_young.dds",
+      "manface_young_2.dds",
+      "manface_young_3.dds",
+      "map_steppe.dds",
+      "mountain.dds",
+      "ocean.dds",
+      "plain.dds",
+      "river.dds",
+      "skybox.dds",
+      "skybox_cloud_1.dds",
+      "skybox_cloud_2.dds",
+      "skybox_sunset_1.dds"
+    ],
+    "mars_desert_material_refs": {
+      "map_desert": "desert",
+      "ground_desert": "desert",
+      "terrain_desert": "terrain_desert"
+    },
+    "mars_ground_overrides": [
+      "desert.dds",
+      "terrain_desert.dds"
+    ],
+    "mars_renamed_textures_count": 20,
+    "mars_renamed_textures": [
+      {
+        "file": "rp_manface_1_aged.dds",
+        "category": "rp_manface"
+      },
+      {
+        "file": "rp_manface_2_aged.dds",
+        "category": "rp_manface"
+      },
+      {
+        "file": "rp_manface_3_aged.dds",
+        "category": "rp_manface"
+      },
+      {
+        "file": "rp_manface_4_aged.dds",
+        "category": "rp_manface"
+      },
+      {
+        "file": "rp_manface_5_aged.dds",
+        "category": "rp_manface"
+      },
+      {
+        "file": "rp_manface_midage_2.dds",
+        "category": "rp_manface"
+      },
+      {
+        "file": "rp_manface_young.dds",
+        "category": "rp_manface"
+      },
+      {
+        "file": "rp_manface_young_2.dds",
+        "category": "rp_manface"
+      },
+      {
+        "file": "rp_manface_young_3.dds",
+        "category": "rp_manface"
+      },
+      {
+        "file": "dd_womanface_african_aged.dds",
+        "category": "extra_womanface"
+      },
+      {
+        "file": "rp_womanface_2_aged.dds",
+        "category": "extra_womanface"
+      },
+      {
+        "file": "rp_womanface_3_aged.dds",
+        "category": "extra_womanface"
+      },
+      {
+        "file": "rp_womanface_a.dds",
+        "category": "extra_womanface"
+      },
+      {
+        "file": "rp_womanface_african.dds",
+        "category": "extra_womanface"
+      },
+      {
+        "file": "rp_womanface_african_old.dds",
+        "category": "extra_womanface"
+      },
+      {
+        "file": "rp_womanface_b.dds",
+        "category": "extra_womanface"
+      },
+      {
+        "file": "rp_skybox_1.dds",
+        "category": "rp_skybox"
+      },
+      {
+        "file": "rp_skybox_2.dds",
+        "category": "rp_skybox"
+      },
+      {
+        "file": "rp_skybox_3.dds",
+        "category": "rp_skybox"
+      },
+      {
+        "file": "rp_skybox_4.dds",
+        "category": "rp_skybox"
+      }
+    ],
+    "rp_unique_brf_texture_check": {
+      "total_referenced": 368,
+      "found_in_mod_textures": 361,
+      "found_in_native_textures": 7,
+      "missing_count": 0,
+      "missing_textures": []
+    }
+  }
+}

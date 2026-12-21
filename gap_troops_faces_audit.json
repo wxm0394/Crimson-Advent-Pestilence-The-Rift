@@ -1,0 +1,4322 @@
+{
+  "part1_rp_troops_faces_skyboxes": {
+    "k6_sarranid_merged_troops": [
+      {
+        "id": "trp_sarranid_recruit",
+        "name": "Dark Mech Enslaved",
+        "flags": 7340034,
+        "flags_hex": "0x700002",
+        "skin_id": 2,
+        "upg1": "trp_sarranid_footman",
+        "upg2": null,
+        "first_6_items": [
+          "itm_scythe (Scythe)",
+          "itm_hatchet (Hatchet)",
+          "itm_pickaxe (Pickaxe)",
+          "itm_club (Club)",
+          "itm_stones (Stones)",
+          "itm_tab_shield_heater_a (Old Heater Shield)"
+        ],
+        "rp_items": [
+          "itm_rp_slavechain (Slave Neck Chain)",
+          "itm_rp_mech_hood (Dark Mech Sack Hood)",
+          "itm_rp_slavechain (Slave Neck Chain)",
+          "itm_rp_slavechain (Slave Neck Chain)"
+        ],
+        "total_items": 11
+      },
+      {
+        "id": "trp_sarranid_footman",
+        "name": "Dark Mech Pathetic Worm",
+        "flags": 36700162,
+        "flags_hex": "0x2300002",
+        "skin_id": 2,
+        "upg1": "trp_sarranid_veteran_footman",
+        "upg2": "trp_sarranid_skirmisher",
+        "first_6_items": [
+          "itm_rp_bolts (Laser Bolts)",
+          "itm_spiked_club (Spiked Club)",
+          "itm_fighting_pick (Fighting Pick)",
+          "itm_boar_spear (Boar Spear)",
+          "itm_hunting_crossbow (Hunting Crossbow)",
+          "itm_tab_shield_heater_a (Old Heater Shield)"
+        ],
+        "rp_items": [
+          "itm_rp_bolts (Laser Bolts)",
+          "itm_rp_chain_boots (Chained Boots)",
+          "itm_rp_space_male_metallic (Space Metallic Jacket)",
+          "itm_rp_enviro_gloves (Space Man Gloves)",
+          "itm_rp_helm_skull_a (Devil Skull)"
+        ],
+        "total_items": 11
+      },
+      {
+        "id": "trp_sarranid_veteran_footman",
+        "name": "Dark Mech Deviant",
+        "flags": 36700162,
+        "flags_hex": "0x2300002",
+        "skin_id": 2,
+        "upg1": "trp_sarranid_horseman",
+        "upg2": "trp_sarranid_infantry",
+        "first_6_items": [
+          "itm_spear (Spear)",
+          "itm_fighting_pick (Fighting Pick)",
+          "itm_sword_medieval_b_small (Short Sword)",
+          "itm_sword_medieval_a (Sword)",
+          "itm_tab_shield_heater_b (Plain Heater Shield)",
+          "itm_rp_chain_boots (Chained Boots)"
+        ],
+        "rp_items": [
+          "itm_rp_chain_boots (Chained Boots)",
+          "itm_rp_space_leather_male (Space Leather Male Armor)",
+          "itm_rp_space_male_metallic (Space Metallic Jacket)",
+          "itm_rp_enviro_gloves (Space Man Gloves)",
+          "itm_rp_gas_mask (Gas Mask)",
+          "itm_rp_helm_skull_b (Horned Skull Helmet)"
+        ],
+        "total_items": 11
+      },
+      {
+        "id": "trp_sarranid_infantry",
+        "name": "Dark Mech Heretic",
+        "flags": 40894466,
+        "flags_hex": "0x2700002",
+        "skin_id": 2,
+        "upg1": "trp_sarranid_guard",
+        "upg2": null,
+        "first_6_items": [
+          "itm_pike (Pike)",
+          "itm_fighting_pick (Fighting Pick)",
+          "itm_bastard_sword_a (Bastard Sword)",
+          "itm_sword_medieval_a (Sword)",
+          "itm_sword_medieval_b_small (Short Sword)",
+          "itm_tab_shield_heater_c (Heater Shield)"
+        ],
+        "rp_items": [
+          "itm_rp_drk_mech_mouth (Dark Mech Headpiece)",
+          "itm_rp_chain_boots (Chained Boots)",
+          "itm_rp_black_greaves (Black Greaves)",
+          "itm_rp_black_armor (Black Armor)",
+          "itm_rp_shadohelm (Shadow Mech Helmet)",
+          "itm_rp_shad_arm (Shadow Mech Armour)",
+          "itm_rp_shadboots (Shadow Mech Boots)",
+          "itm_rp_enviro_gloves (Space Man Gloves)",
+          "itm_rp_gas_mask (Gas Mask)",
+          "itm_rp_drkmch_exohed (Dark Mech Exomorph Head)",
+          "itm_rp_space_leather_male (Space Leather Male Armor)"
+        ],
+        "total_items": 17
+      },
+      {
+        "id": "trp_sarranid_guard",
+        "name": "Dark Mech Damnation",
+        "flags": 40895490,
+        "flags_hex": "0x2700402",
+        "skin_id": 2,
+        "upg1": null,
+        "upg2": null,
+        "first_6_items": [
+          "itm_awlpike (Awlpike)",
+          "itm_bastard_sword_b (Heavy Bastard Sword)",
+          "itm_morningstar (Morningstar)",
+          "itm_rp_sword_medieval_c (Dueling Rapier)",
+          "itm_tab_shield_heater_d (Heavy Heater Shield)",
+          "itm_coat_of_plates (Coat of Plates)"
+        ],
+        "rp_items": [
+          "itm_rp_sword_medieval_c (Dueling Rapier)",
+          "itm_rp_chain_boots (Chained Boots)",
+          "itm_rp_drk_mech_mouth (Dark Mech Headpiece)",
+          "itm_rp_black_greaves (Black Greaves)",
+          "itm_rp_black_armor (Black Armor)",
+          "itm_rp_dark_mech_noble (Dark Mech Noble)",
+          "itm_rp_shadboots (Shadow Mech Boots)",
+          "itm_rp_shad_arm (Shadow Mech Armour)",
+          "itm_rp_shadohelm (Shadow Mech Helmet)",
+          "itm_rp_enviro_gloves (Space Man Gloves)",
+          "itm_rp_gas_mask (Gas Mask)",
+          "itm_rp_drkmch_exohed (Dark Mech Exomorph Head)"
+        ],
+        "total_items": 17
+      },
+      {
+        "id": "trp_sarranid_skirmisher",
+        "name": "Dark Mech Inflictor",
+        "flags": 82837506,
+        "flags_hex": "0x4f00002",
+        "skin_id": 2,
+        "upg1": "trp_sarranid_archer",
+        "upg2": null,
+        "first_6_items": [
+          "itm_rp_bolts (Laser Bolts)",
+          "itm_light_crossbow (Light Crossbow)",
+          "itm_hunting_crossbow (Hunting Crossbow)",
+          "itm_dagger (Dagger)",
+          "itm_club (Club)",
+          "itm_voulge (Voulge)"
+        ],
+        "rp_items": [
+          "itm_rp_bolts (Laser Bolts)",
+          "itm_rp_drkmchfem_a (Dark Mech Heartless Female Head)",
+          "itm_rp_chain_boots (Chained Boots)",
+          "itm_rp_space_leather_fem (Space Leather Female Armor)",
+          "itm_rp_enviro_gloves (Space Man Gloves)",
+          "itm_rp_drkmch_fem_arm (Dark Mech Heartless Armor)"
+        ],
+        "total_items": 12
+      },
+      {
+        "id": "trp_sarranid_archer",
+        "name": "Dark Mech Tormentor",
+        "flags": 82837506,
+        "flags_hex": "0x4f00002",
+        "skin_id": 2,
+        "upg1": "trp_sarranid_master_archer",
+        "upg2": null,
+        "first_6_items": [
+          "itm_rp_bolts (Laser Bolts)",
+          "itm_crossbow (Crossbow)",
+          "itm_light_crossbow (Light Crossbow)",
+          "itm_fighting_pick (Fighting Pick)",
+          "itm_dagger (Dagger)",
+          "itm_sword_medieval_a (Sword)"
+        ],
+        "rp_items": [
+          "itm_rp_bolts (Laser Bolts)",
+          "itm_rp_drkmchfem_a (Dark Mech Heartless Female Head)",
+          "itm_rp_chain_boots (Chained Boots)",
+          "itm_rp_drk_mech_mouth (Dark Mech Headpiece)",
+          "itm_rp_drkmchfem_a (Dark Mech Heartless Female Head)",
+          "itm_rp_shadboots (Shadow Mech Boots)",
+          "itm_rp_space_leather_fem (Space Leather Female Armor)",
+          "itm_rp_enviro_gloves (Space Man Gloves)",
+          "itm_rp_drkmch_fem_arm (Dark Mech Heartless Armor)",
+          "itm_rp_drkmchfem_a (Dark Mech Heartless Female Head)"
+        ],
+        "total_items": 17
+      },
+      {
+        "id": "trp_sarranid_master_archer",
+        "name": "Dark Mech Heartless",
+        "flags": 82838530,
+        "flags_hex": "0x4f00402",
+        "skin_id": 2,
+        "upg1": null,
+        "upg2": null,
+        "first_6_items": [
+          "itm_rp_bolts (Laser Bolts)",
+          "itm_rp_arrows (Laser Arrows)",
+          "itm_crossbow (Crossbow)",
+          "itm_crossbow (Crossbow)",
+          "itm_heavy_crossbow (Heavy Crossbow)",
+          "itm_sword_medieval_b_small (Short Sword)"
+        ],
+        "rp_items": [
+          "itm_rp_bolts (Laser Bolts)",
+          "itm_rp_arrows (Laser Arrows)",
+          "itm_rp_drkmchfem_a (Dark Mech Heartless Female Head)",
+          "itm_rp_chain_boots (Chained Boots)",
+          "itm_rp_black_greaves (Black Greaves)",
+          "itm_rp_drk_mech_mouth (Dark Mech Headpiece)",
+          "itm_rp_drkmchfem_a (Dark Mech Heartless Female Head)",
+          "itm_rp_shadboots (Shadow Mech Boots)",
+          "itm_rp_space_leather_fem (Space Leather Female Armor)",
+          "itm_rp_dagsord (Ceremonial Dagger)",
+          "itm_rp_enviro_gloves (Space Man Gloves)",
+          "itm_rp_drkmch_fem_arm (Dark Mech Heartless Armor)",
+          "itm_rp_drkmch_fem_plate_armor (Dark Mech Female Plate Armor)",
+          "itm_rp_drkmch_exohed (Dark Mech Exomorph Head)",
+          "itm_rp_drkmchfem_a (Dark Mech Heartless Female Head)"
+        ],
+        "total_items": 22
+      },
+      {
+        "id": "trp_sarranid_horseman",
+        "name": "Dark Mech Chaos Mounted",
+        "flags": 57672706,
+        "flags_hex": "0x3700402",
+        "skin_id": 2,
+        "upg1": "trp_sarranid_mamluke",
+        "upg2": null,
+        "first_6_items": [
+          "itm_lance (Lance)",
+          "itm_fighting_pick (Fighting Pick)",
+          "itm_bastard_sword_a (Bastard Sword)",
+          "itm_sword_medieval_b (Sword)",
+          "itm_rp_sword_medieval_c_small (Short Dueling Rapier)",
+          "itm_tab_shield_heater_cav_a (Horseman's Heater Shield)"
+        ],
+        "rp_items": [
+          "itm_rp_sword_medieval_c_small (Short Dueling Rapier)",
+          "itm_rp_black_greaves (Black Greaves)",
+          "itm_rp_black_armor (Black Armor)",
+          "itm_rp_shad_arm (Shadow Mech Armour)",
+          "itm_rp_shadohelm (Shadow Mech Helmet)",
+          "itm_rp_shadboots (Shadow Mech Boots)",
+          "itm_rp_gas_mask (Gas Mask)",
+          "itm_rp_drkmch_exohed (Dark Mech Exomorph Head)",
+          "itm_rp_drkmch_charger (Dark Mech Charger)"
+        ],
+        "total_items": 14
+      },
+      {
+        "id": "trp_sarranid_mamluke",
+        "name": "Dark Mech Destructor",
+        "flags": 66061314,
+        "flags_hex": "0x3f00402",
+        "skin_id": 2,
+        "upg1": null,
+        "upg2": null,
+        "first_6_items": [
+          "itm_heavy_lance (Heavy Lance)",
+          "itm_bastard_sword_b (Heavy Bastard Sword)",
+          "itm_morningstar (Morningstar)",
+          "itm_rp_sword_medieval_c (Dueling Rapier)",
+          "itm_tab_shield_heater_cav_b (Knightly Heater Shield)",
+          "itm_coat_of_plates (Coat of Plates)"
+        ],
+        "rp_items": [
+          "itm_rp_sword_medieval_c (Dueling Rapier)",
+          "itm_rp_black_greaves (Black Greaves)",
+          "itm_rp_black_armor (Black Armor)",
+          "itm_rp_dark_mech_noble (Dark Mech Noble)",
+          "itm_rp_shadohelm (Shadow Mech Helmet)",
+          "itm_rp_shadboots (Shadow Mech Boots)",
+          "itm_rp_shad_arm (Shadow Mech Armour)",
+          "itm_rp_gas_mask (Gas Mask)",
+          "itm_rp_drkmch_exohed (Dark Mech Exomorph Head)",
+          "itm_rp_drkmch_charger (Dark Mech Charger)"
+        ],
+        "total_items": 17
+      },
+      {
+        "id": "trp_sarranid_messenger",
+        "name": "Dark Mech Messenger",
+        "flags": 95421442,
+        "flags_hex": "0x5b00402",
+        "skin_id": 2,
+        "upg1": null,
+        "upg2": null,
+        "first_6_items": [
+          "itm_sword_medieval_a (Sword)",
+          "itm_leather_jerkin (Leather Jerkin)",
+          "itm_leather_boots (Leather Boots)",
+          "itm_courser (Courser)",
+          "itm_leather_gloves (Leather Gloves)",
+          "itm_light_crossbow (Light Crossbow)"
+        ],
+        "rp_items": [
+          "itm_rp_bolts (Laser Bolts)"
+        ],
+        "total_items": 7
+      },
+      {
+        "id": "trp_sarranid_deserter",
+        "name": "Dark Mech Deserter",
+        "flags": 70254594,
+        "flags_hex": "0x4300002",
+        "skin_id": 2,
+        "upg1": null,
+        "upg2": null,
+        "first_6_items": [
+          "itm_rp_bolts (Laser Bolts)",
+          "itm_light_crossbow (Light Crossbow)",
+          "itm_hunting_crossbow (Hunting Crossbow)",
+          "itm_dagger (Dagger)",
+          "itm_club (Club)",
+          "itm_voulge (Voulge)"
+        ],
+        "rp_items": [
+          "itm_rp_bolts (Laser Bolts)"
+        ],
+        "total_items": 13
+      },
+      {
+        "id": "trp_sarranid_prison_guard",
+        "name": "Prison Guard",
+        "flags": 40894466,
+        "flags_hex": "0x2700002",
+        "skin_id": 2,
+        "upg1": null,
+        "upg2": null,
+        "first_6_items": [
+          "itm_awlpike (Awlpike)",
+          "itm_pike (Pike)",
+          "itm_great_sword (Great Sword)",
+          "itm_morningstar (Morningstar)",
+          "itm_sword_medieval_b (Sword)",
+          "itm_tab_shield_heater_c (Heater Shield)"
+        ],
+        "rp_items": [],
+        "total_items": 15
+      },
+      {
+        "id": "trp_sarranid_castle_guard",
+        "name": "Castle Guard",
+        "flags": 40894466,
+        "flags_hex": "0x2700002",
+        "skin_id": 2,
+        "upg1": null,
+        "upg2": null,
+        "first_6_items": [
+          "itm_awlpike (Awlpike)",
+          "itm_pike (Pike)",
+          "itm_great_sword (Great Sword)",
+          "itm_morningstar (Morningstar)",
+          "itm_sword_medieval_b (Sword)",
+          "itm_tab_shield_heater_c (Heater Shield)"
+        ],
+        "rp_items": [],
+        "total_items": 16
+      },
+      {
+        "id": "trp_kingdom_6_lord",
+        "name": "Dark Mech Overlord Hakim",
+        "flags": 16,
+        "flags_hex": "0x10",
+        "skin_id": 0,
+        "upg1": null,
+        "upg2": null,
+        "first_6_items": [
+          "itm_charger (Charger)",
+          "itm_rich_outfit (Rich Outfit)",
+          "itm_blue_hose (Blue Hose)",
+          "itm_iron_greaves (Iron Greaves)",
+          "itm_gauntlets (Gauntlets)",
+          "itm_bastard_sword_b (Heavy Bastard Sword)"
+        ],
+        "rp_items": [
+          "itm_rp_dark_mech_noble (Dark Mech Noble)",
+          "itm_rp_razor_pistol (The Razor Pistol)",
+          "itm_rp_cartridges (Laser Gun Cartridges)"
+        ],
+        "total_items": 10
+      }
+    ],
+    "other_k6_sarranid_troops_count": 62,
+    "other_k6_sarranid_troops_sample": [
+      {
+        "id": "trp_sarranid_townsman",
+        "name": "Townsman",
+        "skin_id": 0,
+        "first_4_items": [
+          "itm_sarranid_felt_hat (Sarranid Felt Hat)",
+          "itm_turban (Turban)",
+          "itm_wrapping_boots (Wrapping Boots)",
+          "itm_sarranid_boots_a (Sarranid Shoes)"
+        ]
+      },
+      {
+        "id": "trp_sarranid_townswoman",
+        "name": "Townswoman",
+        "skin_id": 1,
+        "first_4_items": [
+          "itm_sarranid_common_dress (Sarranid Dress)",
+          "itm_sarranid_common_dress_b (Sarranid Dress)",
+          "itm_woolen_hose (Woolen Hose)",
+          "itm_sarranid_boots_a (Sarranid Shoes)"
+        ]
+      },
+      {
+        "id": "trp_knight_6_1",
+        "name": "Lord Malus",
+        "skin_id": 0,
+        "first_4_items": [
+          "itm_courtly_outfit (Courtly Outfit)",
+          "itm_splinted_greaves (Splinted Greaves)",
+          "itm_rp_great_helmet (Holy Droid Head)",
+          "itm_rp_sword_medieval_c (Dueling Rapier)"
+        ]
+      },
+      {
+        "id": "trp_knight_6_2",
+        "name": "Lord Leech",
+        "skin_id": 0,
+        "first_4_items": [
+          "itm_gambeson (Gambeson)",
+          "itm_blue_hose (Blue Hose)",
+          "itm_mail_boots (Mail Boots)",
+          "itm_nasal_helmet (Nasal Helmet)"
+        ]
+      },
+      {
+        "id": "trp_knight_6_3",
+        "name": "Lord Grim Shade",
+        "skin_id": 0,
+        "first_4_items": [
+          "itm_mail_hauberk (Mail Hauberk)",
+          "itm_mail_chausses (Mail Chausses)",
+          "itm_gauntlets (Gauntlets)",
+          "itm_rp_sword_two_handed_b (Two Handed Sword)"
+        ]
+      },
+      {
+        "id": "trp_knight_6_4",
+        "name": "Lord Dreath",
+        "skin_id": 0,
+        "first_4_items": [
+          "itm_gauntlets (Gauntlets)",
+          "itm_bastard_sword_a (Bastard Sword)",
+          "itm_tab_shield_heater_cav_b (Knightly Heater Shield)",
+          "itm_rp_shadboots (Shadow Mech Boots)"
+        ]
+      },
+      {
+        "id": "trp_knight_6_5",
+        "name": "Lord Murdron",
+        "skin_id": 0,
+        "first_4_items": [
+          "itm_gauntlets (Gauntlets)",
+          "itm_bastard_sword_b (Heavy Bastard Sword)",
+          "itm_rp_sword_two_handed_a (Great Sword)",
+          "itm_tab_shield_heater_d (Heavy Heater Shield)"
+        ]
+      },
+      {
+        "id": "trp_knight_6_6",
+        "name": "Lord Mandrake",
+        "skin_id": 0,
+        "first_4_items": [
+          "itm_mail_boots (Mail Boots)",
+          "itm_gauntlets (Gauntlets)",
+          "itm_tab_shield_heater_c (Heater Shield)",
+          "itm_rp_drkmchfem_a (Dark Mech Heartless Female Head)"
+        ]
+      },
+      {
+        "id": "trp_knight_6_7",
+        "name": "Lord Glutton",
+        "skin_id": 0,
+        "first_4_items": [
+          "itm_splinted_greaves (Splinted Greaves)",
+          "itm_gauntlets (Gauntlets)",
+          "itm_rp_lord_glutton_bd (Lord Glutton Body)",
+          "itm_rp_lrd_glutton_hd (Lord Glutton Head)"
+        ]
+      },
+      {
+        "id": "trp_knight_6_8",
+        "name": "Lord Meltron",
+        "skin_id": 0,
+        "first_4_items": [
+          "itm_short_tunic (Red Tunic)",
+          "itm_bastard_sword_a (Bastard Sword)",
+          "itm_rp_drk_mech_mouth (Dark Mech Headpiece)",
+          "itm_rp_dark_mech_noble (Dark Mech Noble)"
+        ]
+      },
+      {
+        "id": "trp_knight_6_9",
+        "name": "Emir Lakhem",
+        "skin_id": 0,
+        "first_4_items": [
+          "itm_rp_hunter (Hunter)",
+          "itm_gauntlets (Gauntlets)",
+          "itm_sword_viking_3 (Nordic War Sword)",
+          "itm_rp_sword_two_handed_a (Great Sword)"
+        ]
+      },
+      {
+        "id": "trp_knight_6_10",
+        "name": "Emir Ghulassen",
+        "skin_id": 0,
+        "first_4_items": [
+          "itm_rp_hunter (Hunter)",
+          "itm_tabard (Tabard)",
+          "itm_leather_boots (Leather Boots)",
+          "itm_gauntlets (Gauntlets)"
+        ]
+      },
+      {
+        "id": "trp_knight_6_11",
+        "name": "Emir Azadun",
+        "skin_id": 0,
+        "first_4_items": [
+          "itm_rp_saddle_horse (Saddle Horse)",
+          "itm_courtly_outfit (Courtly Outfit)",
+          "itm_gauntlets (Gauntlets)",
+          "itm_rp_sword_medieval_c (Dueling Rapier)"
+        ]
+      },
+      {
+        "id": "trp_knight_6_12",
+        "name": "Emir Quryas",
+        "skin_id": 0,
+        "first_4_items": [
+          "itm_rp_steppe_horse (Steppe Horse)",
+          "itm_gambeson (Gambeson)",
+          "itm_blue_hose (Blue Hose)",
+          "itm_fighting_pick (Fighting Pick)"
+        ]
+      },
+      {
+        "id": "trp_knight_6_13",
+        "name": "Lord Methane",
+        "skin_id": 0,
+        "first_4_items": [
+          "itm_courser (Courser)",
+          "itm_rp_sword_two_handed_a (Great Sword)",
+          "itm_tab_shield_heater_cav_a (Horseman's Heater Shield)",
+          "itm_rp_drk_mech_mouth (Dark Mech Headpiece)"
+        ]
+      },
+      {
+        "id": "trp_knight_6_14",
+        "name": "Emir Hiwan",
+        "skin_id": 0,
+        "first_4_items": [
+          "itm_courser (Courser)",
+          "itm_gauntlets (Gauntlets)",
+          "itm_bastard_sword_a (Bastard Sword)",
+          "itm_tab_shield_heater_cav_b (Knightly Heater Shield)"
+        ]
+      },
+      {
+        "id": "trp_knight_6_15",
+        "name": "Emir Muhnir",
+        "skin_id": 0,
+        "first_4_items": [
+          "itm_warhorse (War Horse)",
+          "itm_nobleman_outfit (Nobleman Outfit)",
+          "itm_bastard_sword_b (Heavy Bastard Sword)",
+          "itm_tab_shield_heater_d (Heavy Heater Shield)"
+        ]
+      },
+      {
+        "id": "trp_knight_6_16",
+        "name": "Emir Ayyam",
+        "skin_id": 0,
+        "first_4_items": [
+          "itm_rp_saddle_horse (Saddle Horse)",
+          "itm_gauntlets (Gauntlets)",
+          "itm_fighting_pick (Fighting Pick)",
+          "itm_rp_sword_two_handed_a (Great Sword)"
+        ]
+      },
+      {
+        "id": "trp_knight_6_17",
+        "name": "Emir Raddoun",
+        "skin_id": 0,
+        "first_4_items": [
+          "itm_rp_saddle_horse (Saddle Horse)",
+          "itm_gauntlets (Gauntlets)",
+          "itm_rp_sword_medieval_c (Dueling Rapier)",
+          "itm_rp_sword_two_handed_a (Great Sword)"
+        ]
+      },
+      {
+        "id": "trp_knight_6_18",
+        "name": "Emir Tilimsan",
+        "skin_id": 0,
+        "first_4_items": [
+          "itm_rp_saddle_horse (Saddle Horse)",
+          "itm_short_tunic (Red Tunic)",
+          "itm_mail_chausses (Mail Chausses)",
+          "itm_gauntlets (Gauntlets)"
+        ]
+      },
+      {
+        "id": "trp_knight_6_19",
+        "name": "Emir Dhashwal",
+        "skin_id": 0,
+        "first_4_items": [
+          "itm_rp_hunter (Hunter)",
+          "itm_gauntlets (Gauntlets)",
+          "itm_rp_sword_medieval_c (Dueling Rapier)",
+          "itm_tab_shield_heater_d (Heavy Heater Shield)"
+        ]
+      },
+      {
+        "id": "trp_knight_6_20",
+        "name": "Emir Biliya",
+        "skin_id": 0,
+        "first_4_items": [
+          "itm_rp_hunter (Hunter)",
+          "itm_gauntlets (Gauntlets)",
+          "itm_bastard_sword_b (Heavy Bastard Sword)",
+          "itm_rp_sword_two_handed_b (Two Handed Sword)"
+        ]
+      },
+      {
+        "id": "trp_kingdom_6_pretender",
+        "name": "Arwa the Pearled One",
+        "skin_id": 1,
+        "first_4_items": [
+          "itm_arabian_horse_b (Sarranid Horse)",
+          "itm_sarranid_mail_shirt (Sarranid Mail Shirt)",
+          "itm_sarranid_boots_c (Plated Boots)",
+          "itm_sarranid_cavalry_sword (Sarranid Cavalry Sword)"
+        ]
+      },
+      {
+        "id": "trp_kingdom_6_lady_1",
+        "name": "Lady Rayma",
+        "skin_id": 1,
+        "first_4_items": [
+          "itm_sarranid_lady_dress (Sarranid Lady Dress)",
+          "itm_sarranid_head_cloth (Lady Head Cloth)",
+          "itm_leather_boots (Leather Boots)"
+        ]
+      },
+      {
+        "id": "trp_kingdom_6_lady_2",
+        "name": "Lady Thanaikha",
+        "skin_id": 1,
+        "first_4_items": [
+          "itm_sarranid_lady_dress_b (Sarranid Lady Dress)",
+          "itm_leather_boots (Leather Boots)"
+        ]
+      }
+    ],
+    "rp_swadian_source_troops": [
+      {
+        "id": "trp_swadian_recruit",
+        "name": "Dark Mech Enslaved",
+        "skin_id": 0,
+        "first_6_items": [
+          "itm_scythe (Scythe)",
+          "itm_hatchet (Hatchet)",
+          "itm_pickaxe (Pickaxe)",
+          "itm_club (Club)",
+          "itm_stones (Stones)",
+          "itm_tab_shield_heater_a (Old Heater Shield)"
+        ]
+      },
+      {
+        "id": "trp_swadian_militia",
+        "name": "Dark Mech Pathetic Worm",
+        "skin_id": 0,
+        "first_6_items": [
+          "itm_bolts (Laser Bolts)",
+          "itm_spiked_club (Spiked Club)",
+          "itm_fighting_pick (Fighting Pick)",
+          "itm_boar_spear (Boar Spear)",
+          "itm_hunting_crossbow (Hunting Crossbow)",
+          "itm_tab_shield_heater_a (Old Heater Shield)"
+        ]
+      },
+      {
+        "id": "trp_swadian_footman",
+        "name": "Dark Mech Deviant",
+        "skin_id": 0,
+        "first_6_items": [
+          "itm_spear (Spear)",
+          "itm_fighting_pick (Fighting Pick)",
+          "itm_sword_medieval_b_small (Short Sword)",
+          "itm_sword_medieval_a (Sword)",
+          "itm_tab_shield_heater_b (Plain Heater Shield)",
+          "itm_chain_boots (Chained Boots)"
+        ]
+      },
+      {
+        "id": "trp_swadian_infantry",
+        "name": "Dark Mech Heretic",
+        "skin_id": 0,
+        "first_6_items": [
+          "itm_pike (Pike)",
+          "itm_fighting_pick (Fighting Pick)",
+          "itm_bastard_sword_a (Bastard Sword)",
+          "itm_sword_medieval_a (Sword)",
+          "itm_sword_medieval_b_small (Short Sword)",
+          "itm_tab_shield_heater_c (Heater Shield)"
+        ]
+      },
+      {
+        "id": "trp_swadian_sergeant",
+        "name": "Dark Mech Damnation",
+        "skin_id": 0,
+        "first_6_items": [
+          "itm_awlpike (Awlpike)",
+          "itm_bastard_sword_b (Heavy Bastard Sword)",
+          "itm_morningstar (Morningstar)",
+          "itm_sword_medieval_c (Dueling Rapier)",
+          "itm_tab_shield_heater_d (Heavy Heater Shield)",
+          "itm_coat_of_plates (Coat of Plates)"
+        ]
+      },
+      {
+        "id": "trp_swadian_skirmisher",
+        "name": "Dark Mech Inflictor",
+        "skin_id": 1,
+        "first_6_items": [
+          "itm_bolts (Laser Bolts)",
+          "itm_light_crossbow (Light Crossbow)",
+          "itm_hunting_crossbow (Hunting Crossbow)",
+          "itm_dagger (Dagger)",
+          "itm_club (Club)",
+          "itm_voulge (Voulge)"
+        ]
+      },
+      {
+        "id": "trp_swadian_crossbowman",
+        "name": "Dark Mech Tormentor",
+        "skin_id": 1,
+        "first_6_items": [
+          "itm_bolts (Laser Bolts)",
+          "itm_crossbow (Crossbow)",
+          "itm_light_crossbow (Light Crossbow)",
+          "itm_fighting_pick (Fighting Pick)",
+          "itm_dagger (Dagger)",
+          "itm_sword_medieval_a (Sword)"
+        ]
+      },
+      {
+        "id": "trp_swadian_sharpshooter",
+        "name": "Dark Mech Heartless",
+        "skin_id": 1,
+        "first_6_items": [
+          "itm_bolts (Laser Bolts)",
+          "itm_arrows (Laser Arrows)",
+          "itm_crossbow (Crossbow)",
+          "itm_crossbow (Crossbow)",
+          "itm_heavy_crossbow (Heavy Crossbow)",
+          "itm_sword_medieval_b_small (Short Sword)"
+        ]
+      },
+      {
+        "id": "trp_swadian_man_at_arms",
+        "name": "Dark Mech Chaos Mounted",
+        "skin_id": 0,
+        "first_6_items": [
+          "itm_lance (Lance)",
+          "itm_fighting_pick (Fighting Pick)",
+          "itm_bastard_sword_a (Bastard Sword)",
+          "itm_sword_medieval_b (Sword)",
+          "itm_sword_medieval_c_small (Short Dueling Rapier)",
+          "itm_tab_shield_heater_cav_a (Horseman's Heater Shield)"
+        ]
+      },
+      {
+        "id": "trp_swadian_knight",
+        "name": "Dark Mech Destructor",
+        "skin_id": 0,
+        "first_6_items": [
+          "itm_heavy_lance (Heavy Lance)",
+          "itm_bastard_sword_b (Heavy Bastard Sword)",
+          "itm_morningstar (Morningstar)",
+          "itm_sword_medieval_c (Dueling Rapier)",
+          "itm_tab_shield_heater_cav_b (Knightly Heater Shield)",
+          "itm_coat_of_plates (Coat of Plates)"
+        ]
+      },
+      {
+        "id": "trp_swadian_messenger",
+        "name": "Dark Mech Messenger",
+        "skin_id": 0,
+        "first_6_items": [
+          "itm_sword_medieval_a (Sword)",
+          "itm_leather_jerkin (Leather Jerkin)",
+          "itm_leather_boots (Leather Boots)",
+          "itm_courser (Courser)",
+          "itm_leather_gloves (Leather Gloves)",
+          "itm_light_crossbow (Light Crossbow)"
+        ]
+      },
+      {
+        "id": "trp_swadian_deserter",
+        "name": "Dark Mech Deserter",
+        "skin_id": 0,
+        "first_6_items": [
+          "itm_bolts (Laser Bolts)",
+          "itm_light_crossbow (Light Crossbow)",
+          "itm_hunting_crossbow (Hunting Crossbow)",
+          "itm_dagger (Dagger)",
+          "itm_club (Club)",
+          "itm_voulge (Voulge)"
+        ]
+      },
+      {
+        "id": "trp_swadian_prison_guard",
+        "name": "Prison Guard",
+        "skin_id": 0,
+        "first_6_items": [
+          "itm_awlpike (Awlpike)",
+          "itm_pike (Pike)",
+          "itm_great_sword (Great Sword)",
+          "itm_morningstar (Morningstar)",
+          "itm_sword_medieval_b (Sword)",
+          "itm_tab_shield_heater_c (Heater Shield)"
+        ]
+      },
+      {
+        "id": "trp_swadian_castle_guard",
+        "name": "Castle Guard",
+        "skin_id": 0,
+        "first_6_items": [
+          "itm_awlpike (Awlpike)",
+          "itm_pike (Pike)",
+          "itm_great_sword (Great Sword)",
+          "itm_morningstar (Morningstar)",
+          "itm_sword_medieval_b (Sword)",
+          "itm_tab_shield_heater_c (Heater Shield)"
+        ]
+      },
+      {
+        "id": "trp_kingdom_1_lord",
+        "name": "Overlord Harlaus",
+        "skin_id": 0,
+        "first_6_items": [
+          "itm_charger (Charger)",
+          "itm_rich_outfit (Rich Outfit)",
+          "itm_blue_hose (Blue Hose)",
+          "itm_iron_greaves (Iron Greaves)",
+          "itm_gauntlets (Gauntlets)",
+          "itm_bastard_sword_b (Heavy Bastard Sword)"
+        ]
+      }
+    ],
+    "all_face_head_textures_inventory": {
+      "cda": [
+        "manface_1_aged.dds",
+        "manface_2_aged.dds",
+        "manface_3_aged.dds",
+        "manface_4_aged.dds",
+        "manface_5_aged.dds",
+        "manface_6_aged.dds",
+        "manface_7.dds",
+        "manface_7_aged.dds",
+        "manface_african.dds",
+        "manface_african_old.dds",
+        "manface_midage.dds",
+        "manface_midage_2.dds",
+        "manface_old.dds",
+        "manface_old_2.dds",
+        "manface_rugged.dds",
+        "manface_young.dds",
+        "manface_young_2.dds",
+        "manface_young_3.dds",
+        "manface_young_4.dds",
+        "severed_head.dds",
+        "womanface_1_aged.dds",
+        "womanface_2_aged.dds",
+        "womanface_3_aged.dds",
+        "womanface_4_aged.dds",
+        "womanface_a.dds",
+        "womanface_african.dds",
+        "womanface_african_aged.dds",
+        "womanface_b.dds",
+        "womanface_brown.dds",
+        "womanface_young.dds"
+      ],
+      "dd": [
+        "manface_1_aged.dds",
+        "manface_2_aged.dds",
+        "manface_3_aged.dds",
+        "manface_4_aged.dds",
+        "manface_5_aged.dds",
+        "manface_6_aged.dds",
+        "manface_7.dds",
+        "manface_7_aged.dds",
+        "manface_african.dds",
+        "manface_african_old.dds",
+        "manface_midage.dds",
+        "manface_midage_2.dds",
+        "manface_old.dds",
+        "manface_old_2.dds",
+        "manface_rugged.dds",
+        "manface_young.dds",
+        "manface_young_2.dds",
+        "manface_young_3.dds",
+        "manface_young_4.dds",
+        "womanface_1_aged.dds",
+        "womanface_2_aged.dds",
+        "womanface_3_aged.dds",
+        "womanface_4_aged.dds",
+        "womanface_a.dds",
+        "womanface_african.dds",
+        "womanface_african_aged.dds",
+        "womanface_b.dds",
+        "womanface_brown.dds",
+        "womanface_young.dds"
+      ],
+      "rp": [
+        "alien_man_face_one.dds",
+        "fat_lord_head.dds",
+        "fly_head.dds",
+        "gorilla_head.dds",
+        "manface_1_aged.dds",
+        "manface_2_aged.dds",
+        "manface_3_aged.dds",
+        "manface_4_aged.dds",
+        "manface_5_aged.dds",
+        "manface_midage_2.dds",
+        "manface_young.dds",
+        "manface_young_2.dds",
+        "manface_young_3.dds",
+        "mushroom_head.dds",
+        "mushroom_head_green.dds",
+        "mushroom_head_red.dds",
+        "pug_face.dds",
+        "spider_head.dds",
+        "steam_punk_robot_female_head.dds",
+        "undead_horse.dds",
+        "warrior_head.dds",
+        "warrior_head_three.dds",
+        "warrior_head_two.dds",
+        "womanface_2_aged.dds",
+        "womanface_3_aged.dds",
+        "womanface_a.dds",
+        "womanface_african.dds",
+        "womanface_african_old.dds",
+        "womanface_b.dds"
+      ],
+      "merged_rp_manface": [
+        "rp_manface_1_aged.dds",
+        "rp_manface_2_aged.dds",
+        "rp_manface_3_aged.dds",
+        "rp_manface_4_aged.dds",
+        "rp_manface_5_aged.dds",
+        "rp_manface_midage_2.dds",
+        "rp_manface_young.dds",
+        "rp_manface_young_2.dds",
+        "rp_manface_young_3.dds"
+      ]
+    },
+    "skin_face_textures_sha256_comparison": [
+      {
+        "filename": "manface_1_aged.dds",
+        "cda_sha": "89bcd773e745de8c",
+        "dd_sha": "89bcd773e745de8c",
+        "rp_sha": "acb4f0324db701da",
+        "native_sha": "6e82063cb9bbf916",
+        "dd_eq_cda": true,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "rp_eq_native": false
+      },
+      {
+        "filename": "manface_2_aged.dds",
+        "cda_sha": "fbaad49f2abf2f7d",
+        "dd_sha": "fbaad49f2abf2f7d",
+        "rp_sha": "1dcedfa8463d5fa0",
+        "native_sha": "032535eae969415e",
+        "dd_eq_cda": true,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "rp_eq_native": false
+      },
+      {
+        "filename": "manface_3_aged.dds",
+        "cda_sha": "594c7fd37ba1ef6b",
+        "dd_sha": "594c7fd37ba1ef6b",
+        "rp_sha": "3f51cfe827ad8e8a",
+        "native_sha": "f9e29e46c3b07f91",
+        "dd_eq_cda": true,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "rp_eq_native": false
+      },
+      {
+        "filename": "manface_4_aged.dds",
+        "cda_sha": "a0a741d187b8d364",
+        "dd_sha": "a0a741d187b8d364",
+        "rp_sha": "b40025a11e0722b0",
+        "native_sha": "679eb896268accec",
+        "dd_eq_cda": true,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "rp_eq_native": false
+      },
+      {
+        "filename": "manface_5_aged.dds",
+        "cda_sha": "74032604b1efcdfd",
+        "dd_sha": "74032604b1efcdfd",
+        "rp_sha": "4d373b8580500219",
+        "native_sha": "013fa15ec53bfa47",
+        "dd_eq_cda": true,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "rp_eq_native": false
+      },
+      {
+        "filename": "manface_6_aged.dds",
+        "cda_sha": "d5dcc8d0210b35ce",
+        "dd_sha": "d5dcc8d0210b35ce",
+        "rp_sha": null,
+        "native_sha": "e79bd938aa74df38",
+        "dd_eq_cda": true,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "rp_eq_native": false
+      },
+      {
+        "filename": "manface_7.dds",
+        "cda_sha": "4356396c1905f060",
+        "dd_sha": "4356396c1905f060",
+        "rp_sha": null,
+        "native_sha": "b0d7b2771b20fd03",
+        "dd_eq_cda": true,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "rp_eq_native": false
+      },
+      {
+        "filename": "manface_7_aged.dds",
+        "cda_sha": "4a31d3aeb10bbb42",
+        "dd_sha": "4a31d3aeb10bbb42",
+        "rp_sha": null,
+        "native_sha": "29254c2e093bb1f8",
+        "dd_eq_cda": true,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "rp_eq_native": false
+      },
+      {
+        "filename": "manface_african.dds",
+        "cda_sha": "fd14536446017395",
+        "dd_sha": "fd14536446017395",
+        "rp_sha": null,
+        "native_sha": "ef9ff5ad300396bb",
+        "dd_eq_cda": true,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "rp_eq_native": false
+      },
+      {
+        "filename": "manface_african_old.dds",
+        "cda_sha": "2581b46127e0e1bf",
+        "dd_sha": "2581b46127e0e1bf",
+        "rp_sha": null,
+        "native_sha": "25c084e943927562",
+        "dd_eq_cda": true,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "rp_eq_native": false
+      },
+      {
+        "filename": "manface_midage.dds",
+        "cda_sha": "87bfac36c92f10db",
+        "dd_sha": "87bfac36c92f10db",
+        "rp_sha": null,
+        "native_sha": "4b3373c9311c7328",
+        "dd_eq_cda": true,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "rp_eq_native": false
+      },
+      {
+        "filename": "manface_midage_2.dds",
+        "cda_sha": "1fd07f626224f445",
+        "dd_sha": "1fd07f626224f445",
+        "rp_sha": "443adc97bac7b5d4",
+        "native_sha": "f9c0a416e1240523",
+        "dd_eq_cda": true,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "rp_eq_native": false
+      },
+      {
+        "filename": "manface_old.dds",
+        "cda_sha": "e279e2981f074430",
+        "dd_sha": "e279e2981f074430",
+        "rp_sha": null,
+        "native_sha": null,
+        "dd_eq_cda": true,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "rp_eq_native": false
+      },
+      {
+        "filename": "manface_old_2.dds",
+        "cda_sha": "a729beadea87dfa9",
+        "dd_sha": "a729beadea87dfa9",
+        "rp_sha": null,
+        "native_sha": null,
+        "dd_eq_cda": true,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "rp_eq_native": false
+      },
+      {
+        "filename": "manface_rugged.dds",
+        "cda_sha": "47adca36a349b970",
+        "dd_sha": "47adca36a349b970",
+        "rp_sha": null,
+        "native_sha": "68ab27382ddc518b",
+        "dd_eq_cda": true,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "rp_eq_native": false
+      },
+      {
+        "filename": "manface_young.dds",
+        "cda_sha": "e78c49c39c209083",
+        "dd_sha": "e78c49c39c209083",
+        "rp_sha": "a4d47bbaf474aeab",
+        "native_sha": "fdc6a91a7a24f692",
+        "dd_eq_cda": true,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "rp_eq_native": false
+      },
+      {
+        "filename": "manface_young_2.dds",
+        "cda_sha": "96b81ad7ba04ab28",
+        "dd_sha": "96b81ad7ba04ab28",
+        "rp_sha": "41172ad1f04484cd",
+        "native_sha": "57c7114f828c047f",
+        "dd_eq_cda": true,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "rp_eq_native": false
+      },
+      {
+        "filename": "manface_young_3.dds",
+        "cda_sha": "13c9f5163de485ea",
+        "dd_sha": "13c9f5163de485ea",
+        "rp_sha": "97ecd8aa94bea920",
+        "native_sha": "8863eb069bf67f8f",
+        "dd_eq_cda": true,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "rp_eq_native": false
+      },
+      {
+        "filename": "manface_young_4.dds",
+        "cda_sha": "81869c0fb7149d55",
+        "dd_sha": "81869c0fb7149d55",
+        "rp_sha": null,
+        "native_sha": null,
+        "dd_eq_cda": true,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "rp_eq_native": false
+      },
+      {
+        "filename": "womanface_1_aged.dds",
+        "cda_sha": "df3efc067e513e8d",
+        "dd_sha": "df3efc067e513e8d",
+        "rp_sha": null,
+        "native_sha": "187a7e7495324708",
+        "dd_eq_cda": true,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "rp_eq_native": false
+      },
+      {
+        "filename": "womanface_2_aged.dds",
+        "cda_sha": "80d038631b529075",
+        "dd_sha": "80d038631b529075",
+        "rp_sha": "841a884507dcab10",
+        "native_sha": "1040d76ad97df8b0",
+        "dd_eq_cda": true,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "rp_eq_native": false
+      },
+      {
+        "filename": "womanface_3_aged.dds",
+        "cda_sha": "01c24845a8188d4b",
+        "dd_sha": "01c24845a8188d4b",
+        "rp_sha": "3e233de92a6324b1",
+        "native_sha": "d332f51adf61a46d",
+        "dd_eq_cda": true,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "rp_eq_native": false
+      },
+      {
+        "filename": "womanface_4_aged.dds",
+        "cda_sha": "4220dc718be10403",
+        "dd_sha": "4220dc718be10403",
+        "rp_sha": null,
+        "native_sha": "cdd2d0e6d38ea50d",
+        "dd_eq_cda": true,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "rp_eq_native": false
+      },
+      {
+        "filename": "womanface_a.dds",
+        "cda_sha": "f87b317a1bf5f084",
+        "dd_sha": "f87b317a1bf5f084",
+        "rp_sha": "2c1ae7abfe6fe07c",
+        "native_sha": "8275bceea7870916",
+        "dd_eq_cda": true,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "rp_eq_native": false
+      },
+      {
+        "filename": "womanface_african.dds",
+        "cda_sha": "9f4c92d78bd1cbb5",
+        "dd_sha": "9f4c92d78bd1cbb5",
+        "rp_sha": "5856e5711a9a56aa",
+        "native_sha": "72783b55820df27c",
+        "dd_eq_cda": true,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "rp_eq_native": false
+      },
+      {
+        "filename": "womanface_african_aged.dds",
+        "cda_sha": "9f4c92d78bd1cbb5",
+        "dd_sha": "1538ce996f765d42",
+        "rp_sha": null,
+        "native_sha": "49f855b831ebc256",
+        "dd_eq_cda": false,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "rp_eq_native": false
+      },
+      {
+        "filename": "womanface_african_old.dds",
+        "cda_sha": null,
+        "dd_sha": null,
+        "rp_sha": "30f3afdf7b941f0f",
+        "native_sha": null,
+        "dd_eq_cda": false,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "rp_eq_native": false
+      },
+      {
+        "filename": "womanface_b.dds",
+        "cda_sha": "7734ad46f356f11b",
+        "dd_sha": "7734ad46f356f11b",
+        "rp_sha": "bb7f4355f185ad42",
+        "native_sha": "89ffcae492aebd8b",
+        "dd_eq_cda": true,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "rp_eq_native": false
+      },
+      {
+        "filename": "womanface_brown.dds",
+        "cda_sha": "1a1e0fbaa3a306f8",
+        "dd_sha": "1a1e0fbaa3a306f8",
+        "rp_sha": null,
+        "native_sha": "f7d59bfad66b2f04",
+        "dd_eq_cda": true,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "rp_eq_native": false
+      },
+      {
+        "filename": "womanface_young.dds",
+        "cda_sha": "f2c845254ffb37cb",
+        "dd_sha": "f2c845254ffb37cb",
+        "rp_sha": null,
+        "native_sha": "c2facc7882d8ef2a",
+        "dd_eq_cda": true,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "rp_eq_native": false
+      }
+    ],
+    "dd_faces_differing_from_cda": [
+      {
+        "filename": "womanface_african_aged.dds",
+        "cda_sha": "9f4c92d78bd1cbb5",
+        "dd_sha": "1538ce996f765d42",
+        "rp_sha": null,
+        "native_sha": "49f855b831ebc256",
+        "dd_eq_cda": false,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "rp_eq_native": false
+      }
+    ],
+    "rp_faces_differing_from_cda": [
+      {
+        "filename": "manface_1_aged.dds",
+        "cda_sha": "89bcd773e745de8c",
+        "dd_sha": "89bcd773e745de8c",
+        "rp_sha": "acb4f0324db701da",
+        "native_sha": "6e82063cb9bbf916",
+        "dd_eq_cda": true,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "rp_eq_native": false
+      },
+      {
+        "filename": "manface_2_aged.dds",
+        "cda_sha": "fbaad49f2abf2f7d",
+        "dd_sha": "fbaad49f2abf2f7d",
+        "rp_sha": "1dcedfa8463d5fa0",
+        "native_sha": "032535eae969415e",
+        "dd_eq_cda": true,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "rp_eq_native": false
+      },
+      {
+        "filename": "manface_3_aged.dds",
+        "cda_sha": "594c7fd37ba1ef6b",
+        "dd_sha": "594c7fd37ba1ef6b",
+        "rp_sha": "3f51cfe827ad8e8a",
+        "native_sha": "f9e29e46c3b07f91",
+        "dd_eq_cda": true,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "rp_eq_native": false
+      },
+      {
+        "filename": "manface_4_aged.dds",
+        "cda_sha": "a0a741d187b8d364",
+        "dd_sha": "a0a741d187b8d364",
+        "rp_sha": "b40025a11e0722b0",
+        "native_sha": "679eb896268accec",
+        "dd_eq_cda": true,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "rp_eq_native": false
+      },
+      {
+        "filename": "manface_5_aged.dds",
+        "cda_sha": "74032604b1efcdfd",
+        "dd_sha": "74032604b1efcdfd",
+        "rp_sha": "4d373b8580500219",
+        "native_sha": "013fa15ec53bfa47",
+        "dd_eq_cda": true,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "rp_eq_native": false
+      },
+      {
+        "filename": "manface_midage_2.dds",
+        "cda_sha": "1fd07f626224f445",
+        "dd_sha": "1fd07f626224f445",
+        "rp_sha": "443adc97bac7b5d4",
+        "native_sha": "f9c0a416e1240523",
+        "dd_eq_cda": true,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "rp_eq_native": false
+      },
+      {
+        "filename": "manface_young.dds",
+        "cda_sha": "e78c49c39c209083",
+        "dd_sha": "e78c49c39c209083",
+        "rp_sha": "a4d47bbaf474aeab",
+        "native_sha": "fdc6a91a7a24f692",
+        "dd_eq_cda": true,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "rp_eq_native": false
+      },
+      {
+        "filename": "manface_young_2.dds",
+        "cda_sha": "96b81ad7ba04ab28",
+        "dd_sha": "96b81ad7ba04ab28",
+        "rp_sha": "41172ad1f04484cd",
+        "native_sha": "57c7114f828c047f",
+        "dd_eq_cda": true,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "rp_eq_native": false
+      },
+      {
+        "filename": "manface_young_3.dds",
+        "cda_sha": "13c9f5163de485ea",
+        "dd_sha": "13c9f5163de485ea",
+        "rp_sha": "97ecd8aa94bea920",
+        "native_sha": "8863eb069bf67f8f",
+        "dd_eq_cda": true,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "rp_eq_native": false
+      },
+      {
+        "filename": "womanface_2_aged.dds",
+        "cda_sha": "80d038631b529075",
+        "dd_sha": "80d038631b529075",
+        "rp_sha": "841a884507dcab10",
+        "native_sha": "1040d76ad97df8b0",
+        "dd_eq_cda": true,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "rp_eq_native": false
+      },
+      {
+        "filename": "womanface_3_aged.dds",
+        "cda_sha": "01c24845a8188d4b",
+        "dd_sha": "01c24845a8188d4b",
+        "rp_sha": "3e233de92a6324b1",
+        "native_sha": "d332f51adf61a46d",
+        "dd_eq_cda": true,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "rp_eq_native": false
+      },
+      {
+        "filename": "womanface_a.dds",
+        "cda_sha": "f87b317a1bf5f084",
+        "dd_sha": "f87b317a1bf5f084",
+        "rp_sha": "2c1ae7abfe6fe07c",
+        "native_sha": "8275bceea7870916",
+        "dd_eq_cda": true,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "rp_eq_native": false
+      },
+      {
+        "filename": "womanface_african.dds",
+        "cda_sha": "9f4c92d78bd1cbb5",
+        "dd_sha": "9f4c92d78bd1cbb5",
+        "rp_sha": "5856e5711a9a56aa",
+        "native_sha": "72783b55820df27c",
+        "dd_eq_cda": true,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "rp_eq_native": false
+      },
+      {
+        "filename": "womanface_african_old.dds",
+        "cda_sha": null,
+        "dd_sha": null,
+        "rp_sha": "30f3afdf7b941f0f",
+        "native_sha": null,
+        "dd_eq_cda": false,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "rp_eq_native": false
+      },
+      {
+        "filename": "womanface_b.dds",
+        "cda_sha": "7734ad46f356f11b",
+        "dd_sha": "7734ad46f356f11b",
+        "rp_sha": "bb7f4355f185ad42",
+        "native_sha": "89ffcae492aebd8b",
+        "dd_eq_cda": true,
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "rp_eq_native": false
+      }
+    ],
+    "rp_alien_skin2_bound_faces_check": [
+      {
+        "merged_rp_file": "rp_manface_1_aged.dds",
+        "orig_file": "manface_1_aged.dds",
+        "merged_rp_sha": "acb4f0324db701da",
+        "rp_src_sha": "acb4f0324db701da",
+        "cda_sha": "89bcd773e745de8c",
+        "dd_sha": "89bcd773e745de8c",
+        "native_sha": "6e82063cb9bbf916",
+        "matches_rp_src": true,
+        "identical_to_cda": false,
+        "identical_to_dd": false,
+        "identical_to_native": false
+      },
+      {
+        "merged_rp_file": "rp_manface_2_aged.dds",
+        "orig_file": "manface_2_aged.dds",
+        "merged_rp_sha": "1dcedfa8463d5fa0",
+        "rp_src_sha": "1dcedfa8463d5fa0",
+        "cda_sha": "fbaad49f2abf2f7d",
+        "dd_sha": "fbaad49f2abf2f7d",
+        "native_sha": "032535eae969415e",
+        "matches_rp_src": true,
+        "identical_to_cda": false,
+        "identical_to_dd": false,
+        "identical_to_native": false
+      },
+      {
+        "merged_rp_file": "rp_manface_3_aged.dds",
+        "orig_file": "manface_3_aged.dds",
+        "merged_rp_sha": "3f51cfe827ad8e8a",
+        "rp_src_sha": "3f51cfe827ad8e8a",
+        "cda_sha": "594c7fd37ba1ef6b",
+        "dd_sha": "594c7fd37ba1ef6b",
+        "native_sha": "f9e29e46c3b07f91",
+        "matches_rp_src": true,
+        "identical_to_cda": false,
+        "identical_to_dd": false,
+        "identical_to_native": false
+      },
+      {
+        "merged_rp_file": "rp_manface_4_aged.dds",
+        "orig_file": "manface_4_aged.dds",
+        "merged_rp_sha": "b40025a11e0722b0",
+        "rp_src_sha": "b40025a11e0722b0",
+        "cda_sha": "a0a741d187b8d364",
+        "dd_sha": "a0a741d187b8d364",
+        "native_sha": "679eb896268accec",
+        "matches_rp_src": true,
+        "identical_to_cda": false,
+        "identical_to_dd": false,
+        "identical_to_native": false
+      },
+      {
+        "merged_rp_file": "rp_manface_5_aged.dds",
+        "orig_file": "manface_5_aged.dds",
+        "merged_rp_sha": "4d373b8580500219",
+        "rp_src_sha": "4d373b8580500219",
+        "cda_sha": "74032604b1efcdfd",
+        "dd_sha": "74032604b1efcdfd",
+        "native_sha": "013fa15ec53bfa47",
+        "matches_rp_src": true,
+        "identical_to_cda": false,
+        "identical_to_dd": false,
+        "identical_to_native": false
+      },
+      {
+        "merged_rp_file": "rp_manface_midage_2.dds",
+        "orig_file": "manface_midage_2.dds",
+        "merged_rp_sha": "443adc97bac7b5d4",
+        "rp_src_sha": "443adc97bac7b5d4",
+        "cda_sha": "1fd07f626224f445",
+        "dd_sha": "1fd07f626224f445",
+        "native_sha": "f9c0a416e1240523",
+        "matches_rp_src": true,
+        "identical_to_cda": false,
+        "identical_to_dd": false,
+        "identical_to_native": false
+      },
+      {
+        "merged_rp_file": "rp_manface_young.dds",
+        "orig_file": "manface_young.dds",
+        "merged_rp_sha": "a4d47bbaf474aeab",
+        "rp_src_sha": "a4d47bbaf474aeab",
+        "cda_sha": "e78c49c39c209083",
+        "dd_sha": "e78c49c39c209083",
+        "native_sha": "fdc6a91a7a24f692",
+        "matches_rp_src": true,
+        "identical_to_cda": false,
+        "identical_to_dd": false,
+        "identical_to_native": false
+      },
+      {
+        "merged_rp_file": "rp_manface_young_2.dds",
+        "orig_file": "manface_young_2.dds",
+        "merged_rp_sha": "41172ad1f04484cd",
+        "rp_src_sha": "41172ad1f04484cd",
+        "cda_sha": "96b81ad7ba04ab28",
+        "dd_sha": "96b81ad7ba04ab28",
+        "native_sha": "57c7114f828c047f",
+        "matches_rp_src": true,
+        "identical_to_cda": false,
+        "identical_to_dd": false,
+        "identical_to_native": false
+      },
+      {
+        "merged_rp_file": "rp_manface_young_3.dds",
+        "orig_file": "manface_young_3.dds",
+        "merged_rp_sha": "97ecd8aa94bea920",
+        "rp_src_sha": "97ecd8aa94bea920",
+        "cda_sha": "13c9f5163de485ea",
+        "dd_sha": "13c9f5163de485ea",
+        "native_sha": "8863eb069bf67f8f",
+        "matches_rp_src": true,
+        "identical_to_cda": false,
+        "identical_to_dd": false,
+        "identical_to_native": false
+      }
+    ],
+    "brf_3d_head_face_meshes": {
+      "cda": [
+        {
+          "brf": "thieves.brf",
+          "mesh": "a_demon_head",
+          "mat": "cultist"
+        },
+        {
+          "brf": "thieves.brf",
+          "mesh": "can_skull_helm",
+          "mat": "objects"
+        },
+        {
+          "brf": "thieves.brf",
+          "mesh": "can_skull_hood",
+          "mat": "objects"
+        },
+        {
+          "brf": "thieves.brf",
+          "mesh": "can_skull_own",
+          "mat": "objects"
+        },
+        {
+          "brf": "thieves.brf",
+          "mesh": "canchief_head",
+          "mat": "can_orge"
+        },
+        {
+          "brf": "thieves.brf",
+          "mesh": "canchief_head_b",
+          "mat": "can_orge"
+        },
+        {
+          "brf": "thieves.brf",
+          "mesh": "severed_head",
+          "mat": "severed_head"
+        },
+        {
+          "brf": "thieves.brf",
+          "mesh": "skull_throw",
+          "mat": "cannibals"
+        }
+      ],
+      "dd": [
+        {
+          "brf": "bonus_costumes_a.brf",
+          "mesh": "skull_throw",
+          "mat": "objects"
+        },
+        {
+          "brf": "bonus_costumes_a.brf",
+          "mesh": "horse_head",
+          "mat": "hunting_horse"
+        },
+        {
+          "brf": "bonus_costumes_a.brf",
+          "mesh": "hat_fur_a_skull",
+          "mat": "helmets"
+        },
+        {
+          "brf": "bonus_costumes_a.brf",
+          "mesh": "skull_byzan",
+          "mat": "helmets"
+        },
+        {
+          "brf": "bonus_costumes_a.brf",
+          "mesh": "no_head",
+          "mat": "objects"
+        }
+      ],
+      "rp": [
+        {
+          "brf": "OSP_Firearms.brf",
+          "mesh": "Helm_Skull01",
+          "mat": "costumes5"
+        },
+        {
+          "brf": "OSP_Firearms.brf",
+          "mesh": "Helm_Skull02",
+          "mat": "costumes5"
+        },
+        {
+          "brf": "fishies.brf",
+          "mesh": "hammerhead",
+          "mat": "fish2"
+        },
+        {
+          "brf": "mushroom_people.brf",
+          "mesh": "mushroom_head_full",
+          "mat": "mushroom_head"
+        },
+        {
+          "brf": "mushroom_people.brf",
+          "mesh": "mushroom_head_red",
+          "mat": "mushroom_head_red"
+        },
+        {
+          "brf": "mushroom_people.brf",
+          "mesh": "mushroom_head_green",
+          "mat": "mushroom_head_green"
+        },
+        {
+          "brf": "mushroom_people.brf",
+          "mesh": "mushroom_head_two_full",
+          "mat": "mushroom_head"
+        },
+        {
+          "brf": "mushroom_people.brf",
+          "mesh": "mushroom_head_two_red",
+          "mat": "mushroom_head_red"
+        },
+        {
+          "brf": "mushroom_people.brf",
+          "mesh": "mushroom_head_two_green",
+          "mat": "mushroom_head_green"
+        },
+        {
+          "brf": "mushroom_people.brf",
+          "mesh": "mushroom_head_four_full",
+          "mat": "mushroom_head"
+        },
+        {
+          "brf": "mushroom_people.brf",
+          "mesh": "mushroom_head_four_red",
+          "mat": "mushroom_head_red"
+        },
+        {
+          "brf": "mushroom_people.brf",
+          "mesh": "mushroom_head_four_green",
+          "mat": "mushroom_head_green"
+        },
+        {
+          "brf": "mushroom_people.brf",
+          "mesh": "mushroom_two_head",
+          "mat": "mushroom_head"
+        },
+        {
+          "brf": "mushroom_people.brf",
+          "mesh": "mushroom_two_head_red",
+          "mat": "mushroom_head_red"
+        },
+        {
+          "brf": "mushroom_people.brf",
+          "mesh": "mushroom_two_head_green",
+          "mat": "mushroom_head_green"
+        },
+        {
+          "brf": "mushroom_people.brf",
+          "mesh": "a_rock_head",
+          "mat": "rock_a"
+        },
+        {
+          "brf": "red_planet.brf",
+          "mesh": "a_alien_lizard",
+          "mat": "lizard_alien"
+        },
+        {
+          "brf": "red_planet.brf",
+          "mesh": "a_alien_lizard_hatd",
+          "mat": "lizard_alien"
+        },
+        {
+          "brf": "red_planet.brf",
+          "mesh": "a_cowboy_alien_one",
+          "mat": "alien_banditos"
+        },
+        {
+          "brf": "red_planet.brf",
+          "mesh": "a_cowboy_alien_three",
+          "mat": "alien_banditos"
+        },
+        {
+          "brf": "red_planet.brf",
+          "mesh": "a_cowboy_alien_two",
+          "mat": "alien_banditos"
+        },
+        {
+          "brf": "red_planet.brf",
+          "mesh": "a_helmet_hair_girl_alien",
+          "mat": "helmet_hair_girl_blue"
+        },
+        {
+          "brf": "red_planet.brf",
+          "mesh": "a_helmet_hair_girl_alien_three",
+          "mat": "helmet_hair_girl_blue"
+        },
+        {
+          "brf": "red_planet.brf",
+          "mesh": "a_helmet_hair_girl_alien_two",
+          "mat": "helmet_hair_girl_blue"
+        },
+        {
+          "brf": "red_planet.brf",
+          "mesh": "a_lasereyehead",
+          "mat": "evilrobot"
+        },
+        {
+          "brf": "red_planet.brf",
+          "mesh": "a_lasereyehead_two",
+          "mat": "evilrobot"
+        },
+        {
+          "brf": "red_planet.brf",
+          "mesh": "a_queen_alien_robot",
+          "mat": "steam_punk_robot_female_head"
+        },
+        {
+          "brf": "red_planet.brf",
+          "mesh": "a_queen_alien_two",
+          "mat": "queen_alien"
+        },
+        {
+          "brf": "red_planet.brf",
+          "mesh": "alien_grey",
+          "mat": "grey_female"
+        },
+        {
+          "brf": "red_planet.brf",
+          "mesh": "alien_grey_with_hat",
+          "mat": "grey_female"
+        },
+        {
+          "brf": "red_planet.brf",
+          "mesh": "alien_horse",
+          "mat": "alien_horse"
+        },
+        {
+          "brf": "red_planet.brf",
+          "mesh": "alien_horse_b",
+          "mat": "alien_horse_b"
+        },
+        {
+          "brf": "red_planet.brf",
+          "mesh": "alien_man_one",
+          "mat": "alien_man_face_one"
+        },
+        {
+          "brf": "red_planet.brf",
+          "mesh": "gorilla_head_full",
+          "mat": "gorilla_head"
+        },
+        {
+          "brf": "red_planet.brf",
+          "mesh": "skele_cowhead",
+          "mat": "objects"
+        },
+        {
+          "brf": "red_planet.brf",
+          "mesh": "undead_horse",
+          "mat": "undead_horse"
+        },
+        {
+          "brf": "red_planet.brf",
+          "mesh": "a_buffalo_head",
+          "mat": "buffalo_mount"
+        },
+        {
+          "brf": "red_planet.brf",
+          "mesh": "buffalo_two_head",
+          "mat": "buffalo_mount"
+        },
+        {
+          "brf": "red_planet.brf",
+          "mesh": "a_warrior_head",
+          "mat": "warrior_head"
+        },
+        {
+          "brf": "red_planet.brf",
+          "mesh": "a_alien_exomorph",
+          "mat": "exomorph"
+        },
+        {
+          "brf": "red_planet.brf",
+          "mesh": "a_warrior_head_two",
+          "mat": "warrior_head_two"
+        },
+        {
+          "brf": "red_planet.brf",
+          "mesh": "a_warrior_head_three",
+          "mat": "warrior_head_three"
+        },
+        {
+          "brf": "red_planet.brf",
+          "mesh": "a_alien_spider_head",
+          "mat": "spider_head"
+        },
+        {
+          "brf": "red_planet.brf",
+          "mesh": "a_alien_spider_robe",
+          "mat": "spider_head"
+        },
+        {
+          "brf": "red_planet.brf",
+          "mesh": "alien_brig_a",
+          "mat": "alien_outfits"
+        },
+        {
+          "brf": "red_planet.brf",
+          "mesh": "alien_femron",
+          "mat": "alien_femron"
+        },
+        {
+          "brf": "red_planet.brf",
+          "mesh": "alien_gary",
+          "mat": "alien_femron"
+        },
+        {
+          "brf": "red_planet.brf",
+          "mesh": "alien_bill",
+          "mat": "bill_the_tapeworm"
+        },
+        {
+          "brf": "red_planet.brf",
+          "mesh": "fat_lord_head",
+          "mat": "fat_lord_head"
+        },
+        {
+          "brf": "red_planet.brf",
+          "mesh": "alien_rifle",
+          "mat": "alien_rifle"
+        },
+        {
+          "brf": "werewolves.brf",
+          "mesh": "werewolf_head_full",
+          "mat": "werewolf"
+        },
+        {
+          "brf": "werewolves.brf",
+          "mesh": "female_werewolf_head_full",
+          "mat": "werewolf_female"
+        }
+      ]
+    },
+    "skybox_textures_sha256_comparison": [
+      {
+        "filename": "skybox.dds",
+        "cda": {
+          "size": 1398256,
+          "sha": "04dd4712abe78eff"
+        },
+        "dd": {
+          "size": 1398256,
+          "sha": "04dd4712abe78eff"
+        },
+        "rp": {
+          "size": 1398256,
+          "sha": "94d26e2cac701bed"
+        },
+        "native": {
+          "size": 524416,
+          "sha": "c518b0373a8eb113"
+        },
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "cda_eq_dd": true
+      },
+      {
+        "filename": "skybox_cloud_1.dds",
+        "cda": {
+          "size": 2796368,
+          "sha": "f31f0adb08302b29"
+        },
+        "dd": {
+          "size": 2796368,
+          "sha": "f31f0adb08302b29"
+        },
+        "rp": {
+          "size": 2796368,
+          "sha": "91aadb4dba355183"
+        },
+        "native": {
+          "size": 1048704,
+          "sha": "e3f64087e89e84e7"
+        },
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "cda_eq_dd": true
+      },
+      {
+        "filename": "skybox_cloud_2.dds",
+        "cda": {
+          "size": 2796368,
+          "sha": "7b0623bc6b686df0"
+        },
+        "dd": {
+          "size": 2796368,
+          "sha": "7b0623bc6b686df0"
+        },
+        "rp": {
+          "size": 2796368,
+          "sha": "b4e615633c9245fa"
+        },
+        "native": {
+          "size": 1048704,
+          "sha": "d3a9e803a600821f"
+        },
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "cda_eq_dd": true
+      },
+      {
+        "filename": "skybox_night_1.dds",
+        "cda": null,
+        "dd": null,
+        "rp": {
+          "size": 2796368,
+          "sha": "3f952ea388affc3f"
+        },
+        "native": {
+          "size": 1048704,
+          "sha": "13bfcf8b6a06f7ad"
+        },
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "cda_eq_dd": false
+      },
+      {
+        "filename": "skybox_sunset_1.dds",
+        "cda": {
+          "size": 2796368,
+          "sha": "df34364d822da997"
+        },
+        "dd": {
+          "size": 2796368,
+          "sha": "df34364d822da997"
+        },
+        "rp": {
+          "size": 2796368,
+          "sha": "5cd90bdcb6f26452"
+        },
+        "native": {
+          "size": 1048704,
+          "sha": "b1cae5727ca1ce48"
+        },
+        "rp_eq_cda": false,
+        "rp_eq_dd": false,
+        "cda_eq_dd": true
+      }
+    ],
+    "merged_rp_skybox_textures": {
+      "rp_skybox_1.dds": {
+        "filename": "rp_skybox_1.dds",
+        "size": 1398256,
+        "sha256": "94d26e2cac701bed9456281fc41a2658e94511041ff8e73df15ad252ce0a7fe7"
+      },
+      "rp_skybox_2.dds": {
+        "filename": "rp_skybox_2.dds",
+        "size": 2796368,
+        "sha256": "91aadb4dba355183a5a973958e32ad240361af672f64eba04dd591ab9a2bb072"
+      },
+      "rp_skybox_3.dds": {
+        "filename": "rp_skybox_3.dds",
+        "size": 2796368,
+        "sha256": "b4e615633c9245fa1f79d42247efa4f0ad41d00c3cfa436752851737c4c82204"
+      },
+      "rp_skybox_4.dds": {
+        "filename": "rp_skybox_4.dds",
+        "size": 2796368,
+        "sha256": "5cd90bdcb6f26452ff274777c302ac9226477e57d49ddb09d5933fd266300652"
+      }
+    },
+    "skyboxes_txt_full": [
+      "18",
+      "skybox_cloud_1 16 179.000000 52.000000 0.850000 pfx_sunny",
+      " 1.834800 1.681900 1.501200  0.000000 0.000000 0.000000  0.060235 0.088471 0.167529  300.000000 4287406765",
+      "skybox_cloud_1 536870928 179.000000 52.000000 0.850000 pfx_sunny",
+      " 1.834800 1.681900 1.501200  0.000000 0.000000 0.000000  0.053961 0.079255 0.150078  300.000000 4287406765",
+      "skybox_night_1 18 152.000000 38.000000 0.000000 pfx_night",
+      " 0.066667 0.082353 0.105882  0.000000 0.000000 0.000000  0.017647 0.017647 0.052941  500.000000 4279574581",
+      "skybox_night_1 536870930 152.000000 38.000000 0.000000 pfx_night",
+      " 0.066667 0.082353 0.105882  0.000000 0.000000 0.000000  0.017647 0.017647 0.052941  500.000000 4279574581",
+      "skybox_night_2 50 152.000000 38.000000 0.000000 pfx_night",
+      " 0.066667 0.082353 0.105882  0.000000 0.000000 0.000000  0.017647 0.017647 0.052941  500.000000 4279574581",
+      "skybox_night_2 536870962 152.000000 38.000000 0.000000 pfx_night",
+      " 0.066667 0.082353 0.105882  0.000000 0.000000 0.000000  0.017647 0.017647 0.052941  500.000000 4279574581",
+      "skybox_sunset_1 17 180.000000 9.146000 0.700000 pfx_sunset",
+      " 1.045455 0.545455 0.168182  0.000000 0.000000 0.000000  0.069048 0.100000 0.190476  150.000000 4287197794",
+      "skybox_sunset_1 536870929 180.000000 9.146000 0.700000 pfx_sunset",
+      " 1.045455 0.545455 0.168182  0.000000 0.000000 0.000000  0.069048 0.100000 0.190476  150.000000 4287197794",
+      "skybox_cloud_2 32 180.000000 19.170000 0.400000 pfx_cloudy",
+      " 0.720000 0.680000 0.600000  0.000000 0.000000 0.000000  0.125490 0.145882 0.241569  120.000000 4284510352",
+      "skybox_cloud_2 536870944 180.000000 19.170000 0.400000 pfx_cloudy",
+      " 0.720000 0.680000 0.600000  0.000000 0.000000 0.000000  0.125490 0.145882 0.241569  120.000000 4284510352",
+      "skybox_cloud_2 268435504 180.000000 19.170000 0.400000 pfx_overcast",
+      " 0.400000 0.350000 0.310000  0.000000 0.000000 0.000000  0.196078 0.235294 0.403922  120.000000 4284510352",
+      "skybox_cloud_2 805306416 180.000000 19.170000 0.400000 pfx_overcast",
+      " 0.400000 0.350000 0.310000  0.000000 0.000000 0.000000  0.196078 0.235294 0.403922  120.000000 4284510352",
+      "skybox_clearday 0 179.000000 80.000000 0.950000 pfx_sunny",
+      " 1.306800 1.197900 1.069200  0.000000 0.000000 0.000000  0.060235 0.088471 0.167529  300.000000 4287406765",
+      "skybox_clearday 536870912 179.000000 80.000000 0.950000 pfx_sunny",
+      " 1.306800 1.197900 1.069200  0.000000 0.000000 0.000000  0.053961 0.079255 0.150078  300.000000 4287406765",
+      "rp_skybox_blood_1 17 180.000000 9.146000 0.700000 pfx_sunset",
+      " 1.045455 0.545455 0.168182  0.000000 0.000000 0.000000  0.069048 0.100000 0.190476  150.000000 4287197794",
+      "rp_skybox_blood_2 16 179.000000 52.000000 0.850000 pfx_sunny",
+      " 1.834800 1.681900 1.501200  0.000000 0.000000 0.000000  0.060235 0.088471 0.167529  300.000000 4287406765",
+      "rp_skybox_blood_3 32 180.000000 19.170000 0.400000 pfx_cloudy",
+      " 0.720000 0.680000 0.600000  0.000000 0.000000 0.000000  0.125490 0.145882 0.241569  120.000000 4284510352",
+      "rp_skybox_blood_4 18 152.000000 38.000000 0.000000 pfx_night",
+      " 0.066667 0.082353 0.105882  0.000000 0.000000 0.000000  0.017647 0.017647 0.052941  500.000000 4279574581"
+    ],
+    "skyboxes_flag_breakdown": [
+      {
+        "index": 0,
+        "mesh": "skybox_cloud_1",
+        "flags": 16,
+        "flags_hex": "0x10",
+        "time_of_day": "day",
+        "cloud_level": 1,
+        "is_hdr": false,
+        "no_shadows": false,
+        "pfx": "pfx_sunny"
+      },
+      {
+        "index": 1,
+        "mesh": "skybox_cloud_1",
+        "flags": 536870928,
+        "flags_hex": "0x20000010",
+        "time_of_day": "day",
+        "cloud_level": 1,
+        "is_hdr": true,
+        "no_shadows": false,
+        "pfx": "pfx_sunny"
+      },
+      {
+        "index": 2,
+        "mesh": "skybox_night_1",
+        "flags": 18,
+        "flags_hex": "0x12",
+        "time_of_day": "night",
+        "cloud_level": 1,
+        "is_hdr": false,
+        "no_shadows": false,
+        "pfx": "pfx_night"
+      },
+      {
+        "index": 3,
+        "mesh": "skybox_night_1",
+        "flags": 536870930,
+        "flags_hex": "0x20000012",
+        "time_of_day": "night",
+        "cloud_level": 1,
+        "is_hdr": true,
+        "no_shadows": false,
+        "pfx": "pfx_night"
+      },
+      {
+        "index": 4,
+        "mesh": "skybox_night_2",
+        "flags": 50,
+        "flags_hex": "0x32",
+        "time_of_day": "night",
+        "cloud_level": 3,
+        "is_hdr": false,
+        "no_shadows": false,
+        "pfx": "pfx_night"
+      },
+      {
+        "index": 5,
+        "mesh": "skybox_night_2",
+        "flags": 536870962,
+        "flags_hex": "0x20000032",
+        "time_of_day": "night",
+        "cloud_level": 3,
+        "is_hdr": true,
+        "no_shadows": false,
+        "pfx": "pfx_night"
+      },
+      {
+        "index": 6,
+        "mesh": "skybox_sunset_1",
+        "flags": 17,
+        "flags_hex": "0x11",
+        "time_of_day": "dawn/sunset",
+        "cloud_level": 1,
+        "is_hdr": false,
+        "no_shadows": false,
+        "pfx": "pfx_sunset"
+      },
+      {
+        "index": 7,
+        "mesh": "skybox_sunset_1",
+        "flags": 536870929,
+        "flags_hex": "0x20000011",
+        "time_of_day": "dawn/sunset",
+        "cloud_level": 1,
+        "is_hdr": true,
+        "no_shadows": false,
+        "pfx": "pfx_sunset"
+      },
+      {
+        "index": 8,
+        "mesh": "skybox_cloud_2",
+        "flags": 32,
+        "flags_hex": "0x20",
+        "time_of_day": "day",
+        "cloud_level": 2,
+        "is_hdr": false,
+        "no_shadows": false,
+        "pfx": "pfx_cloudy"
+      },
+      {
+        "index": 9,
+        "mesh": "skybox_cloud_2",
+        "flags": 536870944,
+        "flags_hex": "0x20000020",
+        "time_of_day": "day",
+        "cloud_level": 2,
+        "is_hdr": true,
+        "no_shadows": false,
+        "pfx": "pfx_cloudy"
+      },
+      {
+        "index": 10,
+        "mesh": "skybox_cloud_2",
+        "flags": 268435504,
+        "flags_hex": "0x10000030",
+        "time_of_day": "day",
+        "cloud_level": 3,
+        "is_hdr": false,
+        "no_shadows": true,
+        "pfx": "pfx_overcast"
+      },
+      {
+        "index": 11,
+        "mesh": "skybox_cloud_2",
+        "flags": 805306416,
+        "flags_hex": "0x30000030",
+        "time_of_day": "day",
+        "cloud_level": 3,
+        "is_hdr": true,
+        "no_shadows": true,
+        "pfx": "pfx_overcast"
+      },
+      {
+        "index": 12,
+        "mesh": "skybox_clearday",
+        "flags": 0,
+        "flags_hex": "0x0",
+        "time_of_day": "day",
+        "cloud_level": 0,
+        "is_hdr": false,
+        "no_shadows": false,
+        "pfx": "pfx_sunny"
+      },
+      {
+        "index": 13,
+        "mesh": "skybox_clearday",
+        "flags": 536870912,
+        "flags_hex": "0x20000000",
+        "time_of_day": "day",
+        "cloud_level": 0,
+        "is_hdr": true,
+        "no_shadows": false,
+        "pfx": "pfx_sunny"
+      },
+      {
+        "index": 14,
+        "mesh": "rp_skybox_blood_1",
+        "flags": 17,
+        "flags_hex": "0x11",
+        "time_of_day": "dawn/sunset",
+        "cloud_level": 1,
+        "is_hdr": false,
+        "no_shadows": false,
+        "pfx": "pfx_sunset"
+      },
+      {
+        "index": 15,
+        "mesh": "rp_skybox_blood_2",
+        "flags": 16,
+        "flags_hex": "0x10",
+        "time_of_day": "day",
+        "cloud_level": 1,
+        "is_hdr": false,
+        "no_shadows": false,
+        "pfx": "pfx_sunny"
+      },
+      {
+        "index": 16,
+        "mesh": "rp_skybox_blood_3",
+        "flags": 32,
+        "flags_hex": "0x20",
+        "time_of_day": "day",
+        "cloud_level": 2,
+        "is_hdr": false,
+        "no_shadows": false,
+        "pfx": "pfx_cloudy"
+      },
+      {
+        "index": 17,
+        "mesh": "rp_skybox_blood_4",
+        "flags": 18,
+        "flags_hex": "0x12",
+        "time_of_day": "night",
+        "cloud_level": 1,
+        "is_hdr": false,
+        "no_shadows": false,
+        "pfx": "pfx_night"
+      }
+    ]
+  },
+  "part2_troops_omission_audit": {
+    "cda": {
+      "total_changed_vs_1010": 144,
+      "imported_count": 78,
+      "omitted_noncombat_count": 59,
+      "omitted_combat_count": 7,
+      "omitted_combat_troops": [
+        {
+          "raw_id": "hired_blade",
+          "mod_name": "Hired Blade",
+          "base_name": "Hired Blade",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Heavy Bastard Sword",
+            "Arming Sword",
+            "Horseman's Heater Shield",
+            "Haubergeon",
+            "Mail Chausses"
+          ]
+        },
+        {
+          "raw_id": "black_khergit_horseman",
+          "mod_name": "Black Khergit Horseman",
+          "base_name": "Black Khergit Horseman",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Arrows",
+            "Sabre",
+            "Scimitar",
+            "Scimitar",
+            "Winged Mace"
+          ]
+        },
+        {
+          "raw_id": "sword_sister",
+          "mod_name": "Sword Sister",
+          "base_name": "Sword Sister",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Bolts",
+            "Sword",
+            "Sabre",
+            "Plate Covered Round Shield",
+            "Elite Cavalry Shield"
+          ]
+        },
+        {
+          "raw_id": "town_2_armorer",
+          "mod_name": "Armorer",
+          "base_name": "Armorer",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Woolen Dress",
+            "Padded Hat"
+          ]
+        },
+        {
+          "raw_id": "town_1_weaponsmith",
+          "mod_name": "Weaponsmith",
+          "base_name": "Weaponsmith",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Linen Tunic",
+            "Hide Boots",
+            "Padded Hat"
+          ]
+        },
+        {
+          "raw_id": "town_8_weaponsmith",
+          "mod_name": "Weaponsmith",
+          "base_name": "Weaponsmith",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Woolen Dress",
+            "Wrapping Boots",
+            "Padded Hat"
+          ]
+        },
+        {
+          "raw_id": "fugitive",
+          "mod_name": "Nervous Man",
+          "base_name": "Nervous Man",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Rogue Tunic",
+            "Linen Tunic",
+            "Coarse Tunic",
+            "Tabard",
+            "Leather Vest"
+          ]
+        }
+      ],
+      "omitted_noncombat_sample": [
+        {
+          "raw_id": "town_walker_1",
+          "mod_name": "Townsman",
+          "base_name": "Townsman",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Rogue Tunic",
+            "Linen Tunic",
+            "Fur Coat",
+            "Coarse Tunic",
+            "Tabard"
+          ]
+        },
+        {
+          "raw_id": "village_walker_1",
+          "mod_name": "Villager",
+          "base_name": "Villager",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Rogue Tunic",
+            "Linen Tunic",
+            "Coarse Tunic",
+            "Leather Vest",
+            "Leather Apron"
+          ]
+        },
+        {
+          "raw_id": "spy_walker_1",
+          "mod_name": "Townsman",
+          "base_name": "Townsman",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Rogue Tunic",
+            "Linen Tunic",
+            "Coarse Tunic",
+            "Tabard",
+            "Leather Vest"
+          ]
+        },
+        {
+          "raw_id": "ransom_broker_4",
+          "mod_name": "Ransom Broker",
+          "base_name": "Ransom Broker",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Rogue Tunic",
+            "Hide Boots"
+          ]
+        },
+        {
+          "raw_id": "tavern_traveler_5",
+          "mod_name": "Traveller",
+          "base_name": "Traveller",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Rogue Tunic",
+            "Hide Boots"
+          ]
+        },
+        {
+          "raw_id": "npc11",
+          "mod_name": "Katrin",
+          "base_name": "Katrin",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Leather Apron",
+            "Cut Throat Razor",
+            "Wrapping Boots"
+          ]
+        },
+        {
+          "raw_id": "npc14",
+          "mod_name": "Lezalit",
+          "base_name": "Lezalit",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Rich Villain Outfit",
+            "Nomad Boots",
+            "Short Sword"
+          ]
+        },
+        {
+          "raw_id": "knight_1_1",
+          "mod_name": "Lord Klargus",
+          "base_name": "Lord Klargus",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Saddle Horse",
+            "Devilish Villain Tabard",
+            "Heraldic Mail with Surcoat",
+            "Nomad Boots",
+            "Splinted Greaves"
+          ]
+        },
+        {
+          "raw_id": "knight_1_3",
+          "mod_name": "Lord Mirchaud",
+          "base_name": "Lord Mirchaud",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Courser",
+            "Blue Gambeson",
+            "Mail Hauberk",
+            "Woolen Hose",
+            "Mail Chausses"
+          ]
+        },
+        {
+          "raw_id": "knight_1_4",
+          "mod_name": "Lord Stamar",
+          "base_name": "Lord Stamar",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Courser",
+            "Red Gambeson",
+            "Heraldic Mail with Surcoat",
+            "Nomad Boots",
+            "Iron Greaves"
+          ]
+        },
+        {
+          "raw_id": "knight_1_5",
+          "mod_name": "Lord Ryis",
+          "base_name": "Lord Ryis",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Warhorse",
+            "Rich Villain Outfit",
+            "Coat of Plates",
+            "Leather Boots",
+            "Splinted Leather Greaves"
+          ]
+        },
+        {
+          "raw_id": "knight_1_6",
+          "mod_name": "Lord Meltor",
+          "base_name": "Lord Meltor",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Saddle Horse",
+            "Rich Outfit",
+            "Heraldic Mail with Surcoat",
+            "Nomad Boots",
+            "Mail Boots"
+          ]
+        },
+        {
+          "raw_id": "knight_1_7",
+          "mod_name": "Lord Beranz",
+          "base_name": "Lord Beranz",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Saddle Horse",
+            "Ragged Outfit",
+            "Heraldic Mail with Surcoat",
+            "Nomad Boots",
+            "Splinted Greaves"
+          ]
+        },
+        {
+          "raw_id": "knight_1_8",
+          "mod_name": "Lord Rafard",
+          "base_name": "Lord Rafard",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Saddle Horse",
+            "Rogue Tunic",
+            "Heraldic Mail with Tabard",
+            "Leather Boots",
+            "Mail Chausses"
+          ]
+        },
+        {
+          "raw_id": "knight_1_11",
+          "mod_name": "Lord Devlian",
+          "base_name": "Lord Devlian",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Saddle Horse",
+            "Devilish Villain Tabard",
+            "Heraldic Mail with Surcoat",
+            "Nomad Boots",
+            "Splinted Greaves"
+          ]
+        },
+        {
+          "raw_id": "knight_1_14",
+          "mod_name": "Lord Delinard",
+          "base_name": "Lord Delinard",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Courser",
+            "Red Gambeson",
+            "Heraldic Mail with Surcoat",
+            "Nomad Boots",
+            "Iron Greaves"
+          ]
+        },
+        {
+          "raw_id": "knight_1_15",
+          "mod_name": "Lord Haringoth",
+          "base_name": "Lord Haringoth",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Warhorse",
+            "Rich Villain Outfit",
+            "Coat of Plates",
+            "Leather Boots",
+            "Splinted Leather Greaves"
+          ]
+        },
+        {
+          "raw_id": "knight_1_18",
+          "mod_name": "Lord Clais",
+          "base_name": "Lord Clais",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Saddle Horse",
+            "Rogue Tunic",
+            "Heraldic Mail with Surcoat",
+            "Leather Boots",
+            "Mail Chausses"
+          ]
+        },
+        {
+          "raw_id": "knight_1_19",
+          "mod_name": "Lord Deglan",
+          "base_name": "Lord Deglan",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Hunter",
+            "Rich Outfit",
+            "Mail Hauberk",
+            "Woolen Hose",
+            "Mail Chausses"
+          ]
+        },
+        {
+          "raw_id": "knight_2_3",
+          "mod_name": "Lord Meriga",
+          "base_name": "Lord Meriga",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Hunter",
+            "Rogue Tunic",
+            "Mail Hauberk",
+            "Woolen Hose",
+            "Mail Chausses"
+          ]
+        },
+        {
+          "raw_id": "knight_2_4",
+          "mod_name": "Lord Khavel",
+          "base_name": "Lord Khavel",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Saddle Horse",
+            "Devilish Villain Tabard",
+            "Lamellar Armor",
+            "Leather Boots",
+            "Mail Boots"
+          ]
+        },
+        {
+          "raw_id": "knight_2_7",
+          "mod_name": "Lord Ralcha",
+          "base_name": "Lord Ralcha",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Steppe Horse",
+            "Leather Jacket",
+            "Mail Hauberk",
+            "Leather Boots",
+            "Mail Boots"
+          ]
+        },
+        {
+          "raw_id": "knight_2_13",
+          "mod_name": "Lord Druli",
+          "base_name": "Lord Druli",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Hunter",
+            "Rogue Tunic",
+            "Mail Hauberk",
+            "Woolen Hose",
+            "Mail Chausses"
+          ]
+        },
+        {
+          "raw_id": "knight_2_14",
+          "mod_name": "Lord Marmun",
+          "base_name": "Lord Marmun",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Saddle Horse",
+            "Devilish Villain Tabard",
+            "Lamellar Armor",
+            "Leather Boots",
+            "Mail Boots"
+          ]
+        },
+        {
+          "raw_id": "knight_2_16",
+          "mod_name": "Lord Harish",
+          "base_name": "Lord Harish",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Saddle Horse",
+            "Nomad Vest",
+            "Padded Cloth",
+            "Woolen Hose",
+            "Mail Chausses"
+          ]
+        },
+        {
+          "raw_id": "knight_2_17",
+          "mod_name": "Lord Taisa",
+          "base_name": "Lord Taisa",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Steppe Horse",
+            "Leather Jacket",
+            "Mail Hauberk",
+            "Leather Boots",
+            "Mail Boots"
+          ]
+        },
+        {
+          "raw_id": "knight_2_19",
+          "mod_name": "Lord Rudin",
+          "base_name": "Lord Rudin",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Saddle Horse",
+            "Rich Outfit",
+            "Haubergeon",
+            "Leather Boots",
+            "Mail Chausses"
+          ]
+        },
+        {
+          "raw_id": "knight_4_1",
+          "mod_name": "Lord Aedin",
+          "base_name": "Lord Aedin",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Rich Outfit",
+            "Banded Armor",
+            "Woolen Hose",
+            "Mail Boots",
+            "Spiked Town Guard Helm"
+          ]
+        },
+        {
+          "raw_id": "knight_4_2",
+          "mod_name": "Lord Irya",
+          "base_name": "Lord Irya",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Rogue Tunic",
+            "Banded Armor",
+            "Blue Hose",
+            "Splinted Greaves",
+            "Spiked Town Guard Helm"
+          ]
+        },
+        {
+          "raw_id": "knight_4_4",
+          "mod_name": "Lord Reamald",
+          "base_name": "Lord Reamald",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Hunter",
+            "Leather Vest",
+            "Banded Armor",
+            "Woolen Hose",
+            "Mail Boots"
+          ]
+        }
+      ]
+    },
+    "dd": {
+      "total_changed_vs_1010": 12,
+      "imported_count": 7,
+      "omitted_noncombat_count": 0,
+      "omitted_combat_count": 5,
+      "omitted_combat_troops": [
+        {
+          "raw_id": "swadian_militia",
+          "mod_name": "Swadian Militia",
+          "base_name": "Swadian Militia",
+          "diffs": [
+            "name"
+          ],
+          "first_5_items": [
+            "Bolts",
+            "Spiked Club",
+            "Fighting Pick",
+            "Boar Spear",
+            "Hunting Crossbow"
+          ]
+        },
+        {
+          "raw_id": "khergit_horseman",
+          "mod_name": "Khergit Horseman",
+          "base_name": "Khergit Horseman",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Arrows",
+            "Light Lance",
+            "Sabre",
+            "Plain Cavalry Shield",
+            "Round Cavalry Shield"
+          ]
+        },
+        {
+          "raw_id": "khergit_veteran_horse_archer",
+          "mod_name": "Khergit Veteran Horse Archer",
+          "base_name": "Khergit Veteran Horse Archer",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Sabre",
+            "Winged Mace",
+            "Spear",
+            "Khergit Bow",
+            "Nomad Bow"
+          ]
+        },
+        {
+          "raw_id": "rhodok_sharpshooter",
+          "mod_name": "Rhodok Sharpshooter",
+          "base_name": "Rhodok Sharpshooter",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Sword",
+            "Military Pick",
+            "Board Shield",
+            "Siege Crossbow",
+            "Steel Bolts"
+          ]
+        },
+        {
+          "raw_id": "fighter_woman",
+          "mod_name": "Camp Defender",
+          "base_name": "Camp Defender",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Arrows",
+            "Light Crossbow",
+            "Short Bow",
+            "Crossbow",
+            "Fur Covered Shield"
+          ]
+        }
+      ],
+      "omitted_noncombat_sample": []
+    },
+    "rp": {
+      "total_changed_vs_1010": 306,
+      "imported_count": 84,
+      "omitted_noncombat_count": 162,
+      "omitted_combat_count": 60,
+      "omitted_combat_troops": [
+        {
+          "raw_id": "farmer",
+          "mod_name": "Farmer",
+          "base_name": "Farmer",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Cleaver",
+            "Knife",
+            "Pitch Fork",
+            "Sickle",
+            "Club"
+          ]
+        },
+        {
+          "raw_id": "townsman",
+          "mod_name": "Townsman",
+          "base_name": "Townsman",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Cleaver",
+            "Knife",
+            "Club",
+            "Quarter Staff",
+            "Dagger"
+          ]
+        },
+        {
+          "raw_id": "watchman",
+          "mod_name": "Watchman",
+          "base_name": "Watchman",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Laser Bolts",
+            "Spiked Club",
+            "Fighting Pick",
+            "Sword",
+            "Boar Spear"
+          ]
+        },
+        {
+          "raw_id": "mercenary_horseman",
+          "mod_name": "Mercenary Horseman",
+          "base_name": "Mercenary Horseman",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Lance",
+            "Saddle Horse",
+            "Courser",
+            "Hunter",
+            "Mercenary Guardsman"
+          ]
+        },
+        {
+          "raw_id": "camel_riders",
+          "mod_name": "Camel Rider",
+          "base_name": null,
+          "diffs": [
+            "added_new_troop"
+          ],
+          "first_5_items": [
+            "Short Dueling Rapier",
+            "Sabre",
+            "Heavy Sabre",
+            "Metallic Snail Shoes",
+            "Shiny Pointed Boots"
+          ]
+        },
+        {
+          "raw_id": "vaegir_deserter",
+          "mod_name": "Funguian Deserter",
+          "base_name": "Vaegir Deserter",
+          "diffs": [
+            "name",
+            "inv"
+          ],
+          "first_5_items": [
+            "Laser Arrows",
+            "Spiked Mace",
+            "Axe",
+            "Falchion",
+            "Short Bow"
+          ]
+        },
+        {
+          "raw_id": "khergit_deserter",
+          "mod_name": "Ancestral Deserter",
+          "base_name": "Khergit Deserter",
+          "diffs": [
+            "name",
+            "flags",
+            "inv"
+          ],
+          "first_5_items": [
+            "Laser Arrows",
+            "Spiked Mace",
+            "Axe",
+            "Nomad Sabre",
+            "Short Bow"
+          ]
+        },
+        {
+          "raw_id": "nord_deserter",
+          "mod_name": "Space Deserter",
+          "base_name": "Nord Deserter",
+          "diffs": [
+            "name",
+            "inv"
+          ],
+          "first_5_items": [
+            "Laser Arrows",
+            "Spiked Mace",
+            "Axe",
+            "Falchion",
+            "Short Bow"
+          ]
+        },
+        {
+          "raw_id": "rhodok_deserter",
+          "mod_name": "Termite Deserter",
+          "base_name": "Rhodok Deserter",
+          "diffs": [
+            "name",
+            "flags",
+            "inv"
+          ],
+          "first_5_items": [
+            "Laser Arrows",
+            "Spiked Mace",
+            "Axe",
+            "Falchion",
+            "Short Bow"
+          ]
+        },
+        {
+          "raw_id": "looter",
+          "mod_name": "Looter",
+          "base_name": "Looter",
+          "diffs": [
+            "flags",
+            "skills",
+            "inv"
+          ],
+          "first_5_items": [
+            "Hatchet",
+            "Club",
+            "Butchering Knife",
+            "Falchion",
+            "Stones"
+          ]
+        },
+        {
+          "raw_id": "bandit",
+          "mod_name": "Bandit",
+          "base_name": "Bandit",
+          "diffs": [
+            "flags",
+            "skills",
+            "inv"
+          ],
+          "first_5_items": [
+            "Laser Arrows",
+            "Nordic Sword",
+            "Short Bow",
+            "Falchion",
+            "Nordic Shield"
+          ]
+        },
+        {
+          "raw_id": "sea_raider",
+          "mod_name": "Sea Raider",
+          "base_name": "Sea Raider",
+          "diffs": [
+            "flags",
+            "inv"
+          ],
+          "first_5_items": [
+            "Laser Arrows",
+            "Nordic Sword",
+            "Nordic Sword",
+            "Fighting Axe",
+            "Battle Axe"
+          ]
+        },
+        {
+          "raw_id": "manhunter",
+          "mod_name": "Manhunter",
+          "base_name": "Manhunter",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Spiked Mace",
+            "Club",
+            "Woolen Cap",
+            "Rawhide Coat",
+            "Coarse Tunic"
+          ]
+        },
+        {
+          "raw_id": "slave_driver",
+          "mod_name": "Slave Driver",
+          "base_name": "Slave Driver",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Spiked Mace",
+            "Club",
+            "Woolen Cap",
+            "Rawhide Coat",
+            "Coarse Tunic"
+          ]
+        },
+        {
+          "raw_id": "slave_hunter",
+          "mod_name": "Slave Hunter",
+          "base_name": "Slave Hunter",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Winged Mace",
+            "Club",
+            "Woolen Cap",
+            "Rawhide Coat",
+            "Coarse Tunic"
+          ]
+        },
+        {
+          "raw_id": "slave_crusher",
+          "mod_name": "Slave Crusher",
+          "base_name": "Slave Crusher",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Maul",
+            "Winged Mace",
+            "Leather Vest",
+            "Nordic Shield",
+            "Red Funguian Boots"
+          ]
+        },
+        {
+          "raw_id": "slaver_chief",
+          "mod_name": "Slaver Chief",
+          "base_name": "Slaver Chief",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Maul",
+            "Winged Mace",
+            "Mail Hauberk",
+            "Steel Shield",
+            "Red Funguian Boots"
+          ]
+        },
+        {
+          "raw_id": "caravan_master",
+          "mod_name": "Arachnibrian Monk Leader",
+          "base_name": "Caravan Master",
+          "diffs": [
+            "name",
+            "flags",
+            "inv"
+          ],
+          "first_5_items": [
+            "Dueling Rapier",
+            "Hide Boots",
+            "Saddle Horse",
+            "Saddle Horse",
+            "Arachnibrian Head"
+          ]
+        },
+        {
+          "raw_id": "farmer_from_bandit_village",
+          "mod_name": "Farmer",
+          "base_name": "Farmer",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Linen Tunic",
+            "Coarse Tunic",
+            "Shirt",
+            "Red Funguian Boots",
+            "Wrapping Boots"
+          ]
+        },
+        {
+          "raw_id": "heroes_end",
+          "mod_name": "heroes end",
+          "base_name": "heroes end",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Saddle Horse",
+            "Leather Jacket",
+            "Red Funguian Boots"
+          ]
+        },
+        {
+          "raw_id": "town_6_seneschal",
+          "mod_name": "Town 6 Seneschal",
+          "base_name": "Town 6 Seneschal",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Mercenary Outfit",
+            "Red Funguian Boots"
+          ]
+        },
+        {
+          "raw_id": "town_8_seneschal",
+          "mod_name": "Town 8 Seneschal",
+          "base_name": "Town 8 Seneschal",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Mercenary Outfit",
+            "Red Funguian Boots"
+          ]
+        },
+        {
+          "raw_id": "town_11_seneschal",
+          "mod_name": "Town 11 Seneschal",
+          "base_name": "Town 11 Seneschal",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Leather Jacket",
+            "Red Funguian Boots"
+          ]
+        },
+        {
+          "raw_id": "town_3_armorer",
+          "mod_name": "Armorer",
+          "base_name": "Armorer",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Arena Tunic Red",
+            "Hide Boots",
+            "Red Mushroom Head Three"
+          ]
+        },
+        {
+          "raw_id": "town_4_armorer",
+          "mod_name": "Armorer",
+          "base_name": "Armorer",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Mercenary Outfit",
+            "Leather Boots"
+          ]
+        },
+        {
+          "raw_id": "town_5_armorer",
+          "mod_name": "Armorer",
+          "base_name": "Armorer",
+          "diffs": [
+            "flags",
+            "inv"
+          ],
+          "first_5_items": [
+            "Linen Tunic",
+            "Red Funguian Boots",
+            "Mushroom Two Head",
+            "Mushroom Head Three"
+          ]
+        },
+        {
+          "raw_id": "town_6_armorer",
+          "mod_name": "Armorer",
+          "base_name": "Armorer",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Fur Coat",
+            "Red Funguian Boots"
+          ]
+        },
+        {
+          "raw_id": "town_9_armorer",
+          "mod_name": "Armorer",
+          "base_name": "Armorer",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Blue Gambeson",
+            "Red Funguian Boots"
+          ]
+        },
+        {
+          "raw_id": "town_12_armorer",
+          "mod_name": "Armorer",
+          "base_name": "Armorer",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Mercenary Outfit",
+            "Red Funguian Boots"
+          ]
+        },
+        {
+          "raw_id": "town_16_armorer",
+          "mod_name": "Armorer",
+          "base_name": "Armorer",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Fur Coat",
+            "Red Funguian Boots"
+          ]
+        },
+        {
+          "raw_id": "town_2_weaponsmith",
+          "mod_name": "Weaponsmith",
+          "base_name": "Weaponsmith",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Shirt",
+            "Red Funguian Boots"
+          ]
+        },
+        {
+          "raw_id": "town_8_weaponsmith",
+          "mod_name": "Weaponsmith",
+          "base_name": "Weaponsmith",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Wrapping Boots",
+            "Grey With Hat",
+            "The Villian"
+          ]
+        },
+        {
+          "raw_id": "town_9_weaponsmith",
+          "mod_name": "Weaponsmith",
+          "base_name": "Weaponsmith",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Leather Jerkin",
+            "Leather Boots",
+            "Smaller Dark Hat"
+          ]
+        },
+        {
+          "raw_id": "town_10_weaponsmith",
+          "mod_name": "Weaponsmith",
+          "base_name": "Weaponsmith",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Linen Tunic",
+            "Hide Boots",
+            "Light Cowboy Hat"
+          ]
+        },
+        {
+          "raw_id": "town_12_weaponsmith",
+          "mod_name": "Weaponsmith",
+          "base_name": "Weaponsmith",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Shirt",
+            "Hide Boots",
+            "Light Cowboy Hat Two"
+          ]
+        },
+        {
+          "raw_id": "village_3_elder",
+          "mod_name": "Village Elder",
+          "base_name": "Village Elder",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Coarse Tunic",
+            "Red Funguian Boots"
+          ]
+        },
+        {
+          "raw_id": "village_4_elder",
+          "mod_name": "Village Elder",
+          "base_name": "Village Elder",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Coarse Tunic",
+            "Red Funguian Boots",
+            "Leather Cap"
+          ]
+        },
+        {
+          "raw_id": "village_7_elder",
+          "mod_name": "Village Elder",
+          "base_name": "Village Elder",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Fur Coat",
+            "Red Funguian Boots"
+          ]
+        },
+        {
+          "raw_id": "village_11_elder",
+          "mod_name": "Village Elder",
+          "base_name": "Village Elder",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Coarse Tunic",
+            "Red Funguian Boots"
+          ]
+        },
+        {
+          "raw_id": "village_13_elder",
+          "mod_name": "Village Elder",
+          "base_name": "Village Elder",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Coarse Tunic",
+            "Red Funguian Boots"
+          ]
+        },
+        {
+          "raw_id": "village_17_elder",
+          "mod_name": "Village Elder",
+          "base_name": "Village Elder",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Fur Coat",
+            "Red Funguian Boots",
+            "Fur Hat"
+          ]
+        },
+        {
+          "raw_id": "village_19_elder",
+          "mod_name": "Village Elder",
+          "base_name": "Village Elder",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Coarse Tunic",
+            "Red Funguian Boots",
+            "Fur Hat"
+          ]
+        },
+        {
+          "raw_id": "village_22_elder",
+          "mod_name": "Village Elder",
+          "base_name": "Village Elder",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Fur Coat",
+            "Red Funguian Boots",
+            "Fur Hat"
+          ]
+        },
+        {
+          "raw_id": "village_31_elder",
+          "mod_name": "Village Elder",
+          "base_name": "Village Elder",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Coarse Tunic",
+            "Red Funguian Boots"
+          ]
+        },
+        {
+          "raw_id": "village_34_elder",
+          "mod_name": "Village Elder",
+          "base_name": "Village Elder",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Coarse Tunic",
+            "Red Funguian Boots",
+            "Fur Hat"
+          ]
+        },
+        {
+          "raw_id": "village_39_elder",
+          "mod_name": "Village Elder",
+          "base_name": "Village Elder",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Coarse Tunic",
+            "Red Funguian Boots"
+          ]
+        },
+        {
+          "raw_id": "village_41_elder",
+          "mod_name": "Village Elder",
+          "base_name": "Village Elder",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Coarse Tunic",
+            "Red Funguian Boots"
+          ]
+        },
+        {
+          "raw_id": "village_44_elder",
+          "mod_name": "Village Elder",
+          "base_name": "Village Elder",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Coarse Tunic",
+            "Red Funguian Boots",
+            "Fur Hat"
+          ]
+        },
+        {
+          "raw_id": "village_49_elder",
+          "mod_name": "Village Elder",
+          "base_name": "Village Elder",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Fur Coat",
+            "Red Funguian Boots"
+          ]
+        },
+        {
+          "raw_id": "village_52_elder",
+          "mod_name": "Village Elder",
+          "base_name": "Village Elder",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Coarse Tunic",
+            "Red Funguian Boots",
+            "Fur Hat"
+          ]
+        },
+        {
+          "raw_id": "village_62_elder",
+          "mod_name": "Village Elder",
+          "base_name": "Village Elder",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Coarse Tunic",
+            "Red Funguian Boots",
+            "Fur Hat"
+          ]
+        },
+        {
+          "raw_id": "village_72_elder",
+          "mod_name": "Village Elder",
+          "base_name": "Village Elder",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Coarse Tunic",
+            "Red Funguian Boots",
+            "Fur Hat"
+          ]
+        },
+        {
+          "raw_id": "village_81_elder",
+          "mod_name": "Village Elder",
+          "base_name": "Village Elder",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Coarse Tunic",
+            "Red Funguian Boots"
+          ]
+        },
+        {
+          "raw_id": "village_84_elder",
+          "mod_name": "Village Elder",
+          "base_name": "Village Elder",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Coarse Tunic",
+            "Red Funguian Boots",
+            "Fur Hat"
+          ]
+        },
+        {
+          "raw_id": "village_89_elder",
+          "mod_name": "Village Elder",
+          "base_name": "Village Elder",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Coarse Tunic",
+            "Red Funguian Boots"
+          ]
+        },
+        {
+          "raw_id": "tax_rebel",
+          "mod_name": "Peasant Rebel",
+          "base_name": "Peasant Rebel",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Cleaver",
+            "Knife",
+            "Pitch Fork",
+            "Sickle",
+            "Club"
+          ]
+        },
+        {
+          "raw_id": "trainee_peasant",
+          "mod_name": "Peasant",
+          "base_name": "Peasant",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Cleaver",
+            "Knife",
+            "Pitch Fork",
+            "Sickle",
+            "Club"
+          ]
+        },
+        {
+          "raw_id": "fugitive",
+          "mod_name": "Nervous Man",
+          "base_name": "Nervous Man",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Linen Tunic",
+            "Coarse Tunic",
+            "Woolen Hose",
+            "Blue Hose",
+            "Wrapping Boots"
+          ]
+        },
+        {
+          "raw_id": "spy",
+          "mod_name": "Ordinary Townsman",
+          "base_name": "Ordinary Townsman",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Nordic Sword",
+            "Leather Boots",
+            "Courser",
+            "Leather Gloves",
+            "Heavy Desert Peasant"
+          ]
+        },
+        {
+          "raw_id": "spy_partner",
+          "mod_name": "Unremarkable Townsman",
+          "base_name": "Unremarkable Townsman",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Sword",
+            "Leather Boots",
+            "Courser",
+            "Leather Gloves",
+            "Space Cowboy Jacket"
+          ]
+        }
+      ],
+      "omitted_noncombat_sample": [
+        {
+          "raw_id": "tutorial_archer",
+          "mod_name": "Archer",
+          "base_name": "Archer",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Transparent Bow",
+            "Arrows",
+            "Linen Tunic",
+            "Hide Boots"
+          ]
+        },
+        {
+          "raw_id": "vaegir_messenger",
+          "mod_name": "Funguian Messenger",
+          "base_name": "Vaegir Messenger",
+          "diffs": [
+            "name",
+            "inv"
+          ],
+          "first_5_items": [
+            "Sword",
+            "Leather Jerkin",
+            "Leather Boots",
+            "Courser",
+            "Leather Gloves"
+          ]
+        },
+        {
+          "raw_id": "khergit_messenger",
+          "mod_name": "Ancestral Messenger",
+          "base_name": "Khergit Messenger",
+          "diffs": [
+            "name",
+            "flags",
+            "inv"
+          ],
+          "first_5_items": [
+            "Sabre",
+            "Leather Jerkin",
+            "Leather Boots",
+            "Courser",
+            "Leather Gloves"
+          ]
+        },
+        {
+          "raw_id": "nord_messenger",
+          "mod_name": "Space Messenger",
+          "base_name": "Nord Messenger",
+          "diffs": [
+            "name"
+          ],
+          "first_5_items": [
+            "Nordic Sword",
+            "Leather Jerkin",
+            "Leather Boots",
+            "Courser",
+            "Leather Gloves"
+          ]
+        },
+        {
+          "raw_id": "rhodok_messenger",
+          "mod_name": "Termite Messenger",
+          "base_name": "Rhodok Messenger",
+          "diffs": [
+            "name",
+            "flags",
+            "inv"
+          ],
+          "first_5_items": [
+            "Sword",
+            "Leather Boots",
+            "Courser",
+            "Short Bow",
+            "Laser Arrows"
+          ]
+        },
+        {
+          "raw_id": "rhodok_prison_guard",
+          "mod_name": "Prison Guard",
+          "base_name": "Prison Guard",
+          "diffs": [
+            "flags",
+            "inv"
+          ],
+          "first_5_items": [
+            "Ashwood Pike",
+            "Battle Fork",
+            "Battle Axe",
+            "Fighting Axe",
+            "Plain Board Shield"
+          ]
+        },
+        {
+          "raw_id": "rhodok_castle_guard",
+          "mod_name": "Castle Guard",
+          "base_name": "Castle Guard",
+          "diffs": [
+            "flags",
+            "inv"
+          ],
+          "first_5_items": [
+            "Ashwood Pike",
+            "Battle Fork",
+            "Battle Axe",
+            "Fighting Axe",
+            "Board Shield"
+          ]
+        },
+        {
+          "raw_id": "town_walker_1",
+          "mod_name": "Townsman",
+          "base_name": "Townsman",
+          "diffs": [
+            "flags",
+            "skills",
+            "inv"
+          ],
+          "first_5_items": [
+            "Rich Tunic",
+            "Linen Tunic",
+            "Tabard",
+            "Leather Vest",
+            "Arena Tunic White "
+          ]
+        },
+        {
+          "raw_id": "town_walker_2",
+          "mod_name": "Townswoman",
+          "base_name": "Townswoman",
+          "diffs": [
+            "flags",
+            "skills",
+            "inv"
+          ],
+          "first_5_items": [
+            "Dress",
+            "Woolen Dress",
+            "Peasant Dress",
+            "Woolen Hose",
+            "Blue Hose"
+          ]
+        },
+        {
+          "raw_id": "village_walker_1",
+          "mod_name": "Villager",
+          "base_name": "Villager",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Linen Tunic",
+            "Coarse Tunic",
+            "Leather Vest",
+            "Leather Apron",
+            "Shirt"
+          ]
+        },
+        {
+          "raw_id": "spy_walker_1",
+          "mod_name": "Townsman",
+          "base_name": "Townsman",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Rich Tunic",
+            "Linen Tunic",
+            "Coarse Tunic",
+            "Tabard",
+            "Leather Vest"
+          ]
+        },
+        {
+          "raw_id": "spy_walker_2",
+          "mod_name": "Townswoman",
+          "base_name": "Townswoman",
+          "diffs": [
+            "flags",
+            "inv"
+          ],
+          "first_5_items": [
+            "Blue Dress",
+            "Dress",
+            "Woolen Dress",
+            "Peasant Dress",
+            "Woolen Hose"
+          ]
+        },
+        {
+          "raw_id": "tournament_master",
+          "mod_name": "Tournament Master",
+          "base_name": "Tournament Master",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Nomad Armor",
+            "Red Funguian Boots"
+          ]
+        },
+        {
+          "raw_id": "constable_hareck",
+          "mod_name": "Constable Hareck",
+          "base_name": "Constable Hareck",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Leather Jacket",
+            "Hide Boots",
+            "Male Alien one"
+          ]
+        },
+        {
+          "raw_id": "tutorial_trainer",
+          "mod_name": "Training Ground Master",
+          "base_name": "Training Ground Master",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Robe",
+            "Red Funguian Boots"
+          ]
+        },
+        {
+          "raw_id": "ransom_broker_7",
+          "mod_name": "Ransom Broker",
+          "base_name": "Ransom Broker",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Mercenary Outfit",
+            "Hide Boots"
+          ]
+        },
+        {
+          "raw_id": "npc1",
+          "mod_name": "Borcha",
+          "base_name": "Borcha",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Red Funguian Boots",
+            "Knife",
+            "Alien Bandit",
+            "Poncho"
+          ]
+        },
+        {
+          "raw_id": "npc2",
+          "mod_name": "Bill The Tapeworm",
+          "base_name": "Marnid",
+          "diffs": [
+            "name",
+            "inv"
+          ],
+          "first_5_items": [
+            "Linen Tunic",
+            "Hide Boots",
+            "Club",
+            "Bill The Tapeworm Head"
+          ]
+        },
+        {
+          "raw_id": "npc3",
+          "mod_name": "Ymira",
+          "base_name": "Ymira",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Dress",
+            "Woolen Hose",
+            "Knife",
+            "Leather Dress"
+          ]
+        },
+        {
+          "raw_id": "npc4",
+          "mod_name": "Rolf",
+          "base_name": "Rolf",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Leather Jerkin",
+            "Red Funguian Boots",
+            "Sword"
+          ]
+        },
+        {
+          "raw_id": "npc5",
+          "mod_name": "Baheshtur",
+          "base_name": "Baheshtur",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Nomad Vest",
+            "Red Funguian Boots",
+            "Nomad Sabre"
+          ]
+        },
+        {
+          "raw_id": "npc6",
+          "mod_name": "Firentis",
+          "base_name": "Firentis",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Tabard",
+            "Red Funguian Boots",
+            "Sword"
+          ]
+        },
+        {
+          "raw_id": "npc7",
+          "mod_name": "Deshavi",
+          "base_name": "Deshavi",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Wrapping Boots",
+            "Hunting Bow",
+            "Laser Arrows",
+            "Quarter Staff",
+            "Vile Vionaea Mittens"
+          ]
+        },
+        {
+          "raw_id": "npc8",
+          "mod_name": "Matheld",
+          "base_name": "Matheld",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Tribal Warrior Outfit",
+            "Red Funguian Boots",
+            "Nordic Sword",
+            "Were Female"
+          ]
+        },
+        {
+          "raw_id": "npc9",
+          "mod_name": "Alayen",
+          "base_name": "Alayen",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Tabard",
+            "Red Funguian Boots",
+            "Short Sword"
+          ]
+        },
+        {
+          "raw_id": "npc10",
+          "mod_name": "Bunduk",
+          "base_name": "Bunduk",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Padded Leather",
+            "Red Funguian Boots",
+            "Crossbow",
+            "Laser Bolts",
+            "Pickaxe"
+          ]
+        },
+        {
+          "raw_id": "npc11",
+          "mod_name": "Katrin",
+          "base_name": "Katrin",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Falchion",
+            "Space Jacket Female Khaki",
+            "Grey With Hat",
+            "Cowboy Boots"
+          ]
+        },
+        {
+          "raw_id": "npc12",
+          "mod_name": "Jeremus",
+          "base_name": "Jeremus",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Pilgrim Disguise",
+            "Red Funguian Boots",
+            "Staff",
+            "Optikoros Eye"
+          ]
+        },
+        {
+          "raw_id": "npc13",
+          "mod_name": "Nizar",
+          "base_name": "Nizar",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Nomad Robe",
+            "Red Funguian Boots",
+            "Scimitar",
+            "Courser"
+          ]
+        },
+        {
+          "raw_id": "npc14",
+          "mod_name": "Lezalit",
+          "base_name": "Lezalit",
+          "diffs": [
+            "inv"
+          ],
+          "first_5_items": [
+            "Nobleman Outfit",
+            "Red Funguian Boots",
+            "Short Sword",
+            "Alien Gauntlets",
+            "Aquarian Head"
+          ]
+        }
+      ]
+    }
+  },
+  "part3_scenes_buildings_props_audit": {
+    "cda": {
+      "all_brfs_count": 12,
+      "building_brfs_count": 7,
+      "building_brfs": [
+        "fake_houses.brf",
+        "houses1.brf",
+        "town_houses.brf",
+        "town_houses_b.brf",
+        "town_houses_c.brf",
+        "town_houses_d.brf",
+        "village_houses_b.brf"
+      ],
+      "scene_props_added_count": 49,
+      "scene_props_modified_count": 0,
+      "scene_props_added_sample": [
+        "spr_Swadia_street_short",
+        "spr_Swadia_street_long",
+        "spr_Swadia_street_bend",
+        "spr_Swadia_street_cross",
+        "spr_Swadia_street_cross_T",
+        "spr_Swadia_street_end",
+        "spr_Swadia_street_square",
+        "spr_Swadia_bridge_modular_a",
+        "spr_Swadia_bridge_modular_b",
+        "spr_Swadia_stairs_arch_a",
+        "spr_Swadia_door_extension_a",
+        "spr_Swadia_fake_house_a",
+        "spr_Swadia_fake_house_b",
+        "spr_Swadia_fake_house_c",
+        "spr_Swadia_fake_house_d"
+      ],
+      "scene_props_modified_sample": [],
+      "sco_added_count": 0,
+      "sco_modified_count": 5,
+      "sco_modified_files": [
+        "scn_town_16_arena.sco",
+        "scn_town_16_center.sco",
+        "scn_town_4_center.sco",
+        "scn_town_6_center.sco",
+        "scn_town_7_center.sco"
+      ]
+    },
+    "dd": {
+      "all_brfs_count": 4,
+      "building_brfs_count": 0,
+      "building_brfs": [],
+      "scene_props_added_count": 0,
+      "scene_props_modified_count": 0,
+      "scene_props_added_sample": [],
+      "scene_props_modified_sample": [],
+      "sco_added_count": 0,
+      "sco_modified_count": 9,
+      "sco_modified_files": [
+        "scn_castle_17_exterior.sco",
+        "scn_castle_27_exterior.sco",
+        "scn_castle_37_prison.sco",
+        "scn_castle_8_exterior.sco",
+        "scn_town_16_walls.sco",
+        "scn_village_15.sco",
+        "scn_village_32.sco",
+        "scn_village_71.sco",
+        "scn_village_9.sco"
+      ]
+    },
+    "rp": {
+      "all_brfs_count": 20,
+      "building_brfs_count": 0,
+      "building_brfs": [],
+      "scene_props_added_count": 0,
+      "scene_props_modified_count": 0,
+      "scene_props_added_sample": [],
+      "scene_props_modified_sample": [],
+      "sco_added_count": 0,
+      "sco_modified_count": 0,
+      "sco_modified_files": []
+    }
+  },
+  "part4_face_expansion_feasibility": {
+    "dd_faces_differing_from_cda_count": 1,
+    "dd_manface_differing_from_cda": [],
+    "dd_womanface_differing_from_cda": [
+      "womanface_african_aged.dds"
+    ],
+    "rp_faces_differing_from_cda_count": 15,
+    "rp_manface_differing_from_cda": [
+      "manface_1_aged.dds",
+      "manface_2_aged.dds",
+      "manface_3_aged.dds",
+      "manface_4_aged.dds",
+      "manface_5_aged.dds",
+      "manface_midage_2.dds",
+      "manface_young.dds",
+      "manface_young_2.dds",
+      "manface_young_3.dds"
+    ],
+    "rp_womanface_differing_from_cda": [
+      "womanface_2_aged.dds",
+      "womanface_3_aged.dds",
+      "womanface_a.dds",
+      "womanface_african.dds",
+      "womanface_african_old.dds",
+      "womanface_b.dds"
+    ],
+    "brf_3d_head_meshes_counts": {
+      "cda": 8,
+      "dd": 5,
+      "rp": 52
+    },
+    "feasibility_note": "DD differs from CDA on 1 face texture(s) (['womanface_african_aged.dds']). RP differs from CDA on 15 face texture(s): 9 manface + 6 womanface. Expanding module_skins.py face_textures could add 0 DD + 9 RP unique male faces and 1 DD + 6 RP unique female faces."
+  }
+}

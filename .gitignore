@@ -1,0 +1,32 @@
+# Binaries & archives
+*.exe
+*.zip
+*.bz2
+*.bin
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Tooling & Wine prefixes
+.mcp-trash/
+wine_prefix_*/
+_*.exe.extracted/
+dd_mod*
+dd_tail*
+rp_tail*
+
+# Read-only original source directories (excluded from Git)
+Calradia_Dark_Alleys_extracted/
+Death_and_Disease_1003_Mod/
+Death_and_Disease_extracted/
+Red_Planet_1.65_Mod/
+Red_Planet_extracted/
+Red_Planet_Bandit_Wallpaper_extracted/
+Native/
+native_1010/
+native_1174/
+Merged_Mod/
+
+Thumbs.db
