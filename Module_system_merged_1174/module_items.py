@@ -1283,11 +1283,15 @@ from merged_ext_items import merged_ext_items
 _end_idx = next(i for i, it in enumerate(items) if it[0] == "items_end")
 items[_end_idx:_end_idx] = merged_ext_items
 
-# Restrict unrestricted Native medieval combat/armor/mount merchandise to Northern K1..K5
-# so Southern K6..K10 towns exclusively stock off-world RP equipment plus universal trade goods & firearms.
+# Restrict Native medieval gear & black-powder ammo (cartridges) to Northern K1..K5,
+# hide duplicate Native flintlock_pistol from shops (North uses cda_flintlock_pistol/rifle),
+# so North stocks black-powder flintlocks while South K6..K10 exclusively stocks RP sci-fi firearms & rp_cartridges.
 _NORTH_FACS = [fac_kingdom_1, fac_kingdom_2, fac_kingdom_3, fac_kingdom_4, fac_kingdom_5]
-_UNIVERSAL_TYPES = {itp_type_goods, itp_type_pistol, itp_type_musket, itp_type_bullets, itp_type_animal, itp_type_book}
+_UNIVERSAL_TYPES = {itp_type_goods, itp_type_animal, itp_type_book}
 for _it in items:
+  if _it[0] == "flintlock_pistol":
+    _it[3] &= ~itp_merchandise
+    continue
   if not _it[0].startswith(("cda_", "dd_", "rp_")) and (_it[3] & itp_merchandise) and ((_it[3] & 0xFF) not in _UNIVERSAL_TYPES):
     if len(_it) == 8:
       _it.extend([[], _NORTH_FACS])

@@ -15338,7 +15338,8 @@ scripts = [
           (assign, reg0, ":cur_probability"),
           (set_item_probability_in_merchandise, ":cur_goods", ":cur_probability"),
         (try_end),
-        (troop_add_merchandise, "trp_temp_troop", itp_type_goods, ":plunder_amount"),
+        (store_faction_of_party, ":loot_faction", "$g_enemy_party"),
+        (troop_add_merchandise_with_faction, "trp_temp_troop", ":loot_faction", itp_type_goods, ":plunder_amount"),
         (val_add, ":num_looted_items", ":plunder_amount"),
       (try_end),
       
@@ -22260,7 +22261,8 @@ scripts = [
       (try_end),
 
       (troop_clear_inventory, ":merchant_troop"),
-      (troop_add_merchandise, ":merchant_troop", itp_type_goods, ":number_of_items_in_village"),
+      (party_get_slot, ":cur_faction", ":village_no", slot_center_original_faction),
+      (troop_add_merchandise_with_faction, ":merchant_troop", ":cur_faction", itp_type_goods, ":number_of_items_in_village"),
       (troop_ensure_inventory_space, ":merchant_troop", 80),
 
       #Adding 1 prosperity to the village while reducing each 3000 gold from the elder
@@ -48450,7 +48452,8 @@ scripts = [
       (try_end),
 
 	  (troop_clear_inventory, ":cur_merchant"),
-      (troop_add_merchandise, ":cur_merchant", itp_type_goods, ":number_of_items_in_town"),
+      (party_get_slot, ":cur_faction", ":cur_center", slot_center_original_faction),
+      (troop_add_merchandise_with_faction, ":cur_merchant", ":cur_faction", itp_type_goods, ":number_of_items_in_town"),
 
       (troop_ensure_inventory_space, ":cur_merchant", 20),
       (troop_sort_inventory, ":cur_merchant"),

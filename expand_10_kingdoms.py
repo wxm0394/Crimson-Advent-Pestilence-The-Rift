@@ -1270,6 +1270,26 @@ def patch_audit_fixes(ms_dir):
             '      (troop_add_merchandise_with_faction, ":cur_merchant", ":cur_faction", itp_type_bullets, 2),'
         )
         stxt = _replace_once(stxt, old_wep, new_wep, "scripts weaponsmith firearms")
+    # Goods merchants & loot: use troop_add_merchandise_with_faction to separate North/South specialty goods
+    stxt = stxt.replace(
+        '        (troop_add_merchandise, "trp_temp_troop", itp_type_goods, ":plunder_amount"),',
+        '        (store_faction_of_party, ":loot_faction", "$g_enemy_party"),\n'
+        '        (troop_add_merchandise_with_faction, "trp_temp_troop", ":loot_faction", itp_type_goods, ":plunder_amount"),'
+    )
+    stxt = stxt.replace(
+        '      (troop_clear_inventory, ":merchant_troop"),\n'
+        '      (troop_add_merchandise, ":merchant_troop", itp_type_goods, ":number_of_items_in_village"),',
+        '      (troop_clear_inventory, ":merchant_troop"),\n'
+        '      (party_get_slot, ":cur_faction", ":village_no", slot_center_original_faction),\n'
+        '      (troop_add_merchandise_with_faction, ":merchant_troop", ":cur_faction", itp_type_goods, ":number_of_items_in_village"),'
+    )
+    stxt = stxt.replace(
+        '\t  (troop_clear_inventory, ":cur_merchant"),\n'
+        '      (troop_add_merchandise, ":cur_merchant", itp_type_goods, ":number_of_items_in_town"),',
+        '\t  (troop_clear_inventory, ":cur_merchant"),\n'
+        '      (party_get_slot, ":cur_faction", ":cur_center", slot_center_original_faction),\n'
+        '      (troop_add_merchandise_with_faction, ":cur_merchant", ":cur_faction", itp_type_goods, ":number_of_items_in_town"),'
+    )
     if '"p_town_23", slot_center_pottery_kilns' not in stxt:
         old_econ = (
             '\t(party_set_slot, "p_town_22", slot_center_pottery_kilns, 12),\t\t\n'
@@ -1390,8 +1410,11 @@ def patch_audit_fixes(ms_dir):
         mitxt = mitxt.rstrip() + (
             "\n\n# Restrict unrestricted Native medieval combat/armor/mount merchandise to Northern K1..K5\n"
             "_NORTH_FACS = [fac_kingdom_1, fac_kingdom_2, fac_kingdom_3, fac_kingdom_4, fac_kingdom_5]\n"
-            "_UNIVERSAL_TYPES = {itp_type_goods, itp_type_pistol, itp_type_musket, itp_type_bullets, itp_type_animal, itp_type_book}\n"
+            "_UNIVERSAL_TYPES = {itp_type_goods, itp_type_animal, itp_type_book}\n"
             "for _it in items:\n"
+            "  if _it[0] == 'flintlock_pistol':\n"
+            "    _it[3] &= ~itp_merchandise\n"
+            "    continue\n"
             "  if not _it[0].startswith(('cda_', 'dd_', 'rp_')) and (_it[3] & itp_merchandise) and ((_it[3] & 0xFF) not in _UNIVERSAL_TYPES):\n"
             "    if len(_it) == 8:\n"
             "      _it.extend([[], _NORTH_FACS])\n"
