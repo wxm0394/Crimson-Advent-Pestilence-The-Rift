@@ -919,6 +919,14 @@ def complete_native_1174_base():
         if os.path.exists(p):
             preserved_txt[fname] = file_sha256(p)
 
+    skip_native_files = {
+        ("Data", "Readme.txt"),
+        ("Music", "Readme.txt"),
+        ("Sounds", "Readme.txt"),
+        ("languages", "Readme.txt"),
+        ("SceneObj", "scn_test_multi.sco"),
+        ("SceneObj", "scn_town_1_siege.sco"),
+    }
     copied_dirs = []
     for dname in ("Data", "SceneObj", "Sounds", "Music", "languages"):
         src_dir = os.path.join(DIR_NATIVE_1174, dname)
@@ -929,9 +937,13 @@ def complete_native_1174_base():
         count = 0
         for root, _, files in os.walk(src_dir):
             rel_root = os.path.relpath(root, src_dir)
+            if dname == "languages" and (rel_root == "jp" or rel_root.startswith("jp" + os.sep)):
+                continue
             out_root = dst_dir if rel_root == "." else os.path.join(dst_dir, rel_root)
             os.makedirs(out_root, exist_ok=True)
             for fn in files:
+                if rel_root == "." and (dname, fn) in skip_native_files:
+                    continue
                 src_f = os.path.join(root, fn)
                 dst_f = os.path.join(out_root, fn)
                 # For SceneObj, always refresh from Native first so CDA overlay is idempotent
@@ -939,6 +951,14 @@ def complete_native_1174_base():
                     shutil.copy2(src_f, dst_f)
                     count += 1
         copied_dirs.append({"dir": dname, "files_copied": count})
+    # Ensure deprecated Native junk files/dirs removed in repo hygiene stay absent
+    for dname, fn in skip_native_files:
+        p_rm = os.path.join(TARGET_DIR, dname, fn)
+        if os.path.isfile(p_rm):
+            os.remove(p_rm)
+    jp_dir = os.path.join(TARGET_DIR, "languages", "jp")
+    if os.path.isdir(jp_dir):
+        shutil.rmtree(jp_dir)
 
     copied_files = []
     non_compiled_files = [

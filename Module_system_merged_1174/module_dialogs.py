@@ -149,7 +149,7 @@ dialogs = [
                        (assign, "$g_comment_found", reg0),
                      (try_end),
 
-                     (troop_get_type, reg65, "$g_talk_troop"),
+                     (troop_get_type, reg65, "$g_talk_troop"), (val_mod, reg65, 2),
                      (try_begin),
                        (faction_slot_eq,"$g_talk_troop_faction",slot_faction_leader,"$g_talk_troop"),
                        (str_store_string,s64,"@{reg65?my Lady:my Lord}"), #bug fix
@@ -199,9 +199,9 @@ dialogs = [
                         (call_script, "script_setup_talk_info"),
                     (try_end),
 	   
-					(troop_get_type, reg65, "$g_talk_troop"),
+					(troop_get_type, reg65, "$g_talk_troop"), (val_mod, reg65, 2),
                            
-                    (troop_get_type, reg65, "$g_talk_troop"),
+                    (troop_get_type, reg65, "$g_talk_troop"), (val_mod, reg65, 2),
                     (try_begin),
                         (faction_slot_eq,"$g_talk_troop_faction",slot_faction_leader,"$g_talk_troop"),
                         (str_store_string,s64,"@{reg65?my Lady:my Lord}"), #bug fix
@@ -226,7 +226,7 @@ dialogs = [
                                (call_script, "script_setup_talk_info_companions"),
                            (try_end),
                                
-                     (troop_get_type, reg65, "$g_talk_troop"),
+                     (troop_get_type, reg65, "$g_talk_troop"), (val_mod, reg65, 2),
                      (try_begin),
                        (faction_slot_eq,"$g_talk_troop_faction",slot_faction_leader,"$g_talk_troop"),
                        (str_store_string,s64,"@{reg65?my Lady:my Lord}"), #bug fix
@@ -384,7 +384,7 @@ dialogs = [
        (str_store_troop_name, s11, ":new_owner"),
      (try_end),
      (str_store_party_name, s1, "$g_center_taken_by_player_faction"),
-     (troop_get_type, reg3, ":new_owner"),
+     (troop_get_type, reg3, ":new_owner"), (val_mod, reg3, 2),
      ],
    "As you wish, {sire/my lady}. {reg6?I:{reg7?You:{s11}}} will be the new {reg3?lady:lord} of {s1}.", "close_window",
    [
@@ -408,7 +408,7 @@ dialogs = [
        (str_store_troop_name, s11, ":new_owner"),
      (try_end),
      (str_store_party_name, s1, "$g_center_taken_by_player_faction"),
-     (troop_get_type, reg3, ":new_owner"),
+     (troop_get_type, reg3, ":new_owner"), (val_mod, reg3, 2),
      
      (assign, "$g_center_taken_by_player_faction", -1),	 	           
 
@@ -491,7 +491,7 @@ dialogs = [
        (str_store_troop_name, s11, ":new_owner"),
      (try_end),
      (str_store_party_name, s1, "$g_center_taken_by_player_faction"),
-     (troop_get_type, reg3, ":new_owner"),
+     (troop_get_type, reg3, ":new_owner"), (val_mod, reg3, 2),
      ],
    "Hmmm. All right, {playername}. I value your counsel highly. {reg6?I:{reg7?You:{s11}}} will be the new {reg3?lady:lord} of {s1}.", "close_window",
    [
@@ -547,7 +547,7 @@ dialogs = [
        (str_store_troop_name, s11, ":new_owner"),
      (try_end),
      (str_store_party_name, s1, "$g_center_taken_by_player_faction"),
-     (troop_get_type, reg3, ":new_owner"),
+     (troop_get_type, reg3, ":new_owner"), (val_mod, reg3, 2),
      
      (assign, "$g_center_taken_by_player_faction", -1),	 	           
 
@@ -2880,7 +2880,7 @@ dialogs = [
 #		(troop_set_slot, "$g_talk_troop", slot_troop_readiness_to_follow_orders, 100), 
 		
 		(str_store_troop_name_plural, s12, "$g_talk_troop"),
-		(troop_get_type, ":is_female", "$g_talk_troop"),
+		(troop_get_type, ":is_female", "$g_talk_troop"), (val_mod, ":is_female", 2),
 		(try_begin),
 			(eq, "$g_talk_troop", "trp_npc10"),
 			(str_store_string, s14, "str_tribune_s12"),
@@ -3348,7 +3348,7 @@ dialogs = [
 
    [anyone,"offer_gift_quest_complete", [
    (quest_get_slot, ":target_troop", "qst_offer_gift", slot_quest_target_troop),
-   (troop_get_type, reg4, ":target_troop"),
+   (troop_get_type, reg4, ":target_troop"), (val_mod, reg4, 2),
    ],
    "Ah, let me take those. Hopefully this will mend the quarrel between you two. You may wish to speak to {reg4?her:him}, and see if I had any success.", "close_window",[
    (quest_set_slot, "qst_offer_gift", slot_quest_current_state, 2),
@@ -3797,7 +3797,7 @@ dialogs = [
    [
    (troop_get_slot, ":spouse", "trp_player", slot_troop_spouse),
    (gt, ":spouse", 0),
-   (troop_get_type, ":is_female", ":spouse"),
+   (troop_get_type, ":is_female", ":spouse"), (val_mod, ":is_female", 2),
    (neg|troop_slot_eq, ":spouse", slot_troop_occupation, slto_kingdom_hero),
    (eq, ":is_female", 1),
    (str_store_troop_name, s4, ":spouse"),
@@ -4001,7 +4001,7 @@ dialogs = [
    [anyone, "minister_indict_confirm",
    [
    (str_store_troop_name, s4, "$lord_selected"),
-   (troop_get_type, reg4, "$lord_selected"),
+   (troop_get_type, reg4, "$lord_selected"), (val_mod, reg4, 2),
    ], "Think carefully on this, {sire/my lady}. If you indict {s4} for treason unjustly, you may find that others become nervous about serving you. On the other hand, if you truly believe that {reg4?she:he} is about to betray you, then perhaps it is best to move first, to secure control of {reg4?her:his} fortresses.", "minister_indict_confirm_answer",
    []],   
 
@@ -4100,7 +4100,7 @@ dialogs = [
        (str_store_troop_name, s11, ":new_owner"),
      (try_end),
      (str_store_party_name, s1, "$g_center_taken_by_player_faction"),
-     (troop_get_type, reg3, ":new_owner"),
+     (troop_get_type, reg3, ":new_owner"), (val_mod, reg3, 2),
      ],
    "As you wish, {sire/my lady}. {reg6?I:{reg7?You:{s11}}} will be the new {reg3?lady:lord} of {s1}.", "minister_issues",
    [
@@ -4140,7 +4140,7 @@ dialogs = [
        (str_store_troop_name, s11, ":new_owner"),
      (try_end),
      (str_store_party_name, s1, "$g_center_taken_by_player_faction"),
-     (troop_get_type, reg3, ":new_owner"),
+     (troop_get_type, reg3, ":new_owner"), (val_mod, reg3, 2),
      ],
    "Hmmm. All right, {playername}. I value your counsel highly. {reg6?I:{reg7?You:{s11}}} will be the new {reg3?lady:lord} of {s1}.", "close_window",
    [
@@ -4173,7 +4173,7 @@ dialogs = [
        (str_store_troop_name, s11, ":new_owner"),
      (try_end),
      (str_store_party_name, s1, "$g_center_taken_by_player_faction"),
-     (troop_get_type, reg3, ":new_owner"),
+     (troop_get_type, reg3, ":new_owner"), (val_mod, reg3, 2),
      (assign, "$g_center_taken_by_player_faction", -1),	 	 
      ]],
 
@@ -4364,7 +4364,7 @@ dialogs = [
   [anyone|plyr, "companion_personalityclash2_response", [
       (troop_get_slot, ":object", "$map_talk_troop", slot_troop_personalityclash2_object),
       (str_store_troop_name, s11, ":object"),
-      (troop_get_type, reg11, ":object"),
+      (troop_get_type, reg11, ":object"), (val_mod, reg11, 2),
       ],  "{s11} is a valuable member of this company. I don't want you picking any more fights with {reg11?her:him}.", "close_window", [
                     (troop_set_slot, "$map_talk_troop", slot_troop_personalityclash2_state, pclash_penalty_to_self),
           ]],
@@ -4372,7 +4372,7 @@ dialogs = [
   [anyone|plyr, "companion_personalityclash2_response", [
       (troop_get_slot, ":object", "$map_talk_troop", slot_troop_personalityclash2_object),
       (str_store_troop_name, s11, ":object"),
-      (troop_get_type, reg11, ":object"),
+      (troop_get_type, reg11, ":object"), (val_mod, reg11, 2),
       ],  "Tell {s11} you have my support in this, and {reg11?she:he} should hold {reg11?her:his} tongue.", "close_window", [
                     (troop_set_slot, "$map_talk_troop", slot_troop_personalityclash2_state, pclash_penalty_to_other),
           ]],
@@ -4433,7 +4433,7 @@ dialogs = [
   [anyone|plyr, "companion_personalityclash_response", [
       (troop_get_slot, ":object", "$map_talk_troop", slot_troop_personalityclash_object),
       (str_store_troop_name, s11, ":object"),
-      (troop_get_type, reg11, ":object"),
+      (troop_get_type, reg11, ":object"), (val_mod, reg11, 2),
       ],  "{s11} is a capable member of this company. I don't want you picking any more fights with {reg11?her:him}.", "close_window", [
                     (troop_set_slot, "$map_talk_troop", slot_troop_personalityclash_state, pclash_penalty_to_self),
           ]],
@@ -4441,7 +4441,7 @@ dialogs = [
   [anyone|plyr, "companion_personalityclash_response", [
       (troop_get_slot, ":object", "$map_talk_troop", slot_troop_personalityclash_object),
       (str_store_troop_name, s11, ":object"),
-      (troop_get_type, reg11, ":object"),
+      (troop_get_type, reg11, ":object"), (val_mod, reg11, 2),
       ],  "Tell {s11} you have my support in this, and {reg11?she:he} should hold {reg11?her:his} tongue.", "close_window", [
                     (troop_set_slot, "$map_talk_troop", slot_troop_personalityclash_state, pclash_penalty_to_other),
           ]],
@@ -4599,10 +4599,10 @@ dialogs = [
      (call_script, "script_end_quest", "qst_rebel_against_kingdom"),
 
      (try_begin),
-       (troop_get_type, ":is_female", "trp_player"),
+       (troop_get_type, ":is_female", "trp_player"), (val_mod, ":is_female", 2),
        (eq, ":is_female", 1),
 
-       (troop_get_type, ":is_female", "$g_talk_troop"),
+       (troop_get_type, ":is_female", "$g_talk_troop"), (val_mod, ":is_female", 2),
        (eq, ":is_female", 1),	   
 
        (unlock_achievement, ACHIEVEMENT_GIRL_POWER),
@@ -5302,7 +5302,7 @@ dialogs = [
 	
 	(str_store_troop_name, s15, ":other_prisoner"),
 	
-	(troop_get_type, reg4, ":other_prisoner"),
+	(troop_get_type, reg4, ":other_prisoner"), (val_mod, reg4, 2),
 	(str_store_string, s14, "str__s15_is_also_being_held_here_and_you_may_wish_to_see_if_reg4shehe_will_join_us"), 
   (try_end),
   ],
@@ -5571,7 +5571,7 @@ dialogs = [
         (troop_set_slot, "$g_talk_troop", slot_troop_occupation, slto_kingdom_hero),
 		(call_script, "script_change_troop_faction", "$g_talk_troop", ":new_faction"),
 	
-		(troop_get_type, reg4, "$g_talk_troop"),
+		(troop_get_type, reg4, "$g_talk_troop"), (val_mod, reg4, 2),
 		(display_message, "str_lord_defects_ordinary"),
 	(else_try),
 		(call_script, "script_change_troop_faction", "$g_talk_troop", "fac_outlaws"),
@@ -5766,7 +5766,7 @@ dialogs = [
 
 
   [anyone|plyr ,"pretender_rebellion_ready", [
-                     (troop_get_type, reg3, "$g_talk_troop"),
+                     (troop_get_type, reg3, "$g_talk_troop"), (val_mod, reg3, 2),
                      ],
    "I am ready to pledge myself to your cause, {reg3?my lady:sir}.", "lord_give_oath_2", [
      ]],
@@ -5961,7 +5961,7 @@ dialogs = [
   [anyone ,"start", [(troop_slot_eq,"$g_talk_troop",slot_troop_met, 2),
                      (gt, "$g_talk_troop_relation", 10),
 					 (gt, "$g_time_since_last_talk", 3),
-					 (troop_get_type, ":is_female", "trp_player"),
+					 (troop_get_type, ":is_female", "trp_player"), (val_mod, ":is_female", 2),
 					 (eq, ":is_female", 1),
 					 (troop_slot_eq, "trp_player", slot_troop_spouse, -1),
 					 (troop_slot_eq, "trp_player", slot_troop_betrothed, -1),
@@ -6004,7 +6004,7 @@ dialogs = [
   [anyone ,"start", [(troop_slot_eq,"$g_talk_troop",slot_troop_met, 2),
                      (gt, "$g_time_since_last_talk", 24),
                      (gt, "$g_talk_troop_relation", 0),
-					 (troop_get_type, ":is_female", "trp_player"),
+					 (troop_get_type, ":is_female", "trp_player"), (val_mod, ":is_female", 2),
 					 (eq, ":is_female", 1),
 					 (troop_slot_eq, "trp_player", slot_troop_spouse, -1),
 					 (troop_slot_eq, "trp_player", slot_troop_betrothed, -1),
@@ -6017,7 +6017,7 @@ dialogs = [
 					
   [anyone ,"start", [(troop_slot_eq,"$g_talk_troop",slot_troop_met, 2),
                      (gt, "$g_talk_troop_relation", 0),
-					 (troop_get_type, ":is_female", "trp_player"),
+					 (troop_get_type, ":is_female", "trp_player"), (val_mod, ":is_female", 2),
 					 (eq, ":is_female", 1),
                      ],
    "My lady, I am always your humble servant", "lord_start",  [
@@ -7147,7 +7147,7 @@ dialogs = [
 						(troop_slot_ge, "trp_player", slot_troop_renown, 250),
 						(neg|troop_slot_ge, "trp_player", slot_troop_spouse, kingdom_ladies_begin),
 						
-						(troop_get_type, ":is_female", "trp_player"),
+						(troop_get_type, ":is_female", "trp_player"), (val_mod, ":is_female", 2),
 						(eq, ":is_female", 0),
 						
 						(assign, ":third_party_introduce", 0),
@@ -7187,7 +7187,7 @@ dialogs = [
 						(assign, ":third_party_introduce", 0),
 						
 						(neg|troop_slot_ge, "trp_player", slot_troop_spouse, kingdom_ladies_begin),
-						(troop_get_type, ":is_female", "trp_player"),
+						(troop_get_type, ":is_female", "trp_player"), (val_mod, ":is_female", 2),
 						(eq, ":is_female", 0),
 						
 						(try_for_range, ":lady", kingdom_ladies_begin, kingdom_ladies_end),
@@ -7420,7 +7420,7 @@ dialogs = [
 
    [anyone,"offer_gift_quest_complete", [
    (quest_get_slot, ":target_troop", "qst_offer_gift", slot_quest_target_troop),
-   (troop_get_type, reg4, ":target_troop"),
+   (troop_get_type, reg4, ":target_troop"), (val_mod, reg4, 2),
    ],
    "Ah, let me take those. Hopefully this will mend the quarrel between you two. You may wish to speak to {reg4?her:him}, and see if I had any success.", "close_window",[
    (quest_set_slot, "qst_offer_gift", slot_quest_current_state, 2),
@@ -7662,7 +7662,7 @@ dialogs = [
    "{s9}", "lord_respond_to_insult",[
 
         (try_begin),
-            (troop_get_type, ":is_female", "trp_player"),
+            (troop_get_type, ":is_female", "trp_player"), (val_mod, ":is_female", 2),
             (eq, ":is_female", 1),
             (unlock_achievement, ACHIEVEMENT_SASSY),
         (try_end),
@@ -8472,7 +8472,7 @@ dialogs = [
 
 	(is_between, "$supported_pretender", pretenders_begin, pretenders_end),
 	(troop_slot_eq, "$supported_pretender", slot_troop_original_faction, "$g_talk_troop_faction"),
-	(troop_get_type, reg3, "$supported_pretender"),
+	(troop_get_type, reg3, "$supported_pretender"), (val_mod, reg3, 2),
 	(str_store_troop_name, s16, "$supported_pretender"),
     (eq, "$skip_lord_assumes_argument", 0),
     
@@ -8625,7 +8625,7 @@ dialogs = [
   [anyone|plyr,"lord_recruit_2", [
   (troop_slot_eq, "$g_talk_troop", slot_troop_spouse, "trp_player"),
   (neq, "$players_kingdom", "fac_player_supporters_faction"),
-  (troop_get_type, ":type", "$g_talk_troop"),
+  (troop_get_type, ":type", "$g_talk_troop"), (val_mod, ":type", 2),
   (eq, ":type", 0),
   (faction_get_slot, ":faction_leader", "$g_encountered_party_faction", slot_faction_leader),
   (str_store_troop_name, s11, ":faction_leader"),
@@ -8882,7 +8882,7 @@ dialogs = [
     (assign, ":liege_relation", reg0),
     
     (str_store_troop_name, s15, ":leader"),
-	(troop_get_type, reg15, ":leader"),
+	(troop_get_type, reg15, ":leader"), (val_mod, reg15, 2),
 	
     (try_begin),
       (troop_slot_eq, "$g_talk_troop", slot_lord_reputation_type, lrep_upstanding),
@@ -9142,7 +9142,7 @@ dialogs = [
    [anyone, "lord_recruit_3_dilemma_1", [ #explain the political dilemma
     (troop_get_slot, ":players_liege", "$g_talk_troop", slot_lord_recruitment_candidate),
 	(str_store_troop_name, s45, ":players_liege"),
-    (troop_get_type, reg3, ":players_liege"),
+    (troop_get_type, reg3, ":players_liege"), (val_mod, reg3, 2),
 	
     (faction_get_slot, ":current_liege", "$g_talk_troop_faction", slot_faction_leader),
 	(str_store_troop_name, s46, ":current_liege"),
@@ -9192,7 +9192,7 @@ dialogs = [
    [   
      (troop_get_slot, ":recruitment_candidate", "$g_talk_troop", slot_lord_recruitment_candidate),
 	 (try_begin),
-       (troop_get_type, ":is_female", ":recruitment_candidate"),
+       (troop_get_type, ":is_female", ":recruitment_candidate"), (val_mod, ":is_female", 2),
        (str_store_string, s45, "str_he"),
        (str_store_string, s47, "str_king"),
 		
@@ -9743,7 +9743,7 @@ dialogs = [
         (call_script, "script_troop_change_relation_with_troop", "trp_player", ":other_liege", -3),
       (try_end),
       
-      (troop_get_type, reg4, ":recruitment_candidate"),
+      (troop_get_type, reg4, ":recruitment_candidate"), (val_mod, reg4, 2),
       (try_begin),
         (eq, ":recruitment_candidate", "trp_player"),
         (str_store_string, s4, "@you"),
@@ -9973,7 +9973,7 @@ dialogs = [
                             (ge, ":cur_day", ":quest_target_amount"),
                             (quest_get_slot, ":quest_target_troop", "qst_lend_companion", slot_quest_target_troop),
                             (str_store_troop_name,s14,":quest_target_troop"),
-                            (troop_get_type, reg3, ":quest_target_troop"),
+                            (troop_get_type, reg3, ":quest_target_troop"), (val_mod, reg3, 2),
                             ],
    "I should like {s14} returned to me, {s65}, if you no longer require {reg3?her:his} services.", "lord_lend_companion_end",
    []],
@@ -9990,7 +9990,7 @@ dialogs = [
     (add_xp_as_reward, 100),
     (call_script, "script_end_quest", "qst_lend_companion"),
     (str_store_troop_name,s14,":quest_target_troop"),
-    (troop_get_type, reg3, ":quest_target_troop"),
+    (troop_get_type, reg3, ":quest_target_troop"), (val_mod, reg3, 2),
     ]],
    
   [anyone|plyr,"lord_talk",[(check_quest_active,"qst_collect_debt"),
@@ -11003,7 +11003,7 @@ dialogs = [
         (neq, ":besieging_party", "$g_talk_troop_party"),
 		(party_stack_get_troop_id, ":siege_commander", ":besieging_party", 0),
 		(str_store_troop_name, s4, ":siege_commander"),
-		(troop_get_type, reg4, ":siege_commander"),
+		(troop_get_type, reg4, ":siege_commander"), (val_mod, reg4, 2),
 		],
    "{s4} is directing this siege. I suggest you speak to {reg4?her:him}", "lord_pretalk",
    []],
@@ -11674,7 +11674,7 @@ dialogs = [
   [anyone|plyr,"lord_talk_ask_something_2", [ 
 	(neg|troop_slot_eq, "$g_talk_troop", slot_lord_granted_courtship_permission, 1),
 	(neg|troop_slot_ge, "trp_player", slot_troop_spouse, active_npcs_begin),
-	(troop_get_type, ":is_female", "$g_talk_troop"),
+	(troop_get_type, ":is_female", "$g_talk_troop"), (val_mod, ":is_female", 2),
 	(neq, ":is_female", 1),
   ],
    "What would it take to cement a lasting alliance with your house?", "lord_talk_ask_marriage_1",[]],
@@ -12526,12 +12526,12 @@ dialogs = [
   [anyone,"lord_talk_ask_marriage_1", [
     (assign, "$marriage_candidate", -1),
 	(try_begin),
-		(troop_get_type, ":is_female", "trp_player"),
+		(troop_get_type, ":is_female", "trp_player"), (val_mod, ":is_female", 2),
 		(eq, ":is_female", 1),
 		(troop_slot_eq, "$g_talk_troop", slot_troop_spouse, -1),
 		(assign, "$marriage_candidate", "$g_talk_troop"),
 	(else_try),	
-		(troop_get_type, ":is_female", "trp_player"),
+		(troop_get_type, ":is_female", "trp_player"), (val_mod, ":is_female", 2),
 		(eq, ":is_female", 0),
 		(assign, "$marriage_candidate", -1),
 		(try_for_range, ":lady", kingdom_ladies_begin, kingdom_ladies_end),
@@ -12556,7 +12556,7 @@ dialogs = [
    ]],
 								
   [anyone,"lord_talk_ask_marriage_1", [
-  (troop_get_type, ":type", "trp_player"),
+  (troop_get_type, ":type", "trp_player"), (val_mod, ":type", 2),
   (eq, ":type", 0),
   ],
    "{s15}",
@@ -12577,7 +12577,7 @@ dialogs = [
   (neg|troop_slot_ge, "trp_player", slot_troop_spouse, 1),
   (neg|troop_slot_ge, "trp_player", slot_troop_betrothed, 1),
 
-  (troop_get_type, ":is_female", "trp_player"),
+  (troop_get_type, ":is_female", "trp_player"), (val_mod, ":is_female", 2),
   (eq, ":is_female", 0),
   
   (str_clear, s15),
@@ -12847,7 +12847,7 @@ dialogs = [
                             (gt, ":pretender", 0),
                             (troop_slot_ge, ":pretender", slot_troop_met, 1),
                             (str_store_troop_name, s45, ":pretender"),
-                            (troop_get_type, reg3, ":pretender"),
+                            (troop_get_type, reg3, ":pretender"), (val_mod, reg3, 2),
                              ],
    "I have met in my travels one who calls {reg3?herself:himself} {s45}...", "liege_defends_claim_1",[
        ]],
@@ -13308,7 +13308,7 @@ dialogs = [
   [anyone,"lord_ask_enter_service", [(lt, "$g_talk_troop_effective_relation", -5)], "I accept oaths only from those I can trust to keep them, {playername}.", "lord_pretalk",[]],
 
   [anyone,"lord_ask_enter_service", [
-  (troop_get_type, ":type", "trp_player"),
+  (troop_get_type, ":type", "trp_player"), (val_mod, ":type", 2),
   (eq, ":type", 1),
   
   
@@ -13366,7 +13366,7 @@ dialogs = [
      (val_add, ":vassal_potential", ":center_affect"),
      (ge, ":vassal_potential", 150),
      (try_begin),
-	   (troop_get_type, ":is_female", "trp_player"),
+	   (troop_get_type, ":is_female", "trp_player"), (val_mod, ":is_female", 2),
 	   (eq, ":is_female", 0),
        (eq, ":num_centers_owned", 0),
        (call_script, "script_get_poorest_village_of_faction", "$g_talk_troop_faction"),
@@ -13386,7 +13386,7 @@ dialogs = [
   [anyone|plyr,"lord_give_oath_1", [],  "Forgive me, {s65}, I must give the matter more thought first...", "lord_give_oath_give_up", []],
 
   [anyone,"lord_give_oath_give_up", [
-  (troop_get_type, ":type", "trp_player"),
+  (troop_get_type, ":type", "trp_player"), (val_mod, ":type", 2),
   (eq, ":type", 1),
   ],  "Take whatever time you need, my lady.", "lord_pretalk", []],
 
@@ -13516,7 +13516,7 @@ dialogs = [
 
   [anyone|plyr,"lord_give_conclude", 
   [
-    (troop_get_type, reg39, "$g_talk_troop"),
+    (troop_get_type, reg39, "$g_talk_troop"), (val_mod, reg39, 2),
     (try_begin), #activate husband as pretender
       (troop_slot_eq, "$g_talk_troop", slot_troop_spouse, "trp_player"),
       (str_store_string, s41, "str_very_well__you_are_now_my_liege_as_well_as_my_husband"),
@@ -14360,7 +14360,7 @@ Hand over my {reg19} denars, if you please, and end our business together.", "lo
 		(ge, ":cur_hours", ":week_past_last_offer_time"),
 		
 		
-	(troop_get_type, ":type", "trp_player"),
+	(troop_get_type, ":type", "trp_player"), (val_mod, ":type", 2),
 	(this_or_next|eq, ":type", 0),
 	(this_or_next|troop_slot_eq, "$g_talk_troop", slot_lord_reputation_type, lrep_cunning),
 		(troop_slot_eq, "$g_talk_troop", slot_lord_reputation_type, lrep_goodnatured),
@@ -14383,7 +14383,7 @@ Hand over my {reg19} denars, if you please, and end our business together.", "lo
                                      (str_store_faction_name, s9, "$g_talk_troop_faction"),
                                      (str_store_troop_name, s10, ":faction_leader"),
 
-									 (troop_get_type, ":is_female", "trp_player"),
+									 (troop_get_type, ":is_female", "trp_player"), (val_mod, ":is_female", 2),
 									 (try_begin),
 										(eq, ":is_female", 3), #disabled
 										(troop_slot_eq, "$g_talk_troop", slot_lord_reputation_type, lrep_martial),
@@ -14453,13 +14453,13 @@ Hand over my {reg19} denars, if you please, and end our business together.", "lo
   [anyone|plyr,"lord_mercenary_elaborate_1", [], "Apologies, my sword is not for hire.", "lord_mercenary_service_reject", []],
 
   
-  [anyone,"lord_mercenary_elaborate_castle", [(troop_get_type, ":type", "trp_player"),(eq, ":type", 1),
+  [anyone,"lord_mercenary_elaborate_castle", [(troop_get_type, ":type", "trp_player"), (val_mod, ":type", 2),(eq, ":type", 1),
   (faction_slot_eq, "$g_talk_troop_faction", slot_faction_leader, "$g_talk_troop")
   ],
    "Only my loyal vassals can own lands and castles in my realm -- and all my vassals are men. I am not inclined to depart from this tradition without a very good reason. If you prove yourself in battle, you can swear an oath of homage to me and become my vassal. We may then discuss how you may obtain a castle.",
    "lord_mercenary_elaborate_1", []],
 
-  [anyone,"lord_mercenary_elaborate_castle", [(troop_get_type, ":type", "trp_player"),(eq, ":type", 1),
+  [anyone,"lord_mercenary_elaborate_castle", [(troop_get_type, ":type", "trp_player"), (val_mod, ":type", 2),(eq, ":type", 1),
   ],
    "Hmm... Only loyal vassals of {s10} can own lands and castles. While kings will sometimes accept vassalage from men who prove themselves in battle, and grant them land, I have never heard of a king who gave fiefs to women. You had best discuss that issue with {s10} himself.",
    "lord_mercenary_elaborate_1", []],
@@ -14506,7 +14506,7 @@ Hand over my {reg19} denars, if you please, and end our business together.", "lo
   [anyone,"lord_request_mission_ask", [
   (this_or_next|troop_slot_eq, "$g_talk_troop", slot_troop_met, 2),
 	(troop_slot_eq, "trp_player", slot_troop_betrothed, "$g_talk_troop"),
-  (troop_get_type, ":is_female", "trp_player"),
+  (troop_get_type, ":is_female", "trp_player"), (val_mod, ":is_female", 2),
   (eq, ":is_female", 1),
   ],
    "My lady, by the traditions of courtship, I should be offering my services to you. Unfortunately, I have little time right now, so I beg you to take this declaration of my esteem in its place.", "lord_pretalk",[]],
@@ -15173,7 +15173,7 @@ I suppose there are plenty of bounty hunters around to get the job done . . .", 
    []],
   [anyone,"quest_meet_spy_in_enemy_town_accepted_3", [(quest_get_slot, ":quest_target_center", "$random_quest_no", slot_quest_target_center),
                                                       (str_store_party_name_link, s13, ":quest_target_center"),
-                                                      (troop_get_type, reg7, "$spy_quest_troop"),
+                                                      (troop_get_type, reg7, "$spy_quest_troop"), (val_mod, reg7, 2),
                                                       (quest_get_slot, ":secret_sign", "$random_quest_no", slot_quest_target_amount),
                                                       (store_sub, ":countersign", ":secret_sign", secret_signs_begin),
                                                       (val_add, ":countersign", countersigns_begin),
@@ -15389,7 +15389,7 @@ I suppose there are plenty of bounty hunters around to get the job done . . .", 
        (str_store_troop_name_link,s9,"$g_talk_troop"),
        (str_store_troop_name,s3,":quest_target_troop"),
        (setup_quest_text,"$random_quest_no"),
-       (troop_get_type, reg3, ":quest_target_troop"),
+       (troop_get_type, reg3, ":quest_target_troop"), (val_mod, reg3, 2),
        (str_store_string, s2, "@{s9} asked you to lend your companion {s3} to him for a week."),
     ]],
   [anyone|plyr,"lord_tell_mission_lend_companion", [],
@@ -15693,7 +15693,7 @@ I suppose there are plenty of bounty hunters around to get the job done . . .", 
      (str_store_troop_name_link,1,"$g_talk_troop"),
 ##     (str_store_party_name,2,"$g_encountered_party"),
      (str_store_troop_name,3,":quest_object_troop"),
-     (troop_get_type, reg3, ":quest_object_troop"),
+     (troop_get_type, reg3, ":quest_object_troop"), (val_mod, reg3, 2),
      (setup_quest_text,"$random_quest_no"),
 ##     (try_begin),
 ##       (is_between, "$g_encountered_party", centers_begin, centers_end),
@@ -15712,7 +15712,7 @@ I suppose there are plenty of bounty hunters around to get the job done . . .", 
    "We'll meet again.", "close_window",[]],
 
  [anyone|auto_proceed,"lord_leave", [
-	(troop_get_type, ":type", "trp_player"),
+	(troop_get_type, ":type", "trp_player"), (val_mod, ":type", 2),
 	(eq, ":type", 1),
 	(call_script, "script_troop_get_romantic_chemistry_with_troop", "trp_player", "$g_talk_troop"),
 	(gt, reg0, 7),
@@ -15780,7 +15780,7 @@ I suppose there are plenty of bounty hunters around to get the job done . . .", 
 
    [anyone,"offer_gift_quest_complete", [
    (quest_get_slot, ":target_troop", "qst_offer_gift", slot_quest_target_troop),
-   (troop_get_type, reg4, ":target_troop"),
+   (troop_get_type, reg4, ":target_troop"), (val_mod, reg4, 2),
    ],
    "Ah, let me take those. Hopefully this will mend the quarrel between you two. You may wish to speak to {reg4?her:him}, and see if I had any success.", "close_window",[
    (quest_set_slot, "qst_offer_gift", slot_quest_current_state, 2),
@@ -17085,7 +17085,7 @@ I suppose there are plenty of bounty hunters around to get the job done . . .", 
    
   [anyone|plyr,"lady_talk",
    [
-    (troop_get_type, ":is_female", "trp_player"),
+    (troop_get_type, ":is_female", "trp_player"), (val_mod, ":is_female", 2),
 	(eq, ":is_female", 0),
     (troop_slot_eq, "$g_talk_troop", slot_troop_met, 1),
 	(troop_slot_eq, "$g_talk_troop", slot_troop_spouse, -1),
@@ -17127,7 +17127,7 @@ I suppose there are plenty of bounty hunters around to get the job done . . .", 
 
   [anyone|plyr,"lady_talk",
    [
-    (troop_get_type, ":is_female", "trp_player"),
+    (troop_get_type, ":is_female", "trp_player"), (val_mod, ":is_female", 2),
 	(eq, ":is_female", 0),
 	(gt, "$g_player_tournament_placement", 3),
 	(neg|troop_slot_ge, "trp_player", slot_troop_spouse, active_npcs_begin),
@@ -17834,7 +17834,7 @@ I suppose there are plenty of bounty hunters around to get the job done . . .", 
                                       (assign, reg10, "$lady_restore_cost_1"),
                                       (assign, reg11, "$lady_restore_cost_2"),
                                       (assign, reg12, "$lady_restore_cost_3"),
-                                      (troop_get_type, reg4, "$troop_to_restore_relations_with"),
+                                      (troop_get_type, reg4, "$troop_to_restore_relations_with"), (val_mod, reg4, 2),
                                       ],
    "You can improve your relation with {s10} by sending {reg4?her:him} a gift worth {reg10} denars.\
  But if you can afford spending {reg11} denars on the gift, it would make a good impression on {reg4?her:him}.\
@@ -17859,7 +17859,7 @@ I suppose there are plenty of bounty hunters around to get the job done . . .", 
  I am sure {reg4?she:he} will appreciate the gesture.", "lady_restore_relation_6",[
      (troop_remove_gold, "trp_player","$temp_2"),
      (call_script, "script_change_player_relation_with_troop", "$troop_to_restore_relations_with", "$temp"),
-     (troop_get_type, reg4, "$troop_to_restore_relations_with"),
+     (troop_get_type, reg4, "$troop_to_restore_relations_with"), (val_mod, reg4, 2),
      ]],
 
   [anyone|plyr,"lady_restore_relation_6", [], "Thank you for your help, madame.", "lady_pretalk",[]],
@@ -17965,7 +17965,7 @@ I suppose there are plenty of bounty hunters around to get the job done . . .", 
         (val_sub, "$convince_value", "$persuasion_strength"),
         (quest_set_slot, "$g_convince_quest", slot_quest_convince_value, "$convince_value"),
         (str_store_troop_name, s50, "$g_talk_troop"),
-        (troop_get_type, reg51, "$g_talk_troop"),
+        (troop_get_type, reg51, "$g_talk_troop"), (val_mod, reg51, 2),
         (try_begin),
           (lt, "$persuasion_strength", -30),
           (str_store_string, s5, "str_persuasion_summary_very_bad"),
@@ -19279,14 +19279,14 @@ I suppose there are plenty of bounty hunters around to get the job done . . .", 
   
   (quest_get_slot, ":target_troop", "qst_offer_gift", slot_quest_target_troop),
   (str_store_troop_name, s4, ":target_troop"),
-  (troop_get_type, reg4, ":target_troop"),
+  (troop_get_type, reg4, ":target_troop"), (val_mod, reg4, 2),
   (call_script, "script_troop_get_family_relation_to_troop", ":target_troop", "$g_talk_troop"),
   
 	],
    "Your relations with {s4} are not all that they could be. As {reg4?she:he} is my {s11}, I can mediate to attempt to mend your quarrel. Perhaps the best way for me to do this would be to send {reg4?her:him} a gift -- a fur-trimmed velvet robe, perhaps. If you can provide me with a bolt of velvet and a length of furs, I can have one made and sent to {reg4?her:him.}", "political_quest_suggested",
    [
    (quest_get_slot, ":target_troop", "qst_offer_gift", slot_quest_target_troop),
-   (troop_get_type, reg4, ":target_troop"),
+   (troop_get_type, reg4, ":target_troop"), (val_mod, reg4, 2),
    ]],
 
    
@@ -19302,7 +19302,7 @@ I suppose there are plenty of bounty hunters around to get the job done . . .", 
 	(quest_get_slot, ":lord_1", "qst_offer_gift", slot_quest_target_troop),
 	(str_store_troop_name, s14, ":lord_1"),
 	(str_store_troop_name, s12, "$g_talk_troop"),	
-	(troop_get_type, reg4, "$g_talk_troop"),
+	(troop_get_type, reg4, "$g_talk_troop"), (val_mod, reg4, 2),
 	
 	(str_store_string, s2, "str_you_intend_to_bring_gift_for_s14"),   
    
@@ -19319,7 +19319,7 @@ I suppose there are plenty of bounty hunters around to get the job done . . .", 
 		(troop_slot_eq, "trp_player", slot_troop_spouse, "$g_talk_troop"),
 		
    (str_store_troop_name, s4, "$political_quest_target_troop"),
-   (troop_get_type, reg4, "$political_quest_target_troop"),
+   (troop_get_type, reg4, "$political_quest_target_troop"), (val_mod, reg4, 2),
    (str_store_faction_name, s5, "$players_kingdom"),
    
    (troop_get_slot, ":reputation_string", "$political_quest_target_troop", slot_lord_reputation_type),
@@ -19337,7 +19337,7 @@ I suppose there are plenty of bounty hunters around to get the job done . . .", 
 
     [anyone,"combined_political_quests", [
     (eq, "$political_quest_found", "qst_denounce_lord"),
-    (troop_get_type, reg4, "$political_quest_target_troop"),
+    (troop_get_type, reg4, "$political_quest_target_troop"), (val_mod, reg4, 2),
 	
 	(str_clear, s9),
 	(call_script, "script_troop_get_relation_with_troop", "trp_player", "$g_talk_troop"),
@@ -19423,7 +19423,7 @@ I suppose there are plenty of bounty hunters around to get the job done . . .", 
    [anyone,"combined_political_quests", [
     (eq, "$political_quest_found", "qst_intrigue_against_lord"),
     (str_store_troop_name, s4, "$political_quest_target_troop"),
-    (troop_get_type, reg4, "$political_quest_target_troop"),
+    (troop_get_type, reg4, "$political_quest_target_troop"), (val_mod, reg4, 2),
     (str_store_faction_name, s5, "$players_kingdom"),
     (troop_get_slot, ":reputation_string", "$political_quest_target_troop", slot_lord_reputation_type),
     (val_add, ":reputation_string", "str_lord_derogatory_default"),
@@ -20113,7 +20113,7 @@ I suppose there are plenty of bounty hunters around to get the job done . . .", 
 			(str_store_string, s10, "str_tavernkeeper_invalid_quest"),
 		(try_end),
 		
-		(troop_get_type, reg4, ":quest_giver"),
+		(troop_get_type, reg4, ":quest_giver"), (val_mod, reg4, 2),
 	(try_end),
 	
   ]],
@@ -20214,7 +20214,7 @@ I suppose there are plenty of bounty hunters around to get the job done . . .", 
   
   [anyone,"ransom_broker_ransom_companion_name_sum",[], "Let me check my ledger, here... Yes. Your friend is being held in the dungeon at {s7}. How interesting! I remember hearing that the rats down there are unusually large -- like mastiffs, they say... Now... For the very reasonable sum of {reg5} denars, which includes both the ransom and my commission and expenses, we can arrange it so that {s5} can once again enjoy {reg4?her:his} freedom. What do you say?", "ransom_broker_ransom_companion_verify",[
   (str_store_troop_name, s5, "$companion_to_be_ransomed"),
-  (troop_get_type, reg4, "$companion_to_be_ransomed"),
+  (troop_get_type, reg4, "$companion_to_be_ransomed"), (val_mod, reg4, 2),
   
   (troop_get_slot, ":prison_location", "$companion_to_be_ransomed", slot_troop_prisoner_of_party),
   (str_store_party_name, s7, ":prison_location"),
@@ -20297,7 +20297,7 @@ I suppose there are plenty of bounty hunters around to get the job done . . .", 
    "Greetings, {playername}. I saw your companion {s10} at a tavern in {s11} some days ago. I thought you might like to know.", "tavern_traveler_lost_companion_thanks",
    [(assign, "$last_lost_companion", 0)]],
 
-  [anyone|plyr, "tavern_traveler_lost_companion_thanks", [(troop_get_type, reg3, "$last_lost_companion")], "Thanks. I'll go and find {reg3?her:him} there.", "tavern_traveler_pretalk", []],
+  [anyone|plyr, "tavern_traveler_lost_companion_thanks", [(troop_get_type, reg3, "$last_lost_companion"), (val_mod, reg3, 2)], "Thanks. I'll go and find {reg3?her:him} there.", "tavern_traveler_pretalk", []],
   [anyone|plyr, "tavern_traveler_lost_companion_thanks", [], "Thanks, but I don't really care.", "tavern_traveler_pretalk", []],
 
   [anyone, "start", [(is_between, "$g_talk_troop", tavern_travelers_begin, tavern_travelers_end),
@@ -20451,7 +20451,7 @@ I suppose there are plenty of bounty hunters around to get the job done . . .", 
        (else_try),
          (str_store_string, s13, "str_castle"),
        (try_end),
-	   (troop_get_type, reg4, "$temp"),
+	   (troop_get_type, reg4, "$temp"), (val_mod, reg4, 2),
        (str_store_string, s12, "str__but_he_is_holding_there_as_a_prisoner_at_dungeon_of_s13"), #[TODO : Control Grammer] New text, control grammer of text later. s13 can be "castle" or "town".
      (try_end),
      
@@ -21223,7 +21223,7 @@ I suppose there are plenty of bounty hunters around to get the job done . . .", 
 
 
    [anyone, "minstrel_player_role", [
-   (troop_get_type, ":is_female", "trp_player"),
+   (troop_get_type, ":is_female", "trp_player"), (val_mod, ":is_female", 2),
    (eq, ":is_female", 0),   
    ], "Of course! Calradian lords make a great deal of lineage, but in the end, lands and money speak louder than one's ancestors. Even though you are a foreigner, if you are coming up in the world, then many parents will consider you a fine catch.",
    "minstrel_player_role_2", []],
@@ -21254,7 +21254,7 @@ I suppose there are plenty of bounty hunters around to get the job done . . .", 
    "minstrel_spouse_benefits", []],
 
   [anyone, "minstrel_spouse_benefits", [
-  (troop_get_type, ":is_female", "trp_player"),
+  (troop_get_type, ":is_female", "trp_player"), (val_mod, ":is_female", 2),
   (eq, ":is_female", 0),
   ],  
    "Ah! You are quite the romantic, I see! Well, aside from the obvious benefits of love, companionship and other, em, domestic matters, to marry among the nobility brings great assets. You may forge a strong alliance with the bride's family, and a wife may also assist you in manipulating the politics of the realm to your advantage.",
@@ -21266,7 +21266,7 @@ I suppose there are plenty of bounty hunters around to get the job done . . .", 
    "minstrel_prequestions", []],
    
   [anyone, "minstrel_spouse_benefits", [
-  (troop_get_type, ":is_female", "trp_player"),
+  (troop_get_type, ":is_female", "trp_player"), (val_mod, ":is_female", 2),
   (eq, ":is_female", 1),
   ],  
    "Ah! You are quite the romantic, I see! Well, aside from the obvious benefits of love, companionship and other, em, domestic matters, to marry among the nobility brings great assets. You may have access to the groom's castles and properties, and be able to work with him to advance both of your standings in the realm.",
@@ -22633,19 +22633,19 @@ I suppose there are plenty of bounty hunters around to get the job done . . .", 
   
   [anyone,"mayor_war_description_2",[ (faction_get_slot, ":faction_leader","$g_encountered_party_faction",slot_faction_leader),
 								(str_store_troop_name, s10, ":faction_leader"),
-								(troop_get_type, reg4, ":faction_leader"),
+								(troop_get_type, reg4, ":faction_leader"), (val_mod, reg4, 2),
   ], "In practice, to make war is exhausting work. It is easy enough to lay waste to the enemy's farmland, but crops will grow back, and it is a far different matter to capture an enemy stronghold and to hold it. So the monarchs of Calradia will fight a little, sign a truce, fight a little more, and so on and so forth. Often, a monarch will go to war when another realm provokes them. At such times, some bad influences who look to enrich themselves with ransoms and pillage will clamor for retribution, and thus the damage caused by war to a monarch's treasury is less than the damage caused by doing nothing would be to his authority... I'm of course not talking about {s10}, as no one would ever question {reg4?her:his} authority", "mayor_war_description_3",[]],
   
   [anyone,"mayor_war_description_3",[
  	(faction_get_slot, ":faction_leader","$g_encountered_party_faction",slot_faction_leader),	
-	(troop_get_type, reg4, ":faction_leader"),
+	(troop_get_type, reg4, ":faction_leader"), (val_mod, reg4, 2),
  
   ], "I would stress again that we in the guild have nothing to do with politics. But if {s10} were to ask for my advice on these matters, as a loyal subject, I would tell {reg4?her:him} that while {reg4?her:his} claim to all of Calradia is truly just, even the most legitimate claim must be backed by armed men, and armed men want money, and money comes from trade, and war ruins trade, so sometimes the best way to push a claim is not to push it, if you know what I mean...", "mayor_war_description_4",[]],
   
   [anyone,"mayor_war_description_4",[
     (str_store_party_name, s4, "$g_encountered_party"),
 	(faction_get_slot, ":faction_leader","$g_encountered_party_faction",slot_faction_leader),	
-	(troop_get_type, reg4, ":faction_leader"),
+	(troop_get_type, reg4, ":faction_leader"), (val_mod, reg4, 2),
    
   ], "You may tell {s10} this if you see {reg4?her:him}. Don't mention my name specifically -- just say 'the people of {s4}' told you this. Our personal opinion, of course, as to what would be in {s10}'s best interests. None of us would ever dream of questioning a monarch's sovereign right to push {reg4?her:his} legitimate claims.", "mayor_prepolitics",[
   ]],
@@ -22688,7 +22688,7 @@ I suppose there are plenty of bounty hunters around to get the job done . . .", 
   (str_store_faction_name, s4, "$g_encountered_party_faction"),
   (faction_get_slot, ":leader", "$g_encountered_party_faction", slot_faction_leader),
   (str_store_troop_name, s5, ":leader"),
-  (troop_get_type, reg4, ":leader"),
+  (troop_get_type, reg4, ":leader"), (val_mod, reg4, 2),
   ], "Well, here in the {s4} we are all united by our love for {s5} and support for {reg4?her:his} legitimate claim to the rulership of all Calradia. But I have heard some talk of internal bickering in other realms...", "mayor_internal_politics_2",[
   ]],  
 

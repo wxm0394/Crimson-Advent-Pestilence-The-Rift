@@ -2200,7 +2200,7 @@ game_menus = [
    (try_begin),
 	(troop_get_slot, ":spouse_or_betrothed", "trp_player", slot_troop_spouse),
 	(try_begin),
-		(troop_get_type, ":is_female", "trp_player"),
+		(troop_get_type, ":is_female", "trp_player"), (val_mod, ":is_female", 2),
 		(eq, ":is_female", 1),
 		(str_store_string, s8, "str_husband"),
 	(else_try),
@@ -4383,7 +4383,7 @@ game_menus = [
      (else_try),
        (eq, "$g_battle_result", -1),
        (str_store_string, s11, "@Your companions carry you away from the fighting."),
-       (troop_get_type, ":is_female", "trp_player"),
+       (troop_get_type, ":is_female", "trp_player"), (val_mod, ":is_female", 2),
        (try_begin),
          (eq, ":is_female", 1),
          (set_background_mesh, "mesh_pic_wounded_fem"),
@@ -4945,7 +4945,7 @@ game_menus = [
            (str_store_string, s0, "@No matter! I will persevere!"),
          (else_try),
            (eq, ":random_no", 3),
-           (troop_get_type, ":is_female", "trp_player"),
+           (troop_get_type, ":is_female", "trp_player"), (val_mod, ":is_female", 2),
            (try_begin),
              (eq, ":is_female", 1),
              (str_store_string, s0, "@What did I do to deserve this?"),
@@ -5325,7 +5325,7 @@ game_menus = [
     [
         (str_store_party_name, s1, "$g_encountered_party"),
         (str_store_party_name, s2, "$g_encountered_party_2"),
-        (troop_get_type, ":is_female", "trp_player"),
+        (troop_get_type, ":is_female", "trp_player"), (val_mod, ":is_female", 2),
         (try_begin),
           (eq, ":is_female", 1),
           (set_background_mesh, "mesh_pic_siege_sighted_fem"),
@@ -5951,7 +5951,7 @@ game_menus = [
     "You are laying siege to {s1}. {s2} {s3}",
     "none",
     [
-        (troop_get_type, ":is_female", "trp_player"),
+        (troop_get_type, ":is_female", "trp_player"), (val_mod, ":is_female", 2),
         (try_begin),
           (eq, ":is_female", 1),
           (set_background_mesh, "mesh_pic_siege_sighted_fem"),
@@ -6224,7 +6224,7 @@ game_menus = [
     "{s1}",
     "none",
     [
-        (troop_get_type, ":is_female", "trp_player"),
+        (troop_get_type, ":is_female", "trp_player"), (val_mod, ":is_female", 2),
         (try_begin),
           (eq, ":is_female", 1),
           (set_background_mesh, "mesh_pic_siege_sighted_fem"),
@@ -6708,7 +6708,7 @@ game_menus = [
 		(else_try),
 			(assign, reg3, 0),
 		(try_end),
-		(troop_get_type, reg4, ":faction_leader"),
+		(troop_get_type, reg4, ":faction_leader"), (val_mod, reg4, 2),
 	 
    ],
     [
@@ -6743,7 +6743,7 @@ game_menus = [
 		(else_try),
 			(assign, reg3, 0),
 		(try_end),
-		(troop_get_type, reg4, ":faction_leader"),
+		(troop_get_type, reg4, ":faction_leader"), (val_mod, reg4, 2),
 	 
 		(troop_get_slot, ":spouse", "trp_player", slot_troop_spouse),
 		(str_store_troop_name, s11, ":spouse"), 
@@ -10062,7 +10062,7 @@ game_menus = [
           (troop_is_hero, ":winner_troop"),
           (call_script, "script_change_troop_renown", ":winner_troop", 20),
         (try_end),
-        (troop_get_type, reg3, ":winner_troop"),
+        (troop_get_type, reg3, ":winner_troop"), (val_mod, reg3, 2),
         ],
     [
       ("continue", [], "Continue...",
@@ -11567,7 +11567,7 @@ game_menus = [
         (party_remove_prisoners, "$g_ransom_offer_party", "$g_ransom_offer_troop", 1),        
         (call_script, "script_remove_troop_from_prison", "$g_ransom_offer_troop"),		
         (try_begin),
-            (troop_get_type, ":is_female", "trp_player"),
+            (troop_get_type, ":is_female", "trp_player"), (val_mod, ":is_female", 2),
             (eq, ":is_female", 1),						
 
             (get_achievement_stat, ":number_of_lords_sold", ACHIEVEMENT_MAN_HANDLER, 0),
@@ -12193,7 +12193,7 @@ game_menus = [
     "none",
     [
         (play_cue_track, "track_escape"),
-        (troop_get_type, ":is_female", "trp_player"),
+        (troop_get_type, ":is_female", "trp_player"), (val_mod, ":is_female", 2),
         (try_begin),
           (eq, ":is_female", 1),
           (set_background_mesh, "mesh_pic_escape_1_fem"),
@@ -12222,7 +12222,7 @@ game_menus = [
     "You are quickly surrounded by guards who take away your weapons. With curses and insults, they throw you into the dungeon where you must while away the miserable days of your captivity.",
     "none",
     [
-        (troop_get_type, ":is_female", "trp_player"),
+        (troop_get_type, ":is_female", "trp_player"), (val_mod, ":is_female", 2),
         (try_begin),
           (eq, ":is_female", 1),
           (set_background_mesh, "mesh_pic_prisoner_fem"),
@@ -12248,7 +12248,7 @@ game_menus = [
  The guards are outraged and beat you savagely before throwing you back into the cell for God knows how long...",
     "none",
     [
-        (troop_get_type, ":is_female", "trp_player"),
+        (troop_get_type, ":is_female", "trp_player"), (val_mod, ":is_female", 2),
         (try_begin),
           (eq, ":is_female", 1),
           (set_background_mesh, "mesh_pic_prisoner_fem"),
@@ -12372,7 +12372,7 @@ game_menus = [
  enduring the kicks and curses of the guards, watching your underfed body waste away more and more...",
     "none",
     [
-        (troop_get_type, ":is_female", "trp_player"),
+        (troop_get_type, ":is_female", "trp_player"), (val_mod, ":is_female", 2),
         (try_begin),
           (eq, ":is_female", 1),
           (set_background_mesh, "mesh_pic_prisoner_fem"),
@@ -12411,7 +12411,7 @@ game_menus = [
         (try_end),
         (str_store_troop_name, s8, ":quest_target_troop"),
         (assign, reg13, ":quest_target_amount"),
-		(troop_get_type, reg4, ":quest_target_troop"),
+		(troop_get_type, reg4, ":quest_target_troop"), (val_mod, reg4, 2),
       ],
     [
       ("continue",[],"Continue...",
@@ -12687,7 +12687,7 @@ game_menus = [
       (str_store_faction_name, s2, "$g_notification_menu_var2"),
 	  (faction_get_slot, ":faction_leader", "$g_notification_menu_var1", slot_faction_leader),
       (str_store_troop_name, s3, ":faction_leader"),
-	  (troop_get_type, reg4, ":faction_leader"),
+	  (troop_get_type, reg4, ":faction_leader"), (val_mod, reg4, 2),
 	  
       (set_fixed_point_multiplier, 100),
       (position_set_x, pos0, 65),
@@ -12715,7 +12715,7 @@ game_menus = [
 	  (str_store_faction_name, s5, ":old_faction"),
 	  (store_faction_of_troop, ":new_faction", ":defecting_lord"),
 	  (str_store_faction_name, s7, ":new_faction"),
-	  (troop_get_type, reg4, ":defecting_lord"),
+	  (troop_get_type, reg4, ":defecting_lord"), (val_mod, reg4, 2),
 	  
 	],
     [
@@ -12746,7 +12746,7 @@ game_menus = [
 			(str_store_faction_name, s5, ":former_faction"),
 			(str_store_troop_name, s6, ":former_faction_leader"),
 		
-			(troop_get_type, reg4, ":indicted_lord"),
+			(troop_get_type, reg4, ":indicted_lord"), (val_mod, reg4, 2),
 			(store_faction_of_troop, ":new_faction", ":indicted_lord"),
 			(try_begin),
 				(is_between, ":new_faction", kingdoms_begin, kingdoms_end),
@@ -13325,7 +13325,7 @@ game_menus = [
 	  (try_end),
 
         (try_begin),
-            (troop_get_type, ":is_female", "trp_player"),
+            (troop_get_type, ":is_female", "trp_player"), (val_mod, ":is_female", 2),
             (eq, ":is_female", 1),
             (unlock_achievement, ACHIEVEMENT_EMPRESS),
         (try_end),	  
@@ -14510,7 +14510,7 @@ game_menus = [
 	
 	(faction_get_slot, ":faction_leader", "$players_kingdom", slot_faction_leader),
 	(str_store_troop_name, s4, ":faction_leader"),
-	(troop_get_type, reg8, ":faction_leader"),
+	(troop_get_type, reg8, ":faction_leader"), (val_mod, reg8, 2),
 	],
 	
 	 [

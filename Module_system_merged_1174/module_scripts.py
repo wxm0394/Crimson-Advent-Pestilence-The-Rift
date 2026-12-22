@@ -4087,7 +4087,7 @@ scripts = [
        (neg|faction_slot_eq, "$players_kingdom", slot_faction_leader, "$g_wedding_groom_troop"),
        (neg|faction_slot_eq, "$players_kingdom", slot_faction_leader, "$g_wedding_bride_troop"),
        (faction_get_slot, ":players_king", "$players_kingdom", slot_faction_leader),
-       (troop_get_type, ":troop_type", ":players_king"),
+       (troop_get_type, ":troop_type", ":players_king"), (val_mod, ":troop_type", 2),
        (eq, ":troop_type", 0), #male
        (neq, ":players_king", "$g_wedding_groom_troop"),
        (assign, "$g_wedding_bishop_troop", ":players_king"),
@@ -4095,7 +4095,7 @@ scripts = [
        (eq, "$players_kingdom", "fac_player_supporters_faction"),
        (faction_slot_eq, "$players_kingdom", slot_faction_leader, "trp_player"),
        (gt, "$g_player_minister", 0),
-       (troop_get_type, ":troop_type", "$g_player_minister"),
+       (troop_get_type, ":troop_type", "$g_player_minister"), (val_mod, ":troop_type", 2),
        (eq, ":troop_type", 0), #male
        (neq, "$g_player_minister", "$g_wedding_groom_troop"),
        (assign, "$g_wedding_bishop_troop", "$g_player_minister"),
@@ -4107,7 +4107,7 @@ scripts = [
        (try_begin),
          (troop_get_slot, ":father", "$g_wedding_bride_troop", slot_troop_father),
          (gt, ":father", 0),
-         (troop_get_type, ":troop_type", ":father"), #just to make sure
+         (troop_get_type, ":troop_type", ":father"), (val_mod, ":troop_type", 2), #just to make sure
          (eq, ":troop_type", 0), #male
          (neq, ":father", "$g_wedding_groom_troop"), #this might be 0 due to an error
          (neq, ":father", "$g_wedding_bishop_troop"),
@@ -4115,7 +4115,7 @@ scripts = [
        (else_try),
          (troop_get_slot, ":guardian", "$g_wedding_bride_troop", slot_troop_guardian),
          (gt, ":guardian", 0),
-         (troop_get_type, ":troop_type", ":guardian"), #just to make sure
+         (troop_get_type, ":troop_type", ":guardian"), (val_mod, ":troop_type", 2), #just to make sure
          (eq, ":troop_type", 0), #male
          (neq, ":guardian", "$g_wedding_groom_troop"), #this might be 0 due to an error
          (neq, ":guardian", "$g_wedding_bishop_troop"),
@@ -4125,7 +4125,7 @@ scripts = [
        (try_for_range, ":cur_companion", companions_begin, companions_end),
          (this_or_next|troop_slot_eq, ":cur_companion", slot_troop_occupation, slto_player_companion),
          (troop_slot_eq, ":cur_companion", slot_troop_occupation, slto_kingdom_hero),
-         (troop_get_type, ":troop_type", ":cur_companion"), #just to make sure
+         (troop_get_type, ":troop_type", ":cur_companion"), (val_mod, ":troop_type", 2), #just to make sure
          (eq, ":troop_type", 0), #male
          (neq, ":cur_companion", "$g_wedding_groom_troop"),
          (neq, ":cur_companion", "$g_wedding_bishop_troop"),
@@ -4153,7 +4153,7 @@ scripts = [
        (this_or_next|troop_slot_eq, ":cur_npc", slot_troop_occupation, slto_player_companion),
        (this_or_next|troop_slot_eq, ":cur_npc", slot_troop_occupation, slto_kingdom_hero),
        (troop_slot_eq, ":cur_npc", slot_troop_occupation, slto_kingdom_lady),
-       (troop_get_type, ":troop_type", ":cur_npc"),
+       (troop_get_type, ":troop_type", ":cur_npc"), (val_mod, ":troop_type", 2),
        (assign, ":continue_adding", 1),
        (try_begin),
          (eq, ":troop_type", 0),
@@ -4870,7 +4870,7 @@ scripts = [
             (try_end),
             (val_add, ":num_centers", 1),
           (try_end),
-          (troop_get_type, reg3, ":troop_no"),
+          (troop_get_type, reg3, ":troop_no"), (val_mod, reg3, 2),
           (troop_get_slot, reg5, ":troop_no", slot_troop_renown),
           (troop_get_slot, reg15, ":troop_no", slot_troop_controversy),
 		  
@@ -4893,7 +4893,7 @@ scripts = [
     
           #refresh registers
           (assign, reg9, ":num_centers"),
-          (troop_get_type, reg3, ":troop_no"),
+          (troop_get_type, reg3, ":troop_no"), (val_mod, reg3, 2),
           (troop_get_slot, reg5, ":troop_no", slot_troop_renown),
           (assign, reg4, ":troop_is_faction_leader"),
           (assign, reg6, ":troop_is_player_faction"),
@@ -18435,7 +18435,7 @@ scripts = [
 	              (assign, ":cur_object_troop", ":cur_object_troop_2"),
 	            (try_end),
 	            (gt, ":cur_object_troop", 0),#Skip lords without a lady
-	            (troop_get_type, ":cur_troop_gender", ":cur_object_troop"),
+	            (troop_get_type, ":cur_troop_gender", ":cur_object_troop"), (val_mod, ":cur_troop_gender", 2),
 	            (eq, ":cur_troop_gender", 1),#Skip if it is not female
 	            (gt, ":giver_center_no", 0),#Skip if lord is outside the center
 	            (troop_slot_eq, ":cur_object_troop", slot_troop_cur_center, ":giver_center_no"),#Skip if the lady is not at the same center
@@ -20941,7 +20941,7 @@ scripts = [
       (try_begin),
         (is_between, ":faction_no", kingdoms_begin, kingdoms_end),
         (str_store_troop_name_plural, s0, ":troop_no"),
-        (troop_get_type, ":gender", ":troop_no"),
+        (troop_get_type, ":gender", ":troop_no"), (val_mod, ":gender", 2),
         (store_sub, ":title_index", ":faction_no", kingdoms_begin),
         (try_begin),
           (eq, ":gender", 0), #male
@@ -21009,7 +21009,7 @@ scripts = [
 	    (eq, ":faction_leader", "trp_player"),
 
         (try_begin),
-            (troop_get_type, ":is_female", "trp_player"),
+            (troop_get_type, ":is_female", "trp_player"), (val_mod, ":is_female", 2),
             (eq, ":is_female", 1),
             (unlock_achievement, ACHIEVEMENT_QUEEN),
         (try_end),
@@ -24665,7 +24665,7 @@ scripts = [
 		  (ge, ":new_renown", 50),
 
           (try_begin),
-            (troop_get_type, ":is_female", "trp_player"),
+            (troop_get_type, ":is_female", "trp_player"), (val_mod, ":is_female", 2),
             (eq, ":is_female", 1),
             (unlock_achievement, ACHIEVEMENT_TALK_OF_THE_TOWN),
           (try_end),
@@ -26031,7 +26031,7 @@ scripts = [
     [
       (store_script_param_1, ":troop_no"),
       (store_script_param_2, reg3),
-      (troop_get_type, reg4, ":troop_no"),
+      (troop_get_type, reg4, ":troop_no"), (val_mod, reg4, 2),
       (str_store_troop_name, s2, ":troop_no"),
       
       (assign, ":found", 0),
@@ -28443,7 +28443,7 @@ scripts = [
     (store_script_param_1, ":troop_1"),
     (store_script_param_2, ":troop_2"),
 		
-    (troop_get_type, ":gender_1", ":troop_1"),
+    (troop_get_type, ":gender_1", ":troop_1"), (val_mod, ":gender_1", 2),
 	(assign, ":relation_strength", 0),
 	
     (troop_get_slot, ":spouse_of_1", ":troop_1", slot_troop_spouse),
@@ -29339,7 +29339,7 @@ scripts = [
         (this_or_next|is_between, ":troop_no", armor_merchants_begin, armor_merchants_end),
         (is_between, ":troop_no", weapon_merchants_begin, weapon_merchants_end),
         (try_begin),
-          (troop_get_type, ":cur_troop_gender", ":troop_no"),
+          (troop_get_type, ":cur_troop_gender", ":troop_no"), (val_mod, ":cur_troop_gender", 2),
           (eq, ":cur_troop_gender", 0),
           (agent_set_animation, ":agent_no", "anim_stand_townguard"),
         (else_try),
@@ -32760,7 +32760,7 @@ scripts = [
         (call_script, "script_search_troop_prisoner_of_party", ":troop_no"),
         (eq, reg0, -1),
 	                   
-	    (troop_get_type, reg1, ":troop_no"),         
+	    (troop_get_type, reg1, ":troop_no"), (val_mod, reg1, 2),         
         (try_begin),
           (eq, ":see_or_hear", 0),
           (add_troop_note_from_sreg, ":troop_no", 2, "@The last time you saw {reg1?her:him}, {s1}", 1),
@@ -32778,7 +32778,7 @@ scripts = [
       (store_script_param, ":troop_no", 1),
       (store_script_param, ":capturer_faction_no", 2),
       
-      (troop_get_type, reg1, ":troop_no"),             
+      (troop_get_type, reg1, ":troop_no"), (val_mod, reg1, 2),             
       (str_store_faction_name_link, s1, ":capturer_faction_no"),
        
       (add_troop_note_from_sreg, ":troop_no", 2, "str_reg1shehe_is_prisoner_of_s1", 1),
@@ -39259,7 +39259,7 @@ scripts = [
 	(troop_get_slot, ":source_reputation", ":source_lord", slot_lord_reputation_type),
 	(troop_get_slot, ":target_reputation", ":target_lord", slot_lord_reputation_type),
 	
-	(troop_get_type, reg15, ":target_lord"),
+	(troop_get_type, reg15, ":target_lord"), (val_mod, reg15, 2),
 	
 	(str_store_troop_name, s18, ":target_lord"),
 	
@@ -39583,9 +39583,9 @@ scripts = [
 
 	(assign, ":weighted_romantic_assessment", 0),	
 
-	(troop_get_type, ":source_is_female", ":source_lady"),
+	(troop_get_type, ":source_is_female", ":source_lady"), (val_mod, ":source_is_female", 2),
 	(eq, ":source_is_female", 1),
-	(troop_get_type, ":target_is_female", ":target_lord"),
+	(troop_get_type, ":target_is_female", ":target_lord"), (val_mod, ":target_is_female", 2),
 	(eq, ":target_is_female", 0),
 	
 	(call_script, "script_troop_get_romantic_chemistry_with_troop", ":source_lady", ":target_lord"),
@@ -41086,7 +41086,7 @@ scripts = [
     [
 	(store_script_param, ":troop_no", 1),
 
-	(troop_get_type, ":is_female", ":troop_no"),
+	(troop_get_type, ":is_female", ":troop_no"), (val_mod, ":is_female", 2),
 	
 	(troop_get_slot, ":age", ":troop_no", slot_troop_age),
 	(troop_get_slot, ":appearance", ":troop_no", slot_troop_age_appearance),
@@ -44630,7 +44630,7 @@ scripts = [
             (eq, ":target_faction", "$supported_pretender_old_faction"),
 
 		(assign, ":result", -3),		
-		(troop_get_type, reg4, ":actor_leader"),	
+		(troop_get_type, reg4, ":actor_leader"), (val_mod, reg4, 2),	
 		(assign, ":explainer_string", "str_s12s15_cannot_negotiate_with_s16_as_to_do_so_would_undermine_reg4herhis_own_claim_to_the_throne_this_civil_war_must_almost_certainly_end_with_the_defeat_of_one_side_or_another"),
 	(else_try),
 		(lt, ":modified_honor_and_relation", -20),
@@ -44642,7 +44642,7 @@ scripts = [
 		(eq, ":num_third_party_wars", 0),
 
 		(assign, ":result", -3),		
-		(troop_get_type, reg4, ":actor_leader"),	
+		(troop_get_type, reg4, ":actor_leader"), (val_mod, reg4, 2),	
 		(assign, ":explainer_string", "str_s12s15_considers_s16_to_be_dangerous_and_untrustworthy_and_shehe_wants_to_bring_s16_down"),
 	(else_try),	
 		(gt, ":actor_centers_held_by_target", 0),
@@ -44683,7 +44683,7 @@ scripts = [
 		(gt, ":war_damage_inflicted", ":war_damage_suffered_x_2"),
 
 		(assign, ":result", -2),
-		(troop_get_type, reg4, ":actor_leader"),
+		(troop_get_type, reg4, ":actor_leader"), (val_mod, reg4, 2),
 		(assign, ":explainer_string", "str_s12s15_feels_that_reg4shehe_is_winning_the_war_against_s16_and_sees_no_reason_not_to_continue"),
 	(else_try),
 		(le, ":war_peace_truce_status", -1),
@@ -44704,7 +44704,7 @@ scripts = [
 		(eq, ":num_third_party_wars", 1),
 
 		(assign, ":result", -1),
-		(troop_get_type, reg4, ":actor_leader"),		
+		(troop_get_type, reg4, ":actor_leader"), (val_mod, reg4, 2),		
 		(assign, ":explainer_string", "str_s12even_though_reg4shehe_is_fighting_on_two_fronts_s15_is_inclined_to_continue_the_war_against_s16_for_a_little_while_longer_for_the_sake_of_honor"),
 
 	(else_try),	
@@ -44713,7 +44713,7 @@ scripts = [
 		(eq, ":num_third_party_wars", 0),
 
 		(assign, ":result", -1),
-		(troop_get_type, reg4, ":actor_leader"),		
+		(troop_get_type, reg4, ":actor_leader"), (val_mod, reg4, 2),		
 		(assign, ":explainer_string", "str_s12s15_feels_that_reg4shehe_must_pursue_the_war_against_s16_for_a_little_while_longer_for_the_sake_of_honor"),
 	(else_try),
 		(this_or_next|faction_slot_eq, ":actor_faction", slot_faction_ai_state, sfai_attacking_center),
@@ -44828,14 +44828,14 @@ scripts = [
 			
 		(assign, ":result", 3),
 		(str_store_faction_name, s17, ":active_mutual_enemy"),
-		(troop_get_type, reg4, ":actor_leader"),
+		(troop_get_type, reg4, ":actor_leader"), (val_mod, reg4, 2),
 		(assign, ":explainer_string", "str_s12s15_seems_to_think_that_s16_and_reg4shehe_have_a_common_enemy_in_the_s17"),
 		
 	(else_try),
 		(eq, ":war_peace_truce_status", -2),
 		(ge, ":hours_since_last_decisive_event", 720),
 	
-		(troop_get_type, reg4, ":actor_leader"),
+		(troop_get_type, reg4, ":actor_leader"), (val_mod, reg4, 2),
 		
 		(assign, ":result", 2),
 		(assign, ":explainer_string", "str_s12s15_feels_frustrated_by_reg4herhis_inability_to_strike_a_decisive_blow_against_s16"),
@@ -45139,7 +45139,7 @@ scripts = [
 		(gt, "$players_kingdom", 0),
 		(neq, "$players_kingdom", "$g_talk_troop_faction"),
 		(faction_get_slot, ":leader", "$g_talk_troop_faction", slot_faction_leader),
-		(troop_get_type, reg4, ":leader"),
+		(troop_get_type, reg4, ":leader"), (val_mod, reg4, 2),
 		
 		(str_store_string, s14, "str_you_serve_another_realm_i_dont_see_s4_granting_reg4herhis_blessing_to_our_union"),
 	(else_try), #there's a competitor
@@ -48219,7 +48219,7 @@ scripts = [
     (store_script_param, ":troop_no", 1),
     (store_script_param, ":faction", 2),
 	
-	(troop_get_type, reg4, ":troop_no"),
+	(troop_get_type, reg4, ":troop_no"), (val_mod, reg4, 2),
 	  
 	(try_for_range, ":center", centers_begin, centers_end), #transfer properties to liege
 		(party_slot_eq, ":center", slot_town_lord, ":troop_no"),
@@ -48309,7 +48309,7 @@ scripts = [
 		(str_store_faction_name, s5, ":faction"),
 		(str_store_troop_name, s6, ":faction_leader"),
 		
-		(troop_get_type, reg4, ":troop_no"),
+		(troop_get_type, reg4, ":troop_no"), (val_mod, reg4, 2),
 		(str_store_string, s9, "str_by_order_of_s6_s4_of_the_s5_has_been_indicted_for_treason_the_lord_has_been_stripped_of_all_reg4herhis_properties_and_has_fled_for_reg4herhis_life_he_is_rumored_to_have_gone_into_exile_s11"),
 	(try_end),
 	(display_message, "@{!}{s9}"),
@@ -50965,7 +50965,7 @@ scripts = [
     (try_end),
     
     (try_begin),
-      (troop_get_type, ":is_female", ":troop_no"),
+      (troop_get_type, ":is_female", ":troop_no"), (val_mod, ":is_female", 2),
       (eq, ":is_female", 1),
       (val_add, ":canvas_no", 1), #the female blank canvas troop is directly after the male for each companion... this line could be (val_add, ":canvas_no", ":is_female"),
     (try_end),

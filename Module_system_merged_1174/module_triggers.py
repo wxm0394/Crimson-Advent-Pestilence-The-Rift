@@ -1499,7 +1499,7 @@ triggers = [
 # Lady of the lake achievement
    (1, 0, 0,
    [
-     (troop_get_type, ":is_female", "trp_player"),
+     (troop_get_type, ":is_female", "trp_player"), (val_mod, ":is_female", 2),
      (eq, ":is_female", 1),       
      (try_for_range, ":companion", companions_begin, companions_end),
        (troop_slot_eq, ":companion", slot_troop_occupation, slto_player_companion),

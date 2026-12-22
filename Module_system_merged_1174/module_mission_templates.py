@@ -4463,7 +4463,7 @@ mission_templates = [
        [
          (store_trigger_param_1, ":agent_no"),
          (agent_get_troop_id, ":troop_no", ":agent_no"),
-         (troop_get_type, ":gender", ":troop_no"),
+         (troop_get_type, ":gender", ":troop_no"), (val_mod, ":gender", 2),
          (set_fixed_point_multiplier, 100),
          (try_begin),
            (eq, ":troop_no", "$g_wedding_bishop_troop"),
@@ -13601,7 +13601,7 @@ mission_templates = [
                 (troop_add_item, ":troop_no", ":horse_no"),
               (try_end),
               (call_script, "script_cf_multiplayer_upgrade_companion_equipment", ":agent_no"),
-              (troop_get_type, ":is_female", ":troop_no"),
+              (troop_get_type, ":is_female", ":troop_no"), (val_mod, ":is_female", 2),
               (try_begin),
                 (eq, ":is_female", 0),
                 (store_add, ":random_max", ccoop_companion_sounds_end, 20),

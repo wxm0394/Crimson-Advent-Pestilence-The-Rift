@@ -255,6 +255,9 @@ def apply_troop_extensions(troops):
   sol_end_idx = next(i for i, t in enumerate(troops) if t[0] == "town_walker_1")
   troops[sol_end_idx:sol_end_idx] = INVADER_TROOPS
 
+  # 4. Apply Southern K6..K10 alien overhaul (Northern K1..K5 untouched)
+  apply_southern_k6_k10_overhaul(troops)
+
 
 def apply_merged_upgrades(troops):
   # RP watchman -> rp_gambler_hire branch (replaces watchman's 2nd native branch)
@@ -298,3 +301,277 @@ def apply_merged_upgrades(troops):
   upgrade(troops, 'rp_k5_rhodok_crossbowman', 'rp_k5_rhodok_trained_crossbowman')
   upgrade(troops, 'rp_k5_rhodok_trained_crossbowman', 'rp_k5_rhodok_sharpshooter')
   upgrade(troops, 'rp_k5_rhodok_veteran_crossbowman', 'rp_k5_rhodok_sharpshooter')
+
+
+def _set_face_skin(fc, skin_idx):
+  return (fc & ~(0x3F << 204)) | ((skin_idx & 0x3F) << 204)
+
+
+def _get_face_skin(fc):
+  return (fc >> 204) & 0x3F
+
+
+def _lock_female_alien_faces(t, idx_seed=0, randomize=False):
+  t[3] = (t[3] & ~0xF) | tf_female
+  while len(t) <= 12:
+    t.append(0)
+  f1 = t[11]
+  f2 = t[12]
+  if randomize or (t[3] & tf_randomize_face) or (f2 != 0 and f2 != f1):
+    t[11] = _set_face_skin(f1, 6)
+    t[12] = _set_face_skin(f2 if f2 != 0 else f1, 11)
+  else:
+    s_idx = 6 + (idx_seed % 6)
+    nf = _set_face_skin(f1, s_idx)
+    t[11] = nf
+    t[12] = nf
+
+
+def _set_male_alien_skin(t):
+  t[3] = (t[3] & ~0xF) | 2
+  if len(t) > 11 and _get_face_skin(t[11]) > 8:
+    t[11] = _set_face_skin(t[11], _get_face_skin(t[11]) % 9)
+  if len(t) > 12 and t[12] != 0 and _get_face_skin(t[12]) > 8:
+    t[12] = _set_face_skin(t[12], _get_face_skin(t[12]) % 9)
+
+
+def _replace_inv_items(inv, remove_set, add_list):
+  out = [x for x in inv if x not in remove_set]
+  for x in add_list:
+    if x not in out:
+      out.append(x)
+  return out
+
+
+def apply_southern_k6_k10_overhaul(troops):
+  # Medieval items to purge from specific K6..K10 troops
+  _k6_lord_rm = {itm_rich_outfit, itm_nasal_helmet, itm_courtly_outfit, itm_gambeson, itm_mail_hauberk}
+  _k7_med_rm = {
+      itm_nordic_helmet, itm_spiked_helmet, itm_courtly_outfit, itm_heraldic_mail_with_surcoat,
+      itm_fur_coat, itm_rich_outfit, itm_lamellar_armor, itm_lamellar_vest, itm_short_tunic,
+      itm_mail_hauberk, itm_rawhide_coat, itm_nomad_armor, itm_leather_vest, itm_leather_jerkin,
+      itm_studded_leather_coat, itm_banded_armor,
+  }
+  _k8_med_rm = {
+      itm_tribal_warrior_outfit, itm_leather_jerkin, itm_lamellar_vest, itm_lamellar_armor,
+      itm_khergit_guard_helmet, itm_khergit_cavalry_helmet, itm_leather_warrior_cap,
+  }
+  _k9_med_rm = {
+      itm_cuir_bouilli, itm_leather_jerkin, itm_mail_hauberk, itm_heraldic_mail_with_tabard,
+      itm_nordic_helmet, itm_spiked_helmet,
+  }
+  _k10_med_rm = {
+      itm_tabard, itm_heraldic_mail_with_surcoat, itm_heraldic_mail_with_tabard,
+      itm_short_tunic, itm_mail_and_plate, itm_leather_jacket, itm_leather_jerkin,
+      itm_shirt, itm_coarse_tunic, itm_ragged_outfit, itm_gambeson, itm_byrnie,
+      itm_banded_armor, itm_padded_leather, itm_mail_hauberk,
+  }
+  _k6_aux_rm = {
+      itm_coat_of_plates, itm_plate_armor, itm_guard_helmet, itm_helmet_with_neckguard,
+      itm_bascinet, itm_leather_jerkin, itm_padded_cloth, itm_padded_coif,
+      itm_nasal_helmet, itm_footman_helmet,
+  }
+
+  # K7 Funguian regular troop tiered RP body armor map
+  _k7_reg_armors = {
+      "rp_k2_vaegir_recruit": [itm_rp_brwn_gwn, itm_rp_poncho_a],
+      "rp_k2_vaegir_footman": [itm_rp_poncho_a, itm_rp_tribal_mart_outfit],
+      "rp_k2_vaegir_skirmisher": [itm_rp_merc_padded, itm_rp_tribal_mart_outfit],
+      "rp_k2_vaegir_archer": [itm_rp_merc_padded, itm_rp_sw_arm_vest],
+      "rp_k2_vaegir_veteran": [itm_rp_merc_padded, itm_rp_rep_pad_coat, itm_rp_sw_arm_vest],
+      "rp_k2_vaegir_marksman": [itm_rp_rep_pad_coat, itm_rp_sw_arm_vest, itm_rp_merc_pad_full],
+      "rp_k2_vaegir_infantry": [itm_rp_rep_pad_coat, itm_rp_alien_brigand, itm_rp_merc_pad_full],
+      "rp_k2_vaegir_horseman": [itm_rp_rep_pad_coat, itm_rp_alien_brigand, itm_rp_jellfish_armor],
+      "rp_k2_vaegir_guard": [itm_rp_jellfish_armor, itm_rp_alien_brigand, itm_rp_armure_samurai01],
+      "rp_k2_vaegir_knight": [itm_rp_jellfish_armor, itm_rp_alien_brigand, itm_rp_armure_samurai01],
+  }
+
+  # Castle seneschals (castle_41..48) -> kingdom 6..10
+  _castle_k = {
+      "castle_41_seneschal": 7, "castle_42_seneschal": 7,
+      "castle_43_seneschal": 9, "castle_44_seneschal": 8,
+      "castle_45_seneschal": 6, "castle_46_seneschal": 6,
+      "castle_47_seneschal": 10, "castle_48_seneschal": 8,
+  }
+  # Southern village elders (village_91..110; village_90 Jamiche is Northern K5!)
+  _village_k = {
+      "village_91_elder": 6, "village_92_elder": 6,
+      "village_93_elder": 7, "village_94_elder": 7, "village_95_elder": 7,
+      "village_96_elder": 10, "village_97_elder": 7, "village_98_elder": 10,
+      "village_99_elder": 9, "village_100_elder": 9, "village_101_elder": 8,
+      "village_102_elder": 7, "village_103_elder": 8, "village_104_elder": 9,
+      "village_105_elder": 8, "village_106_elder": 6, "village_107_elder": 8,
+      "village_108_elder": 6, "village_109_elder": 6, "village_110_elder": 6,
+  }
+  _seneschal_gear = {
+      6: [itm_rp_dark_mech_noble, itm_rp_drk_mech_mouth, itm_rp_chain_boots],
+      7: [itm_rp_brwn_gwn, itm_rp_mushroom_two_head_red, itm_rp_red_fungu_boots],
+      8: [itm_rp_chief_armor, itm_rp_ancest_chief_hd, itm_rp_cowboy_boots],
+      9: [itm_rp_white_envosuit, itm_rp_trop_comhelm, itm_rp_enviro_boots],
+      10: [itm_rp_termite_arm_hvy, itm_rp_termite_c, itm_rp_termite_feet],
+  }
+  _elder_gear = {
+      6: [itm_rp_space_male_outfit_blak, itm_rp_mech_hood, itm_rp_chain_boots],
+      7: [itm_rp_poncho_a, itm_rp_mushroom_one, itm_rp_red_fungu_boots],
+      8: [itm_rp_ancest_war_fit, itm_rp_ancest_hd_a, itm_rp_cowboy_boots],
+      9: [itm_rp_space_male_outfit_grey, itm_rp_space_helm, itm_rp_enviro_boots],
+      10: [itm_rp_tribal_mart_outfit, itm_rp_termite_a, itm_rp_termite_feet],
+  }
+
+  _k_kings = {"kingdom_6_lord", "kingdom_7_lord", "kingdom_8_lord", "kingdom_9_lord", "kingdom_10_lord"}
+  _k_lords = {f"knight_6_{i}" for i in range(1, 21)}
+  _k_ladies = {f"kingdom_6_lady_{i}": i for i in range(1, 21)}
+  _walker_f = {"rp_k6_walker_f", "rp_k7_walker_f", "rp_k8_walker_f", "rp_k9_walker_f", "rp_k10_walker_f"}
+  _south_town_prefixes = ("town_19_", "town_20_", "town_21_", "town_22_", "town_23_")
+
+  for idx, t in enumerate(troops):
+    tid = t[0]
+
+    # A. 5 Southern Kings + 20 Southern Lords -> skin=2 + gear cleanup
+    if tid in _k_kings or tid in _k_lords:
+      _set_male_alien_skin(t)
+      if tid == "kingdom_6_lord":
+        t[7] = _replace_inv_items(t[7], _k6_lord_rm, [itm_rp_drkmch_exohed, itm_rp_dark_mech_noble])
+      elif tid in ("knight_6_1", "knight_6_2", "knight_6_3", "knight_6_4"):
+        t[7] = _replace_inv_items(t[7], _k6_lord_rm, [])
+      elif tid == "kingdom_7_lord":
+        t[7] = _replace_inv_items(t[7], _k7_med_rm, [itm_rp_armure_samurai01, itm_rp_jellfish_armor])
+      elif tid in ("knight_6_5", "knight_6_6", "knight_6_7", "knight_6_8"):
+        t[7] = _replace_inv_items(t[7], _k7_med_rm, [itm_rp_jellfish_armor, itm_rp_alien_brigand, itm_rp_armure_samurai01])
+      elif tid == "kingdom_9_lord":
+        t[7] = _replace_inv_items(t[7], _k9_med_rm, [itm_rp_trop_comsuit])
+      elif tid in ("knight_6_17", "knight_6_18", "knight_6_19", "knight_6_20"):
+        t[7] = _replace_inv_items(t[7], _k10_med_rm, [itm_rp_termite_arm_hvy, itm_rp_termite_arm, itm_rp_alien_brigand])
+      continue
+
+    # B. 20 Southern Ladies -> skin=1, face1/face2 skin locked in 6..11
+    if tid in _k_ladies:
+      _lock_female_alien_faces(t, idx_seed=_k_ladies[tid] - 1, randomize=False)
+      continue
+
+    # B2. K6 Pretender (Arwa) -> Dark Mech female alien (skin=1, face 6..11, RP armor/helm)
+    if tid == "kingdom_6_pretender":
+      _lock_female_alien_faces(t, idx_seed=3, randomize=False)
+      t[7] = _replace_inv_items(
+          t[7],
+          {itm_sarranid_mail_shirt, itm_sarranid_boots_c},
+          [itm_rp_drkmch_fem_plate_armor, itm_rp_drkmchfem_a, itm_rp_shadboots],
+      )
+      continue
+
+    # C. Southern alien female walkers
+    if tid in _walker_f:
+      _lock_female_alien_faces(t, idx_seed=idx, randomize=True)
+      continue
+
+    # D. town_19..23 static NPCs: lock female faces to 6..11
+    if tid.startswith(_south_town_prefixes):
+      if (t[3] & 0xF) == tf_female:
+        _lock_female_alien_faces(t, idx_seed=idx, randomize=True)
+      else:
+        _set_male_alien_skin(t)
+      continue
+
+    # E. K6 regulars & aux (sarranid_*)
+    if tid in ("sarranid_skirmisher", "sarranid_archer", "sarranid_master_archer"):
+      # RP K1 Dark Mech ranged line wears female armor meshes (drkmch_fem_arm / space_leather_fem)
+      _lock_female_alien_faces(t, idx_seed=idx, randomize=True)
+    elif tid in ("sarranid_guard", "sarranid_mamluke"):
+      t[7] = _replace_inv_items(t[7], {itm_coat_of_plates}, [])
+    elif tid in ("sarranid_prison_guard", "sarranid_castle_guard"):
+      _set_male_alien_skin(t)
+      t[3] |= tf_guarantee_helmet | tf_guarantee_armor
+      t[7] = _replace_inv_items(t[7], _k6_aux_rm, [itm_rp_drkmch_exohed, itm_rp_shadohelm, itm_rp_dark_mech_noble, itm_rp_shad_arm])
+    elif tid in ("sarranid_messenger", "sarranid_deserter"):
+      _set_male_alien_skin(t)
+      t[3] |= tf_guarantee_helmet | tf_guarantee_armor
+      t[7] = _replace_inv_items(t[7], _k6_aux_rm, [itm_rp_gas_mask, itm_rp_mech_hood, itm_rp_space_leather_male, itm_rp_space_male_outfit_blak])
+    elif tid == "sarranid_merchant":
+      _set_male_alien_skin(t)
+      t[3] |= tf_guarantee_helmet | tf_guarantee_armor | tf_guarantee_boots
+      t[7] = [itm_sword_two_handed_a, itm_rp_dark_mech_noble, itm_rp_drk_mech_mouth, itm_rp_chain_boots]
+    elif tid == "sarranid_townsman":
+      _set_male_alien_skin(t)
+      t[3] |= tf_guarantee_helmet | tf_guarantee_armor | tf_guarantee_boots
+      t[7] = [itm_rp_mech_hood, itm_rp_gas_mask, itm_rp_drk_mech_mouth, itm_rp_space_leather_male, itm_rp_space_male_outfit_blak, itm_rp_chain_boots, itm_rp_shadboots]
+    elif tid == "sarranid_townswoman":
+      _lock_female_alien_faces(t, idx_seed=idx, randomize=True)
+      t[3] |= tf_guarantee_helmet | tf_guarantee_armor | tf_guarantee_boots
+      t[7] = [itm_rp_drkmchfem_a, itm_rp_mech_hood, itm_rp_space_leather_fem, itm_rp_space_fem_blak, itm_rp_chain_boots, itm_rp_shadboots]
+
+    # F. K7 Funguian regulars & aux
+    elif tid in _k7_reg_armors:
+      _set_male_alien_skin(t)
+      t[7] = _replace_inv_items(t[7], _k7_med_rm, _k7_reg_armors[tid])
+    elif tid in ("rp_k2_vaegir_prison_guard", "rp_k2_vaegir_castle_guard"):
+      _set_male_alien_skin(t)
+      t[3] |= tf_guarantee_helmet | tf_guarantee_armor
+      t[7] = _replace_inv_items(t[7], _k7_med_rm, [itm_rp_mushroom_two_head_red, itm_rp_mushroom_two_head_green, itm_rp_jellfish_armor, itm_rp_alien_brigand])
+    elif tid in ("rp_k2_vaegir_messenger", "rp_k2_vaegir_deserter"):
+      _set_male_alien_skin(t)
+      t[3] |= tf_guarantee_helmet | tf_guarantee_armor
+      t[7] = _replace_inv_items(t[7], _k7_med_rm, [itm_rp_mushroom_one, itm_rp_merc_padded, itm_rp_poncho_a])
+
+    # G. K8 Ancestral regulars & aux
+    elif tid in ("rp_k3_khergit_horse_archer", "rp_k3_khergit_veteran_horse_archer"):
+      _set_male_alien_skin(t)
+      t[7] = _replace_inv_items(t[7], _k8_med_rm, [itm_rp_ancest_war_fit, itm_rp_ancest_fleg, itm_rp_bufwarbod])
+    elif tid in ("rp_k3_khergit_prison_guard", "rp_k3_khergit_castle_guard"):
+      _set_male_alien_skin(t)
+      t[3] |= tf_guarantee_helmet | tf_guarantee_armor
+      t[7] = _replace_inv_items(t[7], _k8_med_rm, [itm_rp_ancest_chief_hd, itm_rp_ancest_hd_a, itm_rp_chief_armor, itm_rp_bufwarbod])
+    elif tid in ("rp_k3_khergit_messenger", "rp_k3_khergit_deserter"):
+      _set_male_alien_skin(t)
+      t[3] |= tf_guarantee_helmet | tf_guarantee_armor
+      t[7] = _replace_inv_items(t[7], _k8_med_rm, [itm_rp_ancest_hd_a, itm_rp_ancest_war_fit, itm_rp_bufskin_jak])
+
+    # H. K9 Space Federation regulars & aux
+    elif tid == "rp_k4_nord_archer":
+      _set_male_alien_skin(t)
+      t[7] = _replace_inv_items(t[7], _k9_med_rm, [])
+    elif tid == "rp_k4_nord_champion":
+      # Space Sister wears itm_rp_trop_comfem (female mesh) -> skin=1 + RP alien female face 6..11
+      _lock_female_alien_faces(t, idx_seed=idx, randomize=True)
+    elif tid in ("rp_k4_nord_prison_guard", "rp_k4_nord_castle_guard"):
+      _set_male_alien_skin(t)
+      t[3] |= tf_guarantee_helmet | tf_guarantee_armor
+      t[7] = _replace_inv_items(t[7], _k9_med_rm, [itm_rp_trop_comhelm, itm_rp_space_helm, itm_rp_trop_comsuit, itm_rp_white_envosuit])
+    elif tid in ("rp_k4_nord_messenger", "rp_k4_nord_deserter"):
+      _set_male_alien_skin(t)
+      t[3] |= tf_guarantee_helmet | tf_guarantee_armor
+      t[7] = _replace_inv_items(t[7], _k9_med_rm, [itm_rp_space_helm, itm_rp_white_envosuit, itm_rp_space_male_outfit_grey])
+
+    # I. K10 Termite Colony regulars & aux
+    elif tid in (
+        "rp_k5_rhodok_tribesman", "rp_k5_rhodok_spearman", "rp_k5_rhodok_trained_spearman",
+        "rp_k5_rhodok_veteran_spearman", "rp_k5_rhodok_sergeant",
+        "rp_k5_rhodok_crossbowman", "rp_k5_rhodok_trained_crossbowman",
+        "rp_k5_rhodok_veteran_crossbowman", "rp_k5_rhodok_sharpshooter",
+    ):
+      _set_male_alien_skin(t)
+      extra = []
+      if tid == "rp_k5_rhodok_veteran_crossbowman":
+        extra = [itm_rp_tribal_mart_outfit]
+      elif tid == "rp_k5_rhodok_sharpshooter":
+        extra = [itm_rp_termite_arm_hvy]
+      t[7] = _replace_inv_items(t[7], _k10_med_rm, extra)
+    elif tid in ("rp_k5_rhodok_prison_guard", "rp_k5_rhodok_castle_guard"):
+      _set_male_alien_skin(t)
+      t[3] |= tf_guarantee_helmet | tf_guarantee_armor
+      t[7] = _replace_inv_items(t[7], _k10_med_rm, [itm_rp_termite_c, itm_rp_termite_arm_hvy, itm_rp_alien_brigand])
+    elif tid in ("rp_k5_rhodok_messenger", "rp_k5_rhodok_deserter"):
+      _set_male_alien_skin(t)
+      t[3] |= tf_guarantee_helmet | tf_guarantee_armor
+      t[7] = _replace_inv_items(t[7], _k10_med_rm, [itm_rp_termite_a, itm_rp_termite_arm])
+
+    # J. 8 Southern Castle Seneschals (castle_41..48)
+    elif tid in _castle_k:
+      _set_male_alien_skin(t)
+      t[3] |= tf_guarantee_helmet | tf_guarantee_armor | tf_guarantee_boots
+      t[7] = list(_seneschal_gear[_castle_k[tid]])
+
+    # K. 20 Southern Village Elders (village_91..110)
+    elif tid in _village_k:
+      _set_male_alien_skin(t)
+      t[3] |= tf_guarantee_helmet | tf_guarantee_armor | tf_guarantee_boots
+      t[7] = list(_elder_gear[_village_k[tid]])
