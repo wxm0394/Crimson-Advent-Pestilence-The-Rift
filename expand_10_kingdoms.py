@@ -1351,6 +1351,84 @@ def patch_audit_fixes(ms_dir):
         '       (eq, ":starting_town_faction", "fac_kingdom_6"),\n       (assign, ":troop_of_merchant", "trp_sarranid_merchant"),',
         '       (is_between, ":starting_town_faction", "fac_kingdom_6", "fac_kingdoms_end"),\n       (assign, ":troop_of_merchant", "trp_sarranid_merchant"),',
     )
+    # Southern 5-kingdom (K6..K10) 2-year (730-day) non-aggression pact
+    if ":south_pact_block" not in stxt:
+        _gs_old = (
+            '\t  #this should come after assignment of territorial grievances\n'
+            '      (try_for_range, ":unused", 0, 70),'
+        )
+        _gs_new = (
+            '\t  # Southern 5-kingdom (K6..K10) 2-year (730-day) non-aggression pact\n'
+            '      (try_for_range, ":south_a", "fac_kingdom_6", kingdoms_end),\n'
+            '        (try_for_range, ":south_b", "fac_kingdom_6", kingdoms_end),\n'
+            '          (neq, ":south_a", ":south_b"),\n'
+            '          (set_relation, ":south_a", ":south_b", 20),\n'
+            '          (store_add, ":truce_slot", ":south_b", slot_faction_truce_days_with_factions_begin),\n'
+            '          (val_sub, ":truce_slot", kingdoms_begin),\n'
+            '          (faction_set_slot, ":south_a", ":truce_slot", 730),\n'
+            '        (try_end),\n'
+            '      (try_end),\n\n'
+            + _gs_old
+        )
+        stxt = _replace_once(stxt, _gs_old, _gs_new, "scripts K6..K10 730d initial truce")
+        _wh_old = (
+            '      (store_script_param, ":kingdom_a", 1),\n'
+            '      (store_script_param, ":kingdom_b", 2),\n'
+            '      (store_script_param, ":initializing_war_peace_cond", 3), #1 = after start of game\n'
+        )
+        _wh_new = (
+            _wh_old +
+            '      (store_current_day, ":cur_day"),\n'
+            '      (assign, ":south_pact_block", 0),\n'
+            '      (try_begin),\n'
+            '        (lt, ":cur_day", 730),\n'
+            '        (is_between, ":kingdom_a", "fac_kingdom_6", kingdoms_end),\n'
+            '        (is_between, ":kingdom_b", "fac_kingdom_6", kingdoms_end),\n'
+            '        (assign, ":south_pact_block", 1),\n'
+            '      (try_end),\n'
+            '      (try_begin),\n'
+            '        (eq, ":south_pact_block", 0),\n'
+        )
+        stxt = _replace_once(stxt, _wh_old, _wh_new, "scripts K6..K10 730d war gate head")
+        _wt_old = (
+            '\t  (try_begin),\n'
+            '\t\t(check_quest_active, "qst_cause_provocation"),\n'
+            '\t    (neg|check_quest_succeeded, "qst_cause_provocation"),\n'
+            '\t\t(this_or_next|eq, "$players_kingdom", ":kingdom_a"),\n'
+            '\t\t\t(eq, "$players_kingdom", ":kingdom_b"),\n'
+            '\t\t(call_script, "script_abort_quest", "qst_cause_provocation", 0),\n'
+            '\t  (try_end),\n'
+            '  ]),\n\n  \n  ("diplomacy_party_attacks_neutral",'
+        )
+        _wt_new = (
+            '\t  (try_begin),\n'
+            '\t\t(check_quest_active, "qst_cause_provocation"),\n'
+            '\t    (neg|check_quest_succeeded, "qst_cause_provocation"),\n'
+            '\t\t(this_or_next|eq, "$players_kingdom", ":kingdom_a"),\n'
+            '\t\t\t(eq, "$players_kingdom", ":kingdom_b"),\n'
+            '\t\t(call_script, "script_abort_quest", "qst_cause_provocation", 0),\n'
+            '\t  (try_end),\n'
+            '      (try_end),\n'
+            '  ]),\n\n  \n  ("diplomacy_party_attacks_neutral",'
+        )
+        stxt = _replace_once(stxt, _wt_old, _wt_new, "scripts K6..K10 730d war gate tail")
+        _rw_old = (
+            '\t\t\t(else_try),\n'
+            '\t\t\t\t(ge, ":cur_relation", 0), #AT PEACE\n'
+            '\t\t\t\n'
+            '\t\t\t    (call_script, "script_npc_decision_checklist_peace_or_war", ":cur_kingdom", ":cur_kingdom_2", -1),'
+        )
+        _rw_new = (
+            '\t\t\t(else_try),\n'
+            '\t\t\t\t(ge, ":cur_relation", 0), #AT PEACE\n'
+            '\t\t\t\t(store_current_day, ":cur_day"),\n'
+            '\t\t\t\t(this_or_next|ge, ":cur_day", 730),\n'
+            '\t\t\t\t(this_or_next|neg|is_between, ":cur_kingdom", "fac_kingdom_6", kingdoms_end),\n'
+            '\t\t\t\t(neg|is_between, ":cur_kingdom_2", "fac_kingdom_6", kingdoms_end),\n'
+            '\t\t\t\n'
+            '\t\t\t    (call_script, "script_npc_decision_checklist_peace_or_war", ":cur_kingdom", ":cur_kingdom_2", -1),'
+        )
+        stxt = _replace_once(stxt, _rw_old, _rw_new, "scripts K6..K10 730d random war filter")
     _write(sp, stxt)
 
     # 2. module_game_menus.py, module_dialogs.py, module_mission_templates.py, module_simple_triggers.py
