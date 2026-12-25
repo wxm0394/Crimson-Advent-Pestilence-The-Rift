@@ -45,6 +45,11 @@ def patch_m3_m4_constants(ms_dir):
         "slot_center_rift_marker_1     = 512\n"
         "slot_center_rift_marker_2     = 513\n"
         "slot_center_rift_marker_3     = 514\n"
+        "slot_center_rift_marker_4     = 515\n"
+        "slot_center_rift_marker_5     = 516\n"
+        "slot_center_rift_marker_6     = 517\n"
+        "slot_center_rift_marker_7     = 518\n"
+        "slot_center_rift_marker_8     = 519\n"
     )
     _write(cp, txt.rstrip() + "\n" + extra)
 
@@ -65,7 +70,10 @@ def patch_m4_icons_props_templates(ms_dir):
             '  ("rp_rift_town", mcn_no_shadow, "map_town_steppe_a", 0.38, 0),\n'
             '  ("rp_rift_castle", mcn_no_shadow, "map_bandit_lair", 0.48, 0),\n'
             '  ("rp_rift_village", mcn_no_shadow, "map_village_burnt_a", 0.46, 0),\n'
-            '  ("rp_rift_marker", mcn_no_shadow, "rp_mars_tree_e_1", 0.06, 0),\n'
+            '  ("rp_rift_marker", mcn_no_shadow, "rp_mars_tree_e_1", 0.11, 0),\n'
+            '  ("rp_rift_ground_a", mcn_no_shadow, "rp_rift_patch_a", 1.0, 0),\n'
+            '  ("rp_rift_ground_b", mcn_no_shadow, "rp_rift_patch_b", 1.0, 0),\n'
+            '  ("rp_rift_ground_c", mcn_no_shadow, "rp_rift_patch_c", 1.0, 0),\n'
         )
         mtxt = mtxt[:idx] + add_icons + mtxt[idx:]
         _write(mip, mtxt)
@@ -94,6 +102,9 @@ def patch_m4_icons_props_templates(ms_dir):
         add_pt = (
             '  # V2.1 M4 Static non-interactive world-map rift corruption visual marker\n'
             '  ("rp_rift_marker", "{!}Rift Spore", icon_rp_rift_marker|pf_is_static|pf_always_visible|pf_hide_defenders|pf_no_label, 0, fac_neutral, 0, []),\n'
+            '  ("rp_rift_ground_a", "{!}Rift Ground A", icon_rp_rift_ground_a|pf_is_static|pf_always_visible|pf_hide_defenders|pf_no_label, 0, fac_neutral, 0, []),\n'
+            '  ("rp_rift_ground_b", "{!}Rift Ground B", icon_rp_rift_ground_b|pf_is_static|pf_always_visible|pf_hide_defenders|pf_no_label, 0, fac_neutral, 0, []),\n'
+            '  ("rp_rift_ground_c", "{!}Rift Ground C", icon_rp_rift_ground_c|pf_is_static|pf_always_visible|pf_hide_defenders|pf_no_label, 0, fac_neutral, 0, []),\n'
         )
         ptxt = ptxt[:idx] + add_pt + ptxt[idx:]
         _write(ptp, ptxt)
@@ -166,9 +177,9 @@ def patch_m3_m4_scripts(ms_dir):
             '        (party_get_icon, ":orig_ic", ":c_init"),\n'
             '        (party_set_slot, ":c_init", slot_center_original_icon, ":orig_ic"),\n'
             '        (party_set_slot, ":c_init", slot_center_is_rift_corrupted, 0),\n'
-            '        (party_set_slot, ":c_init", slot_center_rift_marker_1, -1),\n'
-            '        (party_set_slot, ":c_init", slot_center_rift_marker_2, -1),\n'
-            '        (party_set_slot, ":c_init", slot_center_rift_marker_3, -1),\n'
+            '        (try_for_range, ":ms_i", slot_center_rift_marker_1, slot_center_rift_marker_8 + 1),\n'
+            '          (party_set_slot, ":c_init", ":ms_i", -1),\n'
+            '        (try_end),\n'
             '      (try_end),\n'
             '      (assign, "$g_cataclysm_initialized", 1),\n'
         )
@@ -352,11 +363,10 @@ def patch_m3_m4_scripts(ms_dir):
           (is_between, ":center_no", villages_begin, villages_end),
           (party_set_icon, ":center_no", "icon_rp_rift_village"),
         (try_end),
-        # Spawn up to 3 static visual alien spore-spire markers around walled centers (idempotent)
+        # Spawn sprawling Martian red-earth ground decal biome + alien spire markers (idempotent)
         (try_begin),
           (is_between, ":center_no", walled_centers_begin, walled_centers_end),
-          (set_spawn_radius, 3),
-          (try_for_range, ":mslot", slot_center_rift_marker_1, slot_center_rift_marker_3 + 1),
+          (try_for_range, ":mslot", slot_center_rift_marker_1, slot_center_rift_marker_8 + 1),
             (party_get_slot, ":mp", ":center_no", ":mslot"),
             (assign, ":need_spawn", 1),
             (try_begin),
@@ -365,19 +375,64 @@ def patch_m3_m4_scripts(ms_dir):
               (assign, ":need_spawn", 0),
             (try_end),
             (eq, ":need_spawn", 1),
-            (spawn_around_party, ":center_no", "pt_rp_rift_marker"),
+            (try_begin),
+              (eq, ":mslot", slot_center_rift_marker_1),
+              (set_spawn_radius, 0),
+              (spawn_around_party, ":center_no", "pt_rp_rift_ground_a"),
+            (else_try),
+              (is_between, ":mslot", slot_center_rift_marker_2, slot_center_rift_marker_4),
+              (set_spawn_radius, 3),
+              (spawn_around_party, ":center_no", "pt_rp_rift_ground_a"),
+            (else_try),
+              (is_between, ":mslot", slot_center_rift_marker_4, slot_center_rift_marker_6),
+              (set_spawn_radius, 5),
+              (spawn_around_party, ":center_no", "pt_rp_rift_ground_b"),
+            (else_try),
+              (eq, ":mslot", slot_center_rift_marker_6),
+              (set_spawn_radius, 6),
+              (spawn_around_party, ":center_no", "pt_rp_rift_ground_c"),
+            (else_try),
+              (set_spawn_radius, 3),
+              (spawn_around_party, ":center_no", "pt_rp_rift_marker"),
+            (try_end),
+            (party_set_slot, ":center_no", ":mslot", reg0),
+          (try_end),
+        (else_try),
+          # Bound villages also turn into Martian red-earth pockets so the whole province shifts color
+          (is_between, ":center_no", villages_begin, villages_end),
+          (try_for_range, ":mslot", slot_center_rift_marker_1, slot_center_rift_marker_4),
+            (party_get_slot, ":mp", ":center_no", ":mslot"),
+            (assign, ":need_spawn", 1),
+            (try_begin),
+              (gt, ":mp", 0),
+              (party_is_active, ":mp"),
+              (assign, ":need_spawn", 0),
+            (try_end),
+            (eq, ":need_spawn", 1),
+            (try_begin),
+              (eq, ":mslot", slot_center_rift_marker_1),
+              (set_spawn_radius, 0),
+              (spawn_around_party, ":center_no", "pt_rp_rift_ground_b"),
+            (else_try),
+              (eq, ":mslot", slot_center_rift_marker_2),
+              (set_spawn_radius, 2),
+              (spawn_around_party, ":center_no", "pt_rp_rift_ground_c"),
+            (else_try),
+              (set_spawn_radius, 2),
+              (spawn_around_party, ":center_no", "pt_rp_rift_marker"),
+            (try_end),
             (party_set_slot, ":center_no", ":mslot", reg0),
           (try_end),
         (try_end),
       (else_try),
-        # Restore human world-map appearance & remove visual rift spore markers
+        # Restore human world-map appearance & remove all visual red-earth patches + rift spire markers
         (party_set_slot, ":center_no", slot_center_is_rift_corrupted, 0),
         (party_get_slot, ":orig_ic", ":center_no", slot_center_original_icon),
         (try_begin),
           (gt, ":orig_ic", 0),
           (party_set_icon, ":center_no", ":orig_ic"),
         (try_end),
-        (try_for_range, ":mslot", slot_center_rift_marker_1, slot_center_rift_marker_3 + 1),
+        (try_for_range, ":mslot", slot_center_rift_marker_1, slot_center_rift_marker_8 + 1),
           (party_get_slot, ":mp", ":center_no", ":mslot"),
           (try_begin),
             (gt, ":mp", 0),

@@ -202,4 +202,7 @@ party_templates = [
   ("rp_werewolf_pack", "Crimson Werewolf Pack", icon_khergit_horseman_b|carries_goods(2), 0, fac_rp_outlaw_werewolves, bandit_personality, [(trp_rp_boss_alpha_werewolf,1,1),(trp_rp_werewolf_raider,8,18)]),
   # V2.1 M4 Static non-interactive world-map rift corruption visual marker
   ("rp_rift_marker", "{!}Rift Spore", icon_rp_rift_marker|pf_is_static|pf_always_visible|pf_hide_defenders|pf_no_label, 0, fac_neutral, 0, []),
+  ("rp_rift_ground_a", "{!}Rift Ground A", icon_rp_rift_ground_a|pf_is_static|pf_always_visible|pf_hide_defenders|pf_no_label, 0, fac_neutral, 0, []),
+  ("rp_rift_ground_b", "{!}Rift Ground B", icon_rp_rift_ground_b|pf_is_static|pf_always_visible|pf_hide_defenders|pf_no_label, 0, fac_neutral, 0, []),
+  ("rp_rift_ground_c", "{!}Rift Ground C", icon_rp_rift_ground_c|pf_is_static|pf_always_visible|pf_hide_defenders|pf_no_label, 0, fac_neutral, 0, []),
 ]

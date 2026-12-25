@@ -191,3 +191,6 @@ icon_rp_rift_town = 189
 icon_rp_rift_castle = 190
 icon_rp_rift_village = 191
 icon_rp_rift_marker = 192
+icon_rp_rift_ground_a = 193
+icon_rp_rift_ground_b = 194
+icon_rp_rift_ground_c = 195

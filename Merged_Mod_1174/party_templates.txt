@@ -1,5 +1,5 @@
 partytemplatesfile version 1
-100
+103
 pt_none none 2 0 1 7 -1 -1 -1 -1 -1 -1 
 pt_rescued_prisoners Rescued_Prisoners 2 0 1 7 -1 -1 -1 -1 -1 -1 
 pt_enemy Enemy 2 0 52 7 -1 -1 -1 -1 -1 -1 
@@ -100,3 +100,6 @@ pt_rp_aquarian_raiders Abyssal_Aquarians 562949953421321 0 48 312 296 1 1 0 196 
 pt_rp_saddled_bandits Crimson_Banditos 562949953421320 0 49 312 297 1 1 0 195 10 24 0 -1 -1 -1 -1 
 pt_rp_werewolf_pack Crimson_Werewolf_Pack 562949953421320 0 50 312 298 1 1 0 197 8 18 0 -1 -1 -1 -1 
 pt_rp_rift_marker {!}Rift_Spore 2639040 0 3 0 -1 -1 -1 -1 -1 -1 
+pt_rp_rift_ground_a {!}Rift_Ground_A 2639041 0 3 0 -1 -1 -1 -1 -1 -1 
+pt_rp_rift_ground_b {!}Rift_Ground_B 2639042 0 3 0 -1 -1 -1 -1 -1 -1 
+pt_rp_rift_ground_c {!}Rift_Ground_C 2639043 0 3 0 -1 -1 -1 -1 -1 -1 

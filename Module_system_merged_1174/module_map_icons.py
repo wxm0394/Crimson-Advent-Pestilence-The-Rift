@@ -259,5 +259,8 @@ map_icons = [
   ("rp_rift_town", mcn_no_shadow, "map_town_steppe_a", 0.38, 0),
   ("rp_rift_castle", mcn_no_shadow, "map_bandit_lair", 0.48, 0),
   ("rp_rift_village", mcn_no_shadow, "map_village_burnt_a", 0.46, 0),
-  ("rp_rift_marker", mcn_no_shadow, "rp_mars_tree_e_1", 0.06, 0),
+  ("rp_rift_marker", mcn_no_shadow, "rp_mars_tree_e_1", 0.11, 0),
+  ("rp_rift_ground_a", mcn_no_shadow, "rp_rift_patch_a", 1.0, 0),
+  ("rp_rift_ground_b", mcn_no_shadow, "rp_rift_patch_b", 1.0, 0),
+  ("rp_rift_ground_c", mcn_no_shadow, "rp_rift_patch_c", 1.0, 0),
 ]

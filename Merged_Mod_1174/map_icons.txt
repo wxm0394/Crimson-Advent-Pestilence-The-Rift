@@ -1,5 +1,5 @@
 map_icons_file version 1
-193
+196
 player 0 player 0.150000 17 0.150000 0.173000 0.000000 0
 
 
@@ -579,6 +579,15 @@ rp_rift_castle 1 map_bandit_lair 0.480000 0 0 0 0 0
 rp_rift_village 1 map_village_burnt_a 0.460000 0 0 0 0 0
 
 
-rp_rift_marker 1 rp_mars_tree_e_1 0.060000 0 0 0 0 0
+rp_rift_marker 1 rp_mars_tree_e_1 0.110000 0 0 0 0 0
+
+
+rp_rift_ground_a 1 rp_rift_patch_a 1.000000 0 0 0 0 0
+
+
+rp_rift_ground_b 1 rp_rift_patch_b 1.000000 0 0 0 0 0
+
+
+rp_rift_ground_c 1 rp_rift_patch_c 1.000000 0 0 0 0 0
 
 

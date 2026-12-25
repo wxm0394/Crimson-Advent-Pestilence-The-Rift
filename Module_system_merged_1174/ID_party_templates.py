@@ -98,3 +98,6 @@ pt_rp_aquarian_raiders = 96
 pt_rp_saddled_bandits = 97
 pt_rp_werewolf_pack = 98
 pt_rp_rift_marker = 99
+pt_rp_rift_ground_a = 100
+pt_rp_rift_ground_b = 101
+pt_rp_rift_ground_c = 102
