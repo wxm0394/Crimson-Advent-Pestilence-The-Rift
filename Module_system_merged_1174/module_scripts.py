@@ -759,17 +759,6 @@ scripts = [
 	  
       (call_script, "script_update_village_market_towns"),	  
 
-	  # Southern 5-kingdom (K6..K10) 2-year (730-day) non-aggression pact
-      (try_for_range, ":south_a", "fac_kingdom_6", kingdoms_end),
-        (try_for_range, ":south_b", "fac_kingdom_6", kingdoms_end),
-          (neq, ":south_a", ":south_b"),
-          (set_relation, ":south_a", ":south_b", 20),
-          (store_add, ":truce_slot", ":south_b", slot_faction_truce_days_with_factions_begin),
-          (val_sub, ":truce_slot", kingdoms_begin),
-          (faction_set_slot, ":south_a", ":truce_slot", 730),
-        (try_end),
-      (try_end),
-
 	  #this should come after assignment of territorial grievances
       (try_for_range, ":unused", 0, 70),
         (try_begin),
@@ -25238,16 +25227,6 @@ scripts = [
       (store_script_param, ":kingdom_a", 1),
       (store_script_param, ":kingdom_b", 2),
       (store_script_param, ":initializing_war_peace_cond", 3), #1 = after start of game
-      (store_current_day, ":cur_day"),
-      (assign, ":south_pact_block", 0),
-      (try_begin),
-        (lt, ":cur_day", 730),
-        (is_between, ":kingdom_a", "fac_kingdom_6", kingdoms_end),
-        (is_between, ":kingdom_b", "fac_kingdom_6", kingdoms_end),
-        (assign, ":south_pact_block", 1),
-      (try_end),
-      (try_begin),
-        (eq, ":south_pact_block", 0),
 
 	  (call_script, "script_npc_decision_checklist_peace_or_war", ":kingdom_a", ":kingdom_b", -1),
 	  (assign, ":explainer_string", reg1),
@@ -25358,7 +25337,6 @@ scripts = [
 			(eq, "$players_kingdom", ":kingdom_b"),
 		(call_script, "script_abort_quest", "qst_cause_provocation", 0),
 	  (try_end),
-      (try_end),
   ]),
 
   
@@ -25833,10 +25811,6 @@ scripts = [
 	            (try_end),
 			(else_try),
 				(ge, ":cur_relation", 0), #AT PEACE
-				(store_current_day, ":cur_day"),
-				(this_or_next|ge, ":cur_day", 730),
-				(this_or_next|neg|is_between, ":cur_kingdom", "fac_kingdom_6", kingdoms_end),
-				(neg|is_between, ":cur_kingdom_2", "fac_kingdom_6", kingdoms_end),
 			
 			    (call_script, "script_npc_decision_checklist_peace_or_war", ":cur_kingdom", ":cur_kingdom_2", -1),
 				
