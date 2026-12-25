@@ -608,5 +608,16 @@ script_coop_drop_item = 606
 script_cf_coop_give_item_to_assigned_group_member = 607
 script_add_player_to_cur_tableau_for_coop = 608
 script_add_troop_to_cur_tableau_for_coop = 609
+script_refresh_single_town_merchants = 610
+script_set_center_rift_corruption = 611
+script_convert_center_culture_to_owner = 612
+script_launch_alien_kingdom_invasion = 613
+script_cf_cataclysm_wave_invasion = 614
+script_spawn_cataclysm_roamer_in_hinterland = 615
+script_check_battle_is_cataclysm_rift = 616
+script_apply_cataclysm_battle_atmosphere = 617
+script_spawn_cataclysm_battle_props = 618
+script_qol_auto_buy_food = 619
+script_qol_auto_sell_low_loot = 620
 
 

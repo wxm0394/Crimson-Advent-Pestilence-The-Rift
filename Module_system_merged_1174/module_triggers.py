@@ -79,7 +79,7 @@ triggers = [
   ],
   [
     (set_spawn_radius, 1),
-    (store_add, ":p_town_22_plus_one", "p_town_23", 1),
+    (store_add, ":p_town_22_plus_one", "p_town_22", 1),
     (store_random_in_range, ":selected_town", "p_town_1", ":p_town_22_plus_one"),
     (spawn_around_party, ":selected_town", "pt_manhunters"),
   ]),
@@ -1528,29 +1528,25 @@ triggers = [
 
  
 
-  # Three-way merged initial roaming armies spawner (fires once immediately on new game)
+  # M1 initial low-frequency heretic ascetic spawner (northern K1..K5 only)
   (0.1, 0, ti_once, [],
    [
      (set_spawn_radius, 18),
      (try_begin),
        (store_num_parties_of_template, ":num_parties", "pt_dd_plague_horde"),
        (lt, ":num_parties", 1),
-       (store_random_in_range, ":spawn_point", towns_begin, towns_end),
+       (store_random_in_range, ":spawn_point", "p_town_1", "p_town_19"),
        (spawn_around_party, ":spawn_point", "pt_dd_plague_horde"),
        (assign, ":new_party", reg0),
        (party_set_ai_behavior, ":new_party", ai_bhvr_patrol_location),
        (party_set_ai_object, ":new_party", ":spawn_point"),
        (party_set_ai_patrol_radius, ":new_party", 20),
      (try_end),
-     (try_begin),
-       (store_num_parties_of_template, ":num_parties", "pt_rp_red_planet_mutants"),
-       (lt, ":num_parties", 1),
-       (store_random_in_range, ":spawn_point", towns_begin, towns_end),
-       (spawn_around_party, ":spawn_point", "pt_rp_red_planet_mutants"),
-       (assign, ":new_party", reg0),
-       (party_set_ai_behavior, ":new_party", ai_bhvr_patrol_location),
-       (party_set_ai_object, ":new_party", ":spawn_point"),
-       (party_set_ai_patrol_radius, ":new_party", 20),
-     (try_end),
+   ]),
+
+  # M1 initial cloud clamp (< 75)
+  (0.1, 0, ti_once, [],
+   [
+     (set_global_cloud_amount, 30),
    ]),
 ]

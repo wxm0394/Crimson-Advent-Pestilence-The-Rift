@@ -660,6 +660,16 @@ common_battle_tab_press = (
     (try_end),
     ])
 
+cataclysm_battle_atmosphere_before = (
+  ti_before_mission_start, 0, 0, [],
+  [(call_script, "script_apply_cataclysm_battle_atmosphere")],
+)
+
+cataclysm_battle_props_once = (
+  0, 0, ti_once, [],
+  [(call_script, "script_spawn_cataclysm_battle_props")],
+)
+
 common_battle_init_banner = (
   ti_on_agent_spawn, 0, 0, [],
   [
@@ -1857,7 +1867,7 @@ mission_templates = [
           (call_script, "script_init_town_walker_agents"),
           (call_script, "script_music_set_situation_with_culture", mtf_sit_travel),
         ]),
-      (ti_before_mission_start, 0, 0, [], [(call_script, "script_change_banners_and_chest")]),
+      (ti_before_mission_start, 0, 0, [], [(call_script, "script_change_banners_and_chest"), (call_script, "script_apply_cataclysm_battle_atmosphere")]),
       (ti_inventory_key_pressed, 0, 0, [(set_trigger_result,1)], []),
       (ti_tab_pressed, 0, 0, [(try_begin),
                                 (check_quest_active, "qst_hunt_down_fugitive"),
@@ -1935,7 +1945,7 @@ mission_templates = [
          (agent_set_team, ":agent_no", 1),
          ]),
 
-      (ti_before_mission_start, 0, 0, [], [(call_script, "script_change_banners_and_chest")]),
+      (ti_before_mission_start, 0, 0, [], [(call_script, "script_change_banners_and_chest"), (call_script, "script_apply_cataclysm_battle_atmosphere")]),
 
       common_inventory_not_available,
       
@@ -2116,7 +2126,7 @@ mission_templates = [
     [
       common_inventory_not_available,
       (ti_tab_pressed, 0, 0, [(display_message,"str_cannot_leave_now")], []),
-      (ti_before_mission_start, 0, 0, [], [(call_script, "script_change_banners_and_chest")]),
+      (ti_before_mission_start, 0, 0, [], [(call_script, "script_change_banners_and_chest"), (call_script, "script_apply_cataclysm_battle_atmosphere")]),
 
       (0, 0, ti_once, [],
        [
@@ -2183,6 +2193,8 @@ mission_templates = [
       common_inventory_not_available,
 
       common_battle_init_banner,
+      cataclysm_battle_atmosphere_before,
+      cataclysm_battle_props_once,
 
       (ti_tab_pressed, 0, 0, [],
        [(question_box,"str_do_you_want_to_retreat"),
@@ -2194,7 +2206,7 @@ mission_templates = [
         (finish_mission),]),
 
       (ti_tab_pressed, 0, 0, [(display_message,"str_cannot_leave_now")], []),
-      (ti_before_mission_start, 0, 0, [], [(call_script, "script_change_banners_and_chest")]),
+      (ti_before_mission_start, 0, 0, [], [(call_script, "script_change_banners_and_chest"), (call_script, "script_apply_cataclysm_battle_atmosphere")]),
 
       (0, 0, ti_once, [],
        [
@@ -2253,6 +2265,8 @@ mission_templates = [
          ]),
 
       common_battle_init_banner,
+      cataclysm_battle_atmosphere_before,
+      cataclysm_battle_props_once,
 		 
       (ti_on_agent_killed_or_wounded, 0, 0, [],
        [
@@ -2432,6 +2446,8 @@ mission_templates = [
     [
       common_battle_tab_press,
       common_battle_init_banner,
+      cataclysm_battle_atmosphere_before,
+      cataclysm_battle_props_once,
 
       (ti_question_answered, 0, 0, [],
        [(store_trigger_param_1,":answer"),
@@ -2491,6 +2507,8 @@ mission_templates = [
     [
       common_battle_tab_press,
       common_battle_init_banner,
+      cataclysm_battle_atmosphere_before,
+      cataclysm_battle_props_once,
 
       (ti_question_answered, 0, 0, [],
        [(store_trigger_param_1,":answer"),
@@ -2766,10 +2784,12 @@ mission_templates = [
      (20, mtef_defenders|mtef_use_exact_number|mtef_team_0,af_override_horse,aif_start_alarmed,1,[]),
      ],
     [
-      (ti_before_mission_start, 0, 0, [], [(call_script, "script_change_banners_and_chest")]),
+      (ti_before_mission_start, 0, 0, [], [(call_script, "script_change_banners_and_chest"), (call_script, "script_apply_cataclysm_battle_atmosphere")]),
 
       common_battle_tab_press,
       common_battle_init_banner,
+      cataclysm_battle_atmosphere_before,
+      cataclysm_battle_props_once,
 
       (ti_question_answered, 0, 0, [],
        [(store_trigger_param_1,":answer"),
@@ -2830,10 +2850,12 @@ mission_templates = [
      (28, mtef_defenders|mtef_use_exact_number|mtef_team_0,af_override_horse,aif_start_alarmed,1,[]),
      ],
     [
-      (ti_before_mission_start, 0, 0, [], [(call_script, "script_change_banners_and_chest")]),
+      (ti_before_mission_start, 0, 0, [], [(call_script, "script_change_banners_and_chest"), (call_script, "script_apply_cataclysm_battle_atmosphere")]),
 
       common_battle_tab_press,
       common_battle_init_banner,
+      cataclysm_battle_atmosphere_before,
+      cataclysm_battle_props_once,
 
       (ti_question_answered, 0, 0, [],
        [(store_trigger_param_1,":answer"),
@@ -2906,6 +2928,8 @@ mission_templates = [
 
       common_battle_tab_press,
       common_battle_init_banner,
+      cataclysm_battle_atmosphere_before,
+      cataclysm_battle_props_once,
 
       (ti_on_agent_killed_or_wounded, 0, 0, [], #new
        [
@@ -3003,6 +3027,8 @@ mission_templates = [
       common_battle_mission_start,
       common_battle_tab_press,
       common_battle_init_banner,
+      cataclysm_battle_atmosphere_before,
+      cataclysm_battle_props_once,
       common_siege_question_answered,
       common_siege_init,
       common_music_situation_update,
@@ -3083,6 +3109,8 @@ mission_templates = [
       common_battle_mission_start,
       common_battle_tab_press,
       common_battle_init_banner,
+      cataclysm_battle_atmosphere_before,
+      cataclysm_battle_props_once,
       common_siege_question_answered,
       common_siege_init,
       common_music_situation_update,
@@ -3430,7 +3458,7 @@ mission_templates = [
       (20, mtef_visitor_source,0,0,1,[]),
     ],
     [
-      (ti_before_mission_start, 0, 0, [], [(call_script, "script_change_banners_and_chest")]),
+      (ti_before_mission_start, 0, 0, [], [(call_script, "script_change_banners_and_chest"), (call_script, "script_apply_cataclysm_battle_atmosphere")]),
       
       common_arena_fight_tab_press,
       
@@ -4021,7 +4049,7 @@ mission_templates = [
     [
       common_inventory_not_available,
       (ti_tab_pressed, 0, 0, [(display_message, "str_cannot_leave_now")], []),
-      (ti_before_mission_start, 0, 0, [], [(call_script, "script_change_banners_and_chest")]),
+      (ti_before_mission_start, 0, 0, [], [(call_script, "script_change_banners_and_chest"), (call_script, "script_apply_cataclysm_battle_atmosphere")]),
 
       (0, 0, ti_once, [],
        [
@@ -4089,7 +4117,7 @@ mission_templates = [
     [
       common_inventory_not_available,
       (ti_tab_pressed, 0, 0, [(display_message, "str_cannot_leave_now")], []),
-      (ti_before_mission_start, 0, 0, [], [(call_script, "script_change_banners_and_chest")]),
+      (ti_before_mission_start, 0, 0, [], [(call_script, "script_change_banners_and_chest"), (call_script, "script_apply_cataclysm_battle_atmosphere")]),
 
       (0, 0, ti_once, [],
        [
@@ -7677,6 +7705,8 @@ mission_templates = [
          ]),
 
       common_battle_init_banner,
+      cataclysm_battle_atmosphere_before,
+      cataclysm_battle_props_once,
       
       (0, 0, ti_once, [],
         [
@@ -7752,6 +7782,8 @@ mission_templates = [
     [
       common_battle_mission_start,
       common_battle_init_banner,
+      cataclysm_battle_atmosphere_before,
+      cataclysm_battle_props_once,
 
       (0, 0, ti_once,
        [
@@ -8278,6 +8310,8 @@ mission_templates = [
      ],
     [
       common_battle_init_banner,
+      cataclysm_battle_atmosphere_before,
+      cataclysm_battle_props_once,
 
       multiplayer_server_check_polls,
 
@@ -8561,6 +8595,8 @@ mission_templates = [
      ],
     [
       common_battle_init_banner,
+      cataclysm_battle_atmosphere_before,
+      cataclysm_battle_props_once,
 
       multiplayer_server_check_polls,
 
@@ -9588,6 +9624,8 @@ mission_templates = [
      ],
     [
       common_battle_init_banner,
+      cataclysm_battle_atmosphere_before,
+      cataclysm_battle_props_once,
 
       multiplayer_server_check_polls,
 
@@ -10270,6 +10308,8 @@ mission_templates = [
       multiplayer_server_check_belfry_movement,      
 
       common_battle_init_banner,
+      cataclysm_battle_atmosphere_before,
+      cataclysm_battle_props_once,
 
       multiplayer_server_check_polls,
       
@@ -11262,6 +11302,8 @@ mission_templates = [
      ],
     [
       common_battle_init_banner,
+      cataclysm_battle_atmosphere_before,
+      cataclysm_battle_props_once,
 
       multiplayer_server_check_polls,
       
@@ -12452,6 +12494,8 @@ mission_templates = [
      ],
     [
       common_battle_init_banner,
+      cataclysm_battle_atmosphere_before,
+      cataclysm_battle_props_once,
 
       multiplayer_server_check_polls,
       
@@ -13538,6 +13582,8 @@ mission_templates = [
 	
     [      
 		common_battle_init_banner,
+		cataclysm_battle_atmosphere_before,
+		cataclysm_battle_props_once,
 
 		multiplayer_server_check_polls,
 
@@ -14743,6 +14789,8 @@ mission_templates = [
     ],
     [
       common_battle_init_banner,
+      cataclysm_battle_atmosphere_before,
+      cataclysm_battle_props_once,
     
       common_inventory_not_available,
       
@@ -15054,7 +15102,7 @@ mission_templates = [
              (eq, ":starting_town_faction", "fac_kingdom_5"),
              (assign, ":troop_of_merchant", "trp_relative_of_merchant"),
            (else_try),  
-             (is_between, ":starting_town_faction", "fac_kingdom_6", "fac_kingdoms_end"),
+             (eq, ":starting_town_faction", "fac_kingdom_6"),
              (assign, ":troop_of_merchant", "trp_relative_of_merchant"),
            (try_end),
            
@@ -15127,6 +15175,8 @@ mission_templates = [
     ],    
     [
       common_battle_init_banner,
+      cataclysm_battle_atmosphere_before,
+      cataclysm_battle_props_once,
     
       common_inventory_not_available,
       
@@ -15215,7 +15265,7 @@ mission_templates = [
            (eq, ":starting_town_faction", "fac_kingdom_5"),
            (assign, ":troop_of_merchant", "trp_rhodok_merchant"),
          (else_try),  
-           (is_between, ":starting_town_faction", "fac_kingdom_6", "fac_kingdoms_end"),
+           (eq, ":starting_town_faction", "fac_kingdom_6"),
            (assign, ":troop_of_merchant", "trp_sarranid_merchant"),
          (try_end),
                                      
@@ -15473,6 +15523,8 @@ mission_templates = [
     ],
     [
       common_battle_init_banner,
+      cataclysm_battle_atmosphere_before,
+      cataclysm_battle_props_once,
     
       (ti_on_agent_spawn, 0, 0, [],
       [

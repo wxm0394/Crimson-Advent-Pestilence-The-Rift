@@ -7,8 +7,8 @@
       "dd": 48,
       "rp": 406
     },
-    "total_troops": 1168,
-    "mercenaries_end_index": 48,
+    "total_troops": 1275,
+    "mercenaries_end_index": 49,
     "added_mercenaries": [
       "trp_rp_gambler_hire",
       "trp_rp_merc_bandit",
@@ -56,9 +56,9 @@
     "itm_cda_cult_crossbow": "factions=5, triggers=1 (-51.000000  4 600 1 1152921504606847102 72...)",
     "itm_cda_mime_gloves": "factions=5, triggers=0 (stripped OK)",
     "itm_cda_ghost_hands": "factions=5, triggers=0 (stripped OK)",
-    "itm_dd_witch_crossbow": "factions=5, triggers=1 (-51.000000  4 600 1 1152921504606847102 72...)",
-    "itm_rp_laser_pistol_a": "factions=5, triggers=1 (-51.000000  4 600 1 1152921504606847102 72...)",
-    "itm_rp_flint_shock_pistol": "factions=5, triggers=1 (-51.000000  4 600 1 1152921504606847102 72...)"
+    "itm_dd_witch_crossbow": "factions=6, triggers=1 (-51.000000  4 600 1 1152921504606847102 72...)",
+    "itm_rp_laser_pistol_a": "factions=8, triggers=1 (-51.000000  4 600 1 1152921504606847102 72...)",
+    "itm_rp_flint_shock_pistol": "factions=8, triggers=1 (-51.000000  4 600 1 1152921504606847102 72...)"
   },
   "factions": {
     "fac_kingdom_1": "The Calradia Guard",
@@ -66,11 +66,7 @@
     "fac_kingdom_3": "The Rowdies",
     "fac_kingdom_4": "The Cleaver Clan",
     "fac_kingdom_5": "The Unholy Circle",
-    "fac_kingdom_6": "The Dark Mech Dominion",
-    "fac_kingdom_7": "Kingdom of The Funguian",
-    "fac_kingdom_8": "The Ancestral Khanate",
-    "fac_kingdom_9": "The Space Federation",
-    "fac_kingdom_10": "The Termite Colony"
+    "fac_kingdom_6": "Order of the Pale Sands"
   },
   "item_meshes_by_mod": {
     "cda": [

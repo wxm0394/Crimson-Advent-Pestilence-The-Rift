@@ -25,62 +25,50 @@ INVADER_TROOPS = [
   ['dd_plague_zealot', 'Plague Zealot', 'Plague Zealots', 6291456, 0, 0, fac_outlaws, [itm_dd_plague_hood, itm_dd_flagellant_outfit, itm_dd_flagellant_body, itm_dd_throwing_sickle, itm_sickle, itm_club, itm_wrapping_boots], 60146387464, 109306941409429600, 200706706786888508405404291135469553392288018, 0x1c00000000000000000000, 0xcff00730b6db6db6db7fbffff00000000001efffe0000000000000000],
   ['dd_plague_doctor_cultist', 'Plague Doctor Cultist', 'Plague Doctor Cultists', 74448897, 0, 0, fac_outlaws, [itm_dd_plague_doctor, itm_dd_doctor_outfit, itm_dd_witch_crossbow, itm_dd_silver_bolts, itm_dd_throwing_skull, itm_leather_boots], 81671750919, 175921957008481, 10889035768169921598135069769790847451410, 0x1c00000000000000000000, 0xcff00730b6db6db6db7fbffff00000000001efffe0000000000000000],
   ['dd_death_reaper', 'Death Reaper', 'Death Reapers', 66061312, 0, 0, fac_outlaws, [itm_dd_black_death_hood, itm_dd_bone_winged_helmet, itm_dd_death_robe, itm_dd_scythe1, itm_dd_blood_hunter, itm_mail_boots], 107441554695, 147986568, 96171963668724555667496311384318818421571858, 0x800000001124000000020000000000000001c00800000000000000000, 0xfc00062c76ddcdf7feefbffff00000000001efdbc0000000000000000],
-  ['rp_k2_vaegir_recruit', 'Funguian Recruit', 'Funguian Recruits', 7340034, 0, 0, fac_kingdom_7, [itm_scythe, itm_hatchet, itm_cudgel, itm_axe, itm_stones, itm_tab_shield_kite_a, itm_tab_shield_kite_a, itm_rawhide_coat, itm_nomad_armor, itm_rp_red_fungu_boots, itm_rp_mushroom_two, itm_rp_mushroom_red_two, itm_rp_mushroom_green_two], 17247241479, 77758627401770057, 79228162514264900543497371922, 0x1124000000020000000000000001c00800000000000000000, 0x7bf00230c4deeffffffffffff00000000001efff90000000000000000],
-  ['rp_k2_vaegir_footman', 'Funguian Footman', 'Funguian Footmen', 40894466, 0, 0, fac_kingdom_7, [itm_spiked_club, itm_hand_axe, itm_sword_viking_1, itm_two_handed_axe, itm_tab_shield_kite_a, itm_tab_shield_kite_b, itm_spear, itm_rawhide_coat, itm_nomad_armor, itm_rp_red_fungu_boots, itm_rp_mushroom_green_two, itm_rp_mushroom_red_two, itm_rp_mushroom_two], 38722077959, 93539950020091993, 79228162514264900543497371922, 0x400000001124000000020000000000000001c00800000000000000000, 0x7bf00230c4deeffffffffffff00000000001efff90000000000000000],
-  ['rp_k2_vaegir_skirmisher', 'Funguian Skirmisher', 'Funguian Skirmishers', 74448898, 0, 0, fac_kingdom_7, [itm_rp_arrows, itm_spiked_mace, itm_axe, itm_sword_khergit_1, itm_short_bow, itm_short_bow, itm_hunting_bow, itm_javelin, itm_javelin, itm_leather_vest, itm_leather_vest, itm_nomad_armor, itm_rp_red_fungu_boots, itm_rp_mushroom_three, itm_rp_mushroom_red_three, itm_rp_mushroom_green_three], 60196914447, 74390824349146177, 22393302002333118403597756165869802459496448, 0x400000001124000000020000000000000001c00800000000000000000, 0xcbf00230c4deeffffffffffff00000000001efff90000000000000000],
-  ['rp_k2_vaegir_archer', 'Funguian Archer', 'Funguian Archers', 74448898, 0, 0, fac_kingdom_7, [itm_rp_arrows, itm_axe, itm_sword_khergit_1, itm_nomad_bow, itm_nomad_bow, itm_short_bow, itm_leather_jerkin, itm_leather_vest, itm_rp_red_fungu_boots, itm_rp_mushroom_green_three, itm_rp_mushroom_red_three, itm_rp_mushroom_three], 81671750927, 118194517076, 22398746520206388720213626618391704157290496, 0x400000001124000000020000000000000001c00800000000000000000, 0xff100230c4deeffffffffffff00000000001efff90000000000000000],
-  ['rp_k2_vaegir_marksman', 'Funguian Marksman', 'Funguian Marksmen', 74448898, 0, 0, fac_kingdom_7, [itm_rp_arrows, itm_axe, itm_voulge, itm_sword_khergit_2, itm_strong_bow, itm_nomad_bow, itm_nomad_bow, itm_leather_vest, itm_studded_leather_coat, itm_rp_red_fungu_boots, itm_rp_mushroom_three, itm_rp_mushroom_red_three, itm_rp_mushroom_green_three], 103146587407, 150423554130, 44710380754479749543180401107879378949242880, 0x400000001124000000020000000000000001c00800000000000000000, 0xff100230c4deeffffffffffff00000000001efff90000000000000000],
-  ['rp_k2_vaegir_veteran', 'Funguian Veteran', 'Funguian Veterans', 40894466, 0, 0, fac_kingdom_7, [itm_spiked_mace, itm_two_handed_axe, itm_sword_viking_1, itm_tab_shield_kite_b, itm_tab_shield_kite_c, itm_spear, itm_leather_jerkin, itm_studded_leather_coat, itm_rp_red_fungu_boots, itm_rp_saddle_horse, itm_strange_short_sword, itm_rp_mushroom_two, itm_rp_mushroom_red_two, itm_rp_mushroom_green_two], 60196914439, 101808222, 22300745198572455611343249842897752711757824, 0x400000001124000000020000000000000001c00800000000000000000, 0xcbf00230c4deeffffffffffff00000000001efff90000000000000000],
-  ['rp_k2_vaegir_infantry', 'Funguian Infantry', 'Funguian Infantries', 40894466, 0, 0, fac_kingdom_7, [itm_pike, itm_battle_axe, itm_sword_viking_2, itm_sword_khergit_2, itm_tab_shield_kite_c, itm_spear, itm_mail_hauberk, itm_lamellar_vest, itm_rp_red_fungu_boots, itm_rp_mushroom_two, itm_rp_mushroom_red_two, itm_rp_mushroom_green_two, itm_strange_short_sword], 81671750919, 116507756, 47389083546920674296171161129028656109191168, 0x400000001124000000020000000000000001c00800000000000000000, 0xff100230c4deeffffffffffff00000000001efff90000000000000000],
-  ['rp_k2_vaegir_guard', 'Funguian Guard', 'Funguian Guards', 40895490, 0, 0, fac_kingdom_7, [itm_ashwood_pike, itm_battle_fork, itm_bardiche, itm_battle_axe, itm_fighting_axe, itm_tab_shield_kite_d, itm_banded_armor, itm_lamellar_vest, itm_lamellar_armor, itm_mail_chausses, itm_iron_greaves, itm_leather_gloves, itm_rp_mushroom_green_two, itm_rp_mushroom_red_two, itm_rp_mushroom_two, itm_strange_short_sword, itm_strange_short_sword], 103146587399, 137504913, 69689828745452565088307107631078514318376960, 0x800000001124000000020000000000000001c00800000000000000000, 0xff100230c4deeffffffffffff00000000001efff90000000000000000],
-  ['rp_k2_vaegir_horseman', 'Funguian Horseman', 'Funguian Horsemen', 57672706, 0, 0, fac_kingdom_7, [itm_battle_axe, itm_sword_khergit_2, itm_lance, itm_tab_shield_kite_cav_a, itm_spear, itm_studded_leather_coat, itm_lamellar_vest, itm_rp_red_fungu_boots, itm_nordic_helmet, itm_rp_steppe_horse, itm_rp_hunter, itm_rp_mushroom_one, itm_rp_mushroom_red, itm_rp_mushroom_green, itm_rp_strange_great_sword, itm_strange_short_sword, itm_strange_short_sword], 81671750919, 134098763955417204, 45995286971969647913904961730350026237935616, 0x400000001124000000020000000000000001c00800000000000000000, 0xff100230c4deeffffffffffff00000000001efff90000000000000000],
-  ['rp_k2_vaegir_knight', 'Funguian Knight', 'Funguian Knights', 66061314, 0, 0, fac_kingdom_7, [itm_bardiche, itm_war_axe, itm_fighting_axe, itm_lance, itm_lance, itm_tab_shield_kite_cav_b, itm_banded_armor, itm_lamellar_vest, itm_lamellar_armor, itm_mail_chausses, itm_iron_greaves, itm_rp_hunter, itm_warhorse, itm_leather_gloves, itm_rp_mushroom_two_head, itm_rp_mushroom_two_head_red, itm_rp_mushroom_two_head_green, itm_rp_strange_great_sword, itm_rp_strange_great_sword, itm_rp_strange_sword], 103146587399, 171297458572369029, 69689828745449079049156480000224398384562176, 0x800000001124000000020000000000000001c00800000000000000000, 0xff100230c4deeffffffffffff00000000001efff90000000000000000],
-  ['rp_k3_khergit_tribesman', 'Ancestral Tribesman', 'Ancestral Tribesmen', 7341058, 0, 0, fac_kingdom_8, [itm_rp_arrows, itm_club, itm_spear, itm_hunting_bow, itm_rp_red_fungu_boots, itm_rp_steppe_horse, itm_sumpter_horse, itm_rp_ancest_war_fit, itm_rp_ancest_hd_a, itm_rp_dagsord, itm_rp_ancest_hd_b, itm_rp_ancest_hd_c], 21542208775, 60869022823019575, 10889035741717618838685064055746361032978, 0x9003109207000000000000000000000001c80470000000000000000, 0xb3f0061cd6d7ffbdf9df6ebee00000000001ffb7f0000000000000000],
-  ['rp_k3_khergit_skirmisher', 'Ancestral Skirmisher', 'Ancestral Skirmishers', 91227138, 0, 0, fac_kingdom_8, [itm_rp_arrows, itm_sword_khergit_1, itm_winged_mace, itm_spear, itm_nomad_bow, itm_javelin, itm_rp_red_fungu_boots, itm_rp_steppe_horse, itm_rp_saddle_horse, itm_rp_ancest_hd_a, itm_rp_ancest_war_fit, itm_rp_ancest_fleg, itm_rp_dagsord, itm_rp_ancest_hd_c, itm_rp_ancest_hd_b], 43017045255, 139687541786870858, 103445839544376288985908627473473998946578, 0x9003109207000000000000000000000001c80470000000000000000, 0xb3f0061cd6d7ffbdf9df6ebee00000000001ffb7f0000000000000000],
-  ['rp_k3_khergit_horseman', 'Ancestral Horseman', 'Ancestral Horsemen', 99615746, 0, 0, fac_kingdom_8, [itm_rp_arrows, itm_light_lance, itm_nomad_bow, itm_sword_khergit_2, itm_spear, itm_rp_red_fungu_boots, itm_hide_boots, itm_rp_steppe_horse, itm_rp_hunter, itm_rp_ancest_fleg, itm_rp_ancest_war_fit, itm_rp_bufwarbod_b, itm_rp_ancest_hd_a, itm_rp_dagsord, itm_rp_buffahed, itm_rp_ancest_gauntlets, itm_leather_gloves, itm_leather_gloves, itm_rp_ancest_hd_b, itm_rp_ancest_hd_c], 60196914439, 102546055134007384, 22409635555945719590656569469558919983530258, 0x3c9003109207000000000000000000000001c80470000000000000000, 0xfff0061cd6d7ffbdf9df6ebee00000000001ffb7f0000000000000000],
-  ['rp_k3_khergit_horse_archer', 'Ancestral Horse Archer', 'Ancestral Horse Archers', 99615746, 0, 0, fac_kingdom_8, [itm_rp_arrows, itm_sword_khergit_2, itm_winged_mace, itm_spear, itm_khergit_bow, itm_tab_shield_small_round_a, itm_tab_shield_small_round_b, itm_rp_bodkin_arrows, itm_rp_arrows, itm_javelin, itm_tribal_warrior_outfit, itm_hide_boots, itm_tab_shield_small_round_a, itm_tab_shield_small_round_b, itm_rp_steppe_horse, itm_rp_ancest_hd_a, itm_rp_buffahed, itm_rp_dagsord, itm_leather_gloves, itm_leather_gloves, itm_rp_ancest_gauntlets, itm_rp_ancest_hd_c, itm_rp_ancest_hd_b], 60196914439, 103671988336289886, 22404191038075004382281784041924410078134272, 0x3c9003109207000000000000000000000001c80470000000000000000, 0xfff0061cd6d7ffbdf9df6ebee00000000001ffb7f0000000000000000],
-  ['rp_k3_khergit_veteran_horse_archer', 'Ancestral Veteran Horse Archer', 'Ancestral Veteran Horse Archers', 133170178, 0, 0, fac_kingdom_8, [itm_rp_sword_khergit_3, itm_winged_mace, itm_spear, itm_khergit_bow, itm_nomad_bow, itm_nomad_bow, itm_rp_arrows, itm_rp_khergit_arrows, itm_rp_khergit_arrows, itm_javelin, itm_tab_shield_small_round_b, itm_tab_shield_small_round_c, itm_tribal_warrior_outfit, itm_hide_boots, itm_rp_saddle_horse, itm_courser, itm_rp_ancest_hd_a, itm_rp_dagsord, itm_rp_bufwarbod_b, itm_rp_bufwarbod, itm_rp_ancest_fleg, itm_rp_buffahed, itm_rp_ancest_gauntlets, itm_rp_ancest_gauntlets, itm_rp_ancest_hd_b, itm_rp_ancest_hd_c], 90261685511, 116077881122195550, 44884605326339967212448835513155438340210688, 0x7c9003109207000000000000000000000001c80470000000000000000, 0xfff0061cd6d7ffbdf9df6ebee00000000001ffb7f0000000000000000],
-  ['rp_k3_khergit_lancer', 'Ancestral Buffalo Rider', 'Ancestral Buffalo Rider', 66061314, 0, 0, fac_kingdom_8, [itm_rp_arrows, itm_rp_sword_khergit_4, itm_winged_mace, itm_spear, itm_lance, itm_lance, itm_khergit_bow, itm_strong_bow, itm_short_bow, itm_rp_khergit_arrows, itm_rp_arrows, itm_hide_boots, itm_leather_gloves, itm_tab_shield_small_round_b, itm_tab_shield_small_round_c, itm_rp_buffalo_charger, itm_rp_bufalo_twhed, itm_rp_ancest_hd_a, itm_rp_dagsord, itm_rp_bufwarbod_b, itm_rp_bufwarbod, itm_rp_ancest_fleg, itm_rp_ancest_war_fit, itm_rp_ancest_gauntlets, itm_rp_ancest_gauntlets, itm_rp_ancest_hd_c, itm_rp_ancest_hd_b], 98851620103, 153254465231779967, 47574197154483045020622719843367310967439360, 0x7c9003109207000000000000000000000001c80470000000000000000, 0xfff0061cd6d7ffbdf9df6ebee00000000001ffb7f0000000000000000],
-  ['rp_k4_nord_recruit', 'Space Cadet', 'Space Cadets', 11534338, 0, 0, fac_kingdom_9, [itm_axe, itm_hatchet, itm_rp_enviro_gloves, itm_rp_cowboy_hat_lite, itm_rp_cowboy_hat_lite_two, itm_rp_enviro_boots, itm_rp_white_envosuit], 25837176071, 56364330126473271, 1480908860841271071755348785845095456833536, 0x1124000000020000000000000001c00800000000000000000, 0xc710023084deeffffffffffff00000000001efff90000000000000000],
-  ['rp_k4_nord_footman', 'Space Advanced Cadet', 'Space Advanced Cadets', 15728642, 0, 0, fac_kingdom_9, [itm_fighting_axe, itm_one_handed_war_axe_a, itm_spear, itm_javelin, itm_rp_enviro_boots, itm_rp_enviro_gloves, itm_rp_cowboy_hat_lite, itm_rp_cowboy_hat_lite_two, itm_rp_red_envosuit], 43017045255, 92408530000226377, 47563308118764070836185785786847911223492608, 0x400000001124000000020000000000000001c00800000000000000000, 0xc710023084deeffffffffffff00000000001efff90000000000000000],
-  ['rp_k4_nord_trained_footman', 'Space Explorer', 'Space Explorers', 15728642, 0, 0, fac_kingdom_9, [itm_rp_arrows, itm_one_handed_war_axe_a, itm_one_handed_war_axe_b, itm_one_handed_battle_axe_a, itm_rp_white_envosuit, itm_rp_enviro_gloves, itm_rp_enviro_boots, itm_rp_hk_land_cruiser, itm_rp_space_helm], 60196914439, 122843048396835949, 71257849892224407984271366351362239278088192, 0x400000001124000000020000000000000001c00800000000000000000, 0xc710023084deeffffffffffff00000000001efff90000000000000000],
-  ['rp_k4_nord_warrior', 'Space Trooper', 'Space Trooper', 15728642, 0, 0, fac_kingdom_9, [itm_rp_arrows, itm_sword_viking_1, itm_one_handed_war_axe_b, itm_one_handed_battle_axe_a, itm_javelin, itm_rp_enviro_gloves, itm_rp_enviro_boots, itm_rp_cartridges, itm_rp_cartridges, itm_rp_laser_pistol_a, itm_rp_trop_comhelm, itm_rp_trop_comsuit], 81671750919, 103912820982646172792, 95039503951616505379003570815660574971527168, 0x400000001124000000020000000000000001c00800000000000000000, 0xff10023084deeffffffffffff00000000001efff90000000000000000],
-  ['rp_k4_nord_veteran', 'Space Veteran', 'Space Veterans', 15728642, 0, 0, fac_kingdom_9, [itm_sword_viking_2, itm_sword_viking_2_small, itm_one_handed_battle_axe_b, itm_spiked_mace, itm_tab_shield_round_d, itm_javelin, itm_throwing_axes, itm_rp_space_helm, itm_rp_cowboy_hat, itm_rp_enviro_boots, itm_rp_enviro_gloves, itm_rp_laser_pistol_a, itm_rp_cartridges, itm_rp_cartridges, itm_rp_hk_land_cruiser, itm_rp_trop_comsuit, itm_rp_trop_comhelm_b], 103146587399, 109697702415634159762, 118821158011030232062102169443840473186697216, 0x400000001124000000020000000000000001c00800000000000000000, 0xff10023084deeffffffffffff00000000001efff90000000000000000],
-  ['rp_k4_nord_champion', 'Space Sister', 'Space Sister', 15728642, 0, 0, fac_kingdom_9, [itm_sword_viking_3, itm_sword_viking_3_small, itm_great_axe, itm_one_handed_battle_axe_c, itm_tab_shield_round_e, itm_javelin, itm_throwing_axes, itm_throwing_axes, itm_rp_enviro_gloves, itm_rp_enviro_boots, itm_rp_hem_hair_two, itm_rp_arrows, itm_rp_cartridges, itm_rp_cartridges, itm_rp_laser_pistol_a, itm_rp_hk_land_cruiser, itm_rp_trop_comfem, itm_rp_trop_comhelm_b, itm_rp_trop_comfem, itm_rp_trop_comhelm_b], 120326456583, 109697702415634159762, 118821158011030232062102169443840473186697216, 0x800000001124000000020000000000000001c00800000000000000000, 0xff10023084deeffffffffffff00000000001efff90000000000000000],
-  ['rp_k4_nord_huntsman', 'Space Scout', 'Space Scout', 82837506, 0, 0, fac_kingdom_9, [itm_rp_arrows, itm_hatchet, itm_hunting_bow, itm_rp_bufskin_jak, itm_rp_cowshirt, itm_rp_trapper_cap, itm_rp_enviro_gloves, itm_rp_cowboy_boots, itm_rp_space_cowjak_c], 47312012559, 80704505397706295357, 22306189716406428759352045184536206563606528, 0x400000001124000000020000000000000001c00800000000000000000, 0xc710023084deeffffffffffff00000000001efff90000000000000000],
-  ['rp_k4_nord_archer', 'Space Ranged Troop', 'Space Ranged Troops', 82837506, 0, 0, fac_kingdom_9, [itm_rp_arrows, itm_axe, itm_short_bow, itm_leather_jerkin, itm_rp_space_cowjak_c, itm_rp_cowboy_hat, itm_rp_cowboy_boots, itm_rp_enviro_gloves, itm_rp_trapper_cap, itm_rp_west_hat, itm_rp_bufskin_jak, itm_rp_cowshirt, itm_rp_webley_pistol, itm_rp_cartridges, itm_rp_cartridges, itm_rp_leather_armor_westjak, itm_rp_laser_pistol_a], 64491881743, 115292150557405446233, 44612379432809054566903405680586448040886272, 0x400000001124000000020000000000000001c00800000000000000000, 0xc710023084deeffffffffffff00000000001efff90000000000000000],
-  ['rp_k4_nord_veteran_archer', 'Space Gunslinger', 'Space Gunslingers', 82837506, 0, 0, fac_kingdom_9, [itm_rp_arrows, itm_one_handed_war_axe_a, itm_sword_viking_1, itm_long_bow, itm_rp_cobra_pistol, itm_rp_sixeigone_pistol, itm_rp_webley_pistol, itm_rp_cartridges, itm_rp_cartridges, itm_rp_rough_guy, itm_rp_enviro_gloves, itm_rp_enviro_boots, itm_rp_cowboy_boots, itm_rp_leather_armor_westjak, itm_rp_villantrench, itm_rp_cowshirt, itm_rp_bufskin_jak], 81671750927, 167173618286213565545, 68312365724119844320800748568395737135579136, 0x800000001124000000020000000000000001c00800000000000000000, 0xff10023084deeffffffffffff00000000001efff90000000000000000],
-  ['rp_k5_rhodok_tribesman', 'Termite Tribesman', 'Termite Tribesmen', 15728642, 0, 0, fac_kingdom_10, [itm_pitch_fork, itm_tab_shield_pavise_a, itm_shirt, itm_coarse_tunic, itm_wrapping_boots, itm_rp_termite_feet, itm_rp_termite_a, itm_rp_termite_gauntlets, itm_rp_termite_arm], 17247241479, 66493030182478905, 22311634234272172400529060524986721586118930, 0x9002003140000000000000000000000001c80400000000000000000, 0xbc00062c76ddcdf7feefbffff00000000001efdbc0000000000000000],
-  ['rp_k5_rhodok_spearman', 'Termite Spearman', 'Termite Spearmen', 49283074, 0, 0, fac_kingdom_10, [itm_spear, itm_tab_shield_pavise_a, itm_tab_shield_pavise_a, itm_wrapping_boots, itm_rp_termite_a, itm_rp_termite_feet, itm_rp_termite_gauntlets, itm_rp_sw_arm_vest, itm_rp_termite_arm], 38722077959, 103682936199532634, 47389083546899203464129795494103755652071698, 0x449002003140000000000000000000000001c80400000000000000000, 0xbc00062c76ddcdf7feefbffff00000000001efdbc0000000000000000],
-  ['rp_k5_rhodok_trained_spearman', 'Termite Trained Spearman', 'Termite Trained Spearmen', 49283074, 0, 0, fac_kingdom_10, [itm_pike, itm_spear, itm_tab_shield_pavise_b, itm_ragged_outfit, itm_gambeson, itm_rp_termite_feet, itm_rp_termite_a, itm_rp_termite_gauntlets, itm_rp_sw_arm_vest, itm_rp_rep_pad_coat], 60196914439, 130723258973679732, 69689828745451376665869393666577561112543506, 0x449002003140000000000000000000000001c80400000000000000000, 0xfc00062c76ddcdf7feefbffff00000000001efdbc0000000000000000],
-  ['rp_k5_rhodok_veteran_spearman', 'Termite Veteran Spearman', 'Termite Veteran Spearmen', 49283074, 0, 0, fac_kingdom_10, [itm_ashwood_pike, itm_war_spear, itm_pike, itm_club_with_spike_head, itm_tab_shield_pavise_c, itm_sword_medieval_a, itm_byrnie, itm_ragged_outfit, itm_rp_termite_gauntlets, itm_rp_termite_a, itm_rp_termite_feet, itm_rp_termite_b, itm_rp_termite_b, itm_rp_rep_pad_coat, itm_rp_alien_brigand, itm_rp_termite_arm_hvy], 81671750919, 141995469370940538, 117078912292350500901836674895780773267243282, 0x449002003140000000000000000000000001c80400000000000000000, 0xfc00062c76ddcdf7feefbffff00000000001efdbc0000000000000000],
-  ['rp_k5_rhodok_sergeant', 'Termite Sergeant', 'Termite Sergeants', 49283074, 0, 0, fac_kingdom_10, [itm_glaive, itm_war_spear, itm_sword_medieval_b, itm_tab_shield_pavise_d, itm_byrnie, itm_banded_armor, itm_rp_termite_gauntlets, itm_rp_termite_feet, itm_rp_rep_pad_coat, itm_rp_alien_brigand, itm_rp_termite_arm_hvy, itm_rp_termite_c], 103146587399, 161158862911724682, 163074199264363011251661853632768906782310674, 0x849002003140000000000000000000000001c80400000000000000000, 0xfc00062c76ddcdf7feefbffff00000000001efdbc0000000000000000],
-  ['rp_k5_rhodok_crossbowman', 'Termite Crossbowman', 'Termite Crossbowmen', 74448898, 0, 0, fac_kingdom_10, [itm_sword_medieval_a, itm_falchion, itm_club_with_spike_head, itm_tab_shield_pavise_a, itm_crossbow, itm_rp_bolts, itm_rp_sw_arm_vest, itm_rp_termite_a, itm_rp_tribal_mart_outfit, itm_rp_termite_feet], 43017045255, 110433944040734821, 45995286971992307168384041331464729761153298, 0x449002003140000000000000000000000001c80400000000000000000, 0xfc00062c76ddcdf7feefbffff00000000001efdbc0000000000000000],
-  ['rp_k5_rhodok_trained_crossbowman', 'Termite Trained Crossbowman', 'Termite Trained Crossbowmen', 108003330, 0, 0, fac_kingdom_10, [itm_sword_medieval_a, itm_sword_medieval_b_small, itm_club_with_spike_head, itm_tab_shield_pavise_a, itm_tab_shield_pavise_a, itm_crossbow, itm_rp_bolts, itm_rp_sw_arm_vest, itm_rp_tribal_mart_outfit, itm_rp_termite_a, itm_rp_termite_feet], 64491881735, 115448820627561, 69689828745452644316469621895979057815748882, 0x449002003140000000000000000000000001c80400000000000000000, 0xfc00062c76ddcdf7feefbffff00000000001efdbc0000000000000000],
-  ['rp_k5_rhodok_veteran_crossbowman', 'Termite Veteran Crossbowman', 'Termite Veteran Crossbowmen', 108003330, 0, 0, fac_kingdom_10, [itm_sword_medieval_a, itm_sword_medieval_b_small, itm_fighting_pick, itm_club_with_spike_head, itm_tab_shield_pavise_a, itm_tab_shield_pavise_b, itm_tab_shield_pavise_c, itm_heavy_crossbow, itm_rp_bolts, itm_padded_leather, itm_rp_sw_arm_vest, itm_rp_termite_feet, itm_rp_termite_b], 85966718215, 131941514991717, 93384370518912981464555202460493385870344466, 0x849002003140000000000000000000000001c80400000000000000000, 0xfc00062c76ddcdf7feefbffff00000000001efdbc0000000000000000],
-  ['rp_k5_rhodok_sharpshooter', 'Termite Sharpshooter', 'Termite Sharpshooters', 108003330, 0, 0, fac_kingdom_10, [itm_sword_medieval_b, itm_military_pick, itm_tab_shield_pavise_c, itm_sniper_crossbow, itm_rp_steel_bolts, itm_byrnie, itm_padded_leather, itm_leather_boots, itm_rp_alien_brigand, itm_rp_termite_feet, itm_rp_termite_c], 107441554695, 153931749649527, 117078912292374586263241011254409210628145426, 0x849002003140000000000000000000000001c80400000000000000000, 0xfc00062c76ddcdf7feefbffff00000000001efdbc0000000000000000],
+  ['rp_k2_vaegir_recruit', 'Funguian Recruit', 'Funguian Recruits', 7340034, 0, 0, fac_outlaws, [itm_scythe, itm_hatchet, itm_cudgel, itm_axe, itm_stones, itm_tab_shield_kite_a, itm_tab_shield_kite_a, itm_rawhide_coat, itm_nomad_armor, itm_rp_red_fungu_boots, itm_rp_mushroom_two, itm_rp_mushroom_red_two, itm_rp_mushroom_green_two], 17247241479, 77758627401770057, 79228162514264900543497371922, 0x1124000000020000000000000001c00800000000000000000, 0x7bf00230c4deeffffffffffff00000000001efff90000000000000000],
+  ['rp_k2_vaegir_footman', 'Funguian Footman', 'Funguian Footmen', 40894466, 0, 0, fac_outlaws, [itm_spiked_club, itm_hand_axe, itm_sword_viking_1, itm_two_handed_axe, itm_tab_shield_kite_a, itm_tab_shield_kite_b, itm_spear, itm_rawhide_coat, itm_nomad_armor, itm_rp_red_fungu_boots, itm_rp_mushroom_green_two, itm_rp_mushroom_red_two, itm_rp_mushroom_two], 38722077959, 93539950020091993, 79228162514264900543497371922, 0x400000001124000000020000000000000001c00800000000000000000, 0x7bf00230c4deeffffffffffff00000000001efff90000000000000000],
+  ['rp_k2_vaegir_skirmisher', 'Funguian Skirmisher', 'Funguian Skirmishers', 74448898, 0, 0, fac_outlaws, [itm_rp_arrows, itm_spiked_mace, itm_axe, itm_sword_khergit_1, itm_short_bow, itm_short_bow, itm_hunting_bow, itm_javelin, itm_javelin, itm_leather_vest, itm_leather_vest, itm_nomad_armor, itm_rp_red_fungu_boots, itm_rp_mushroom_three, itm_rp_mushroom_red_three, itm_rp_mushroom_green_three], 60196914447, 74390824349146177, 22393302002333118403597756165869802459496448, 0x400000001124000000020000000000000001c00800000000000000000, 0xcbf00230c4deeffffffffffff00000000001efff90000000000000000],
+  ['rp_k2_vaegir_archer', 'Funguian Archer', 'Funguian Archers', 74448898, 0, 0, fac_outlaws, [itm_rp_arrows, itm_axe, itm_sword_khergit_1, itm_nomad_bow, itm_nomad_bow, itm_short_bow, itm_leather_jerkin, itm_leather_vest, itm_rp_red_fungu_boots, itm_rp_mushroom_green_three, itm_rp_mushroom_red_three, itm_rp_mushroom_three], 81671750927, 118194517076, 22398746520206388720213626618391704157290496, 0x400000001124000000020000000000000001c00800000000000000000, 0xff100230c4deeffffffffffff00000000001efff90000000000000000],
+  ['rp_k2_vaegir_marksman', 'Funguian Marksman', 'Funguian Marksmen', 74448898, 0, 0, fac_outlaws, [itm_rp_arrows, itm_axe, itm_voulge, itm_sword_khergit_2, itm_strong_bow, itm_nomad_bow, itm_nomad_bow, itm_leather_vest, itm_studded_leather_coat, itm_rp_red_fungu_boots, itm_rp_mushroom_three, itm_rp_mushroom_red_three, itm_rp_mushroom_green_three], 103146587407, 150423554130, 44710380754479749543180401107879378949242880, 0x400000001124000000020000000000000001c00800000000000000000, 0xff100230c4deeffffffffffff00000000001efff90000000000000000],
+  ['rp_k2_vaegir_veteran', 'Funguian Veteran', 'Funguian Veterans', 40894466, 0, 0, fac_outlaws, [itm_spiked_mace, itm_two_handed_axe, itm_sword_viking_1, itm_tab_shield_kite_b, itm_tab_shield_kite_c, itm_spear, itm_leather_jerkin, itm_studded_leather_coat, itm_rp_red_fungu_boots, itm_rp_saddle_horse, itm_strange_short_sword, itm_rp_mushroom_two, itm_rp_mushroom_red_two, itm_rp_mushroom_green_two], 60196914439, 101808222, 22300745198572455611343249842897752711757824, 0x400000001124000000020000000000000001c00800000000000000000, 0xcbf00230c4deeffffffffffff00000000001efff90000000000000000],
+  ['rp_k2_vaegir_infantry', 'Funguian Infantry', 'Funguian Infantries', 40894466, 0, 0, fac_outlaws, [itm_pike, itm_battle_axe, itm_sword_viking_2, itm_sword_khergit_2, itm_tab_shield_kite_c, itm_spear, itm_mail_hauberk, itm_lamellar_vest, itm_rp_red_fungu_boots, itm_rp_mushroom_two, itm_rp_mushroom_red_two, itm_rp_mushroom_green_two, itm_strange_short_sword], 81671750919, 116507756, 47389083546920674296171161129028656109191168, 0x400000001124000000020000000000000001c00800000000000000000, 0xff100230c4deeffffffffffff00000000001efff90000000000000000],
+  ['rp_k2_vaegir_guard', 'Funguian Guard', 'Funguian Guards', 40895490, 0, 0, fac_outlaws, [itm_ashwood_pike, itm_battle_fork, itm_bardiche, itm_battle_axe, itm_fighting_axe, itm_tab_shield_kite_d, itm_banded_armor, itm_lamellar_vest, itm_lamellar_armor, itm_mail_chausses, itm_iron_greaves, itm_leather_gloves, itm_rp_mushroom_green_two, itm_rp_mushroom_red_two, itm_rp_mushroom_two, itm_strange_short_sword, itm_strange_short_sword], 103146587399, 137504913, 69689828745452565088307107631078514318376960, 0x800000001124000000020000000000000001c00800000000000000000, 0xff100230c4deeffffffffffff00000000001efff90000000000000000],
+  ['rp_k2_vaegir_horseman', 'Funguian Horseman', 'Funguian Horsemen', 57672706, 0, 0, fac_outlaws, [itm_battle_axe, itm_sword_khergit_2, itm_lance, itm_tab_shield_kite_cav_a, itm_spear, itm_studded_leather_coat, itm_lamellar_vest, itm_rp_red_fungu_boots, itm_nordic_helmet, itm_rp_steppe_horse, itm_rp_hunter, itm_rp_mushroom_one, itm_rp_mushroom_red, itm_rp_mushroom_green, itm_rp_strange_great_sword, itm_strange_short_sword, itm_strange_short_sword], 81671750919, 134098763955417204, 45995286971969647913904961730350026237935616, 0x400000001124000000020000000000000001c00800000000000000000, 0xff100230c4deeffffffffffff00000000001efff90000000000000000],
+  ['rp_k2_vaegir_knight', 'Funguian Knight', 'Funguian Knights', 66061314, 0, 0, fac_outlaws, [itm_bardiche, itm_war_axe, itm_fighting_axe, itm_lance, itm_lance, itm_tab_shield_kite_cav_b, itm_banded_armor, itm_lamellar_vest, itm_lamellar_armor, itm_mail_chausses, itm_iron_greaves, itm_rp_hunter, itm_warhorse, itm_leather_gloves, itm_rp_mushroom_two_head, itm_rp_mushroom_two_head_red, itm_rp_mushroom_two_head_green, itm_rp_strange_great_sword, itm_rp_strange_great_sword, itm_rp_strange_sword], 103146587399, 171297458572369029, 69689828745449079049156480000224398384562176, 0x800000001124000000020000000000000001c00800000000000000000, 0xff100230c4deeffffffffffff00000000001efff90000000000000000],
+  ['rp_k2_lord', 'Funguian Warlord', 'Funguian Warlords', 2, 0, 0, fac_outlaws, [itm_rp_hunter, itm_courtly_outfit, itm_leather_boots, itm_mail_chausses, itm_heraldic_mail_with_surcoat, itm_gauntlets, itm_military_pick, itm_tab_shield_kite_cav_b, itm_rp_cartridges, itm_rp_bottes_samurai01, itm_rp_gants_samurai01, itm_rp_armure_samurai01, itm_rp_mushroom_red_three, itm_rp_henry_rifle], 176514077716, 255052613049041271005, 143561047215547779323776114886694210570814352, 0xec50001400a2269f919dee11700000000001cc57d0000000000000000, 0xcbf00230c4deeffffffffffff00000000001efff90000000000000000],
+  ['rp_k3_khergit_tribesman', 'Ancestral Tribesman', 'Ancestral Tribesmen', 7341058, 0, 0, fac_outlaws, [itm_rp_arrows, itm_club, itm_spear, itm_hunting_bow, itm_rp_red_fungu_boots, itm_rp_steppe_horse, itm_sumpter_horse, itm_rp_ancest_war_fit, itm_rp_ancest_hd_a, itm_rp_dagsord, itm_rp_ancest_hd_b, itm_rp_ancest_hd_c], 21542208775, 60869022823019575, 10889035741717618838685064055746361032978, 0x9003109207000000000000000000000001c80470000000000000000, 0xb3f0061cd6d7ffbdf9df6ebee00000000001ffb7f0000000000000000],
+  ['rp_k3_khergit_skirmisher', 'Ancestral Skirmisher', 'Ancestral Skirmishers', 91227138, 0, 0, fac_outlaws, [itm_rp_arrows, itm_sword_khergit_1, itm_winged_mace, itm_spear, itm_nomad_bow, itm_javelin, itm_rp_red_fungu_boots, itm_rp_steppe_horse, itm_rp_saddle_horse, itm_rp_ancest_hd_a, itm_rp_ancest_war_fit, itm_rp_ancest_fleg, itm_rp_dagsord, itm_rp_ancest_hd_c, itm_rp_ancest_hd_b], 43017045255, 139687541786870858, 103445839544376288985908627473473998946578, 0x9003109207000000000000000000000001c80470000000000000000, 0xb3f0061cd6d7ffbdf9df6ebee00000000001ffb7f0000000000000000],
+  ['rp_k3_khergit_horseman', 'Ancestral Horseman', 'Ancestral Horsemen', 99615746, 0, 0, fac_outlaws, [itm_rp_arrows, itm_light_lance, itm_nomad_bow, itm_sword_khergit_2, itm_spear, itm_rp_red_fungu_boots, itm_hide_boots, itm_rp_steppe_horse, itm_rp_hunter, itm_rp_ancest_fleg, itm_rp_ancest_war_fit, itm_rp_bufwarbod_b, itm_rp_ancest_hd_a, itm_rp_dagsord, itm_rp_buffahed, itm_rp_ancest_gauntlets, itm_leather_gloves, itm_leather_gloves, itm_rp_ancest_hd_b, itm_rp_ancest_hd_c], 60196914439, 102546055134007384, 22409635555945719590656569469558919983530258, 0x3c9003109207000000000000000000000001c80470000000000000000, 0xfff0061cd6d7ffbdf9df6ebee00000000001ffb7f0000000000000000],
+  ['rp_k3_khergit_horse_archer', 'Ancestral Horse Archer', 'Ancestral Horse Archers', 99615746, 0, 0, fac_outlaws, [itm_rp_arrows, itm_sword_khergit_2, itm_winged_mace, itm_spear, itm_khergit_bow, itm_tab_shield_small_round_a, itm_tab_shield_small_round_b, itm_rp_bodkin_arrows, itm_rp_arrows, itm_javelin, itm_tribal_warrior_outfit, itm_hide_boots, itm_tab_shield_small_round_a, itm_tab_shield_small_round_b, itm_rp_steppe_horse, itm_rp_ancest_hd_a, itm_rp_buffahed, itm_rp_dagsord, itm_leather_gloves, itm_leather_gloves, itm_rp_ancest_gauntlets, itm_rp_ancest_hd_c, itm_rp_ancest_hd_b], 60196914439, 103671988336289886, 22404191038075004382281784041924410078134272, 0x3c9003109207000000000000000000000001c80470000000000000000, 0xfff0061cd6d7ffbdf9df6ebee00000000001ffb7f0000000000000000],
+  ['rp_k3_khergit_veteran_horse_archer', 'Ancestral Veteran Horse Archer', 'Ancestral Veteran Horse Archers', 133170178, 0, 0, fac_outlaws, [itm_rp_sword_khergit_3, itm_winged_mace, itm_spear, itm_khergit_bow, itm_nomad_bow, itm_nomad_bow, itm_rp_arrows, itm_rp_khergit_arrows, itm_rp_khergit_arrows, itm_javelin, itm_tab_shield_small_round_b, itm_tab_shield_small_round_c, itm_tribal_warrior_outfit, itm_hide_boots, itm_rp_saddle_horse, itm_courser, itm_rp_ancest_hd_a, itm_rp_dagsord, itm_rp_bufwarbod_b, itm_rp_bufwarbod, itm_rp_ancest_fleg, itm_rp_buffahed, itm_rp_ancest_gauntlets, itm_rp_ancest_gauntlets, itm_rp_ancest_hd_b, itm_rp_ancest_hd_c], 90261685511, 116077881122195550, 44884605326339967212448835513155438340210688, 0x7c9003109207000000000000000000000001c80470000000000000000, 0xfff0061cd6d7ffbdf9df6ebee00000000001ffb7f0000000000000000],
+  ['rp_k3_khergit_lancer', 'Ancestral Buffalo Rider', 'Ancestral Buffalo Rider', 66061314, 0, 0, fac_outlaws, [itm_rp_arrows, itm_rp_sword_khergit_4, itm_winged_mace, itm_spear, itm_lance, itm_lance, itm_khergit_bow, itm_strong_bow, itm_short_bow, itm_rp_khergit_arrows, itm_rp_arrows, itm_hide_boots, itm_leather_gloves, itm_tab_shield_small_round_b, itm_tab_shield_small_round_c, itm_rp_buffalo_charger, itm_rp_bufalo_twhed, itm_rp_ancest_hd_a, itm_rp_dagsord, itm_rp_bufwarbod_b, itm_rp_bufwarbod, itm_rp_ancest_fleg, itm_rp_ancest_war_fit, itm_rp_ancest_gauntlets, itm_rp_ancest_gauntlets, itm_rp_ancest_hd_c, itm_rp_ancest_hd_b], 98851620103, 153254465231779967, 47574197154483045020622719843367310967439360, 0x7c9003109207000000000000000000000001c80470000000000000000, 0xfff0061cd6d7ffbdf9df6ebee00000000001ffb7f0000000000000000],
+  ['rp_k3_lord', 'Big Chief', 'Big Chiefs', 99614722, 0, 0, fac_outlaws, [itm_courser, itm_rp_sword_khergit_3, itm_tab_shield_small_round_c, itm_rp_henry_rifle, itm_rp_cartridges, itm_rp_ancest_gauntlets, itm_rp_chief_armor, itm_rp_ancest_chief_hd, itm_rp_cartridges, itm_rp_cartridges], 176514077716, 276959251914119421168, 143561047215547779323776705182504569276466064, 0xcee0051cc44be2d14d370c65c00000000001ed6df0000000000000000, 0xb3f0061cd6d7ffbdf9df6ebee00000000001ffb7f0000000000000000],
+  ['rp_k4_nord_recruit', 'Space Cadet', 'Space Cadets', 11534338, 0, 0, fac_outlaws, [itm_axe, itm_hatchet, itm_rp_enviro_gloves, itm_rp_cowboy_hat_lite, itm_rp_cowboy_hat_lite_two, itm_rp_enviro_boots, itm_rp_white_envosuit], 25837176071, 56364330126473271, 1480908860841271071755348785845095456833536, 0x1124000000020000000000000001c00800000000000000000, 0xc710023084deeffffffffffff00000000001efff90000000000000000],
+  ['rp_k4_nord_footman', 'Space Advanced Cadet', 'Space Advanced Cadets', 15728642, 0, 0, fac_outlaws, [itm_fighting_axe, itm_one_handed_war_axe_a, itm_spear, itm_javelin, itm_rp_enviro_boots, itm_rp_enviro_gloves, itm_rp_cowboy_hat_lite, itm_rp_cowboy_hat_lite_two, itm_rp_red_envosuit], 43017045255, 92408530000226377, 47563308118764070836185785786847911223492608, 0x400000001124000000020000000000000001c00800000000000000000, 0xc710023084deeffffffffffff00000000001efff90000000000000000],
+  ['rp_k4_nord_trained_footman', 'Space Explorer', 'Space Explorers', 15728642, 0, 0, fac_outlaws, [itm_rp_arrows, itm_one_handed_war_axe_a, itm_one_handed_war_axe_b, itm_one_handed_battle_axe_a, itm_rp_white_envosuit, itm_rp_enviro_gloves, itm_rp_enviro_boots, itm_rp_hk_land_cruiser, itm_rp_space_helm], 60196914439, 122843048396835949, 71257849892224407984271366351362239278088192, 0x400000001124000000020000000000000001c00800000000000000000, 0xc710023084deeffffffffffff00000000001efff90000000000000000],
+  ['rp_k4_nord_warrior', 'Space Trooper', 'Space Trooper', 15728642, 0, 0, fac_outlaws, [itm_rp_arrows, itm_sword_viking_1, itm_one_handed_war_axe_b, itm_one_handed_battle_axe_a, itm_javelin, itm_rp_enviro_gloves, itm_rp_enviro_boots, itm_rp_cartridges, itm_rp_cartridges, itm_rp_laser_pistol_a, itm_rp_trop_comhelm, itm_rp_trop_comsuit], 81671750919, 103912820982646172792, 95039503951616505379003570815660574971527168, 0x400000001124000000020000000000000001c00800000000000000000, 0xff10023084deeffffffffffff00000000001efff90000000000000000],
+  ['rp_k4_nord_veteran', 'Space Veteran', 'Space Veterans', 15728642, 0, 0, fac_outlaws, [itm_sword_viking_2, itm_sword_viking_2_small, itm_one_handed_battle_axe_b, itm_spiked_mace, itm_tab_shield_round_d, itm_javelin, itm_throwing_axes, itm_rp_space_helm, itm_rp_cowboy_hat, itm_rp_enviro_boots, itm_rp_enviro_gloves, itm_rp_laser_pistol_a, itm_rp_cartridges, itm_rp_cartridges, itm_rp_hk_land_cruiser, itm_rp_trop_comsuit, itm_rp_trop_comhelm_b], 103146587399, 109697702415634159762, 118821158011030232062102169443840473186697216, 0x400000001124000000020000000000000001c00800000000000000000, 0xff10023084deeffffffffffff00000000001efff90000000000000000],
+  ['rp_k4_nord_champion', 'Space Sister', 'Space Sister', 15728642, 0, 0, fac_outlaws, [itm_sword_viking_3, itm_sword_viking_3_small, itm_great_axe, itm_one_handed_battle_axe_c, itm_tab_shield_round_e, itm_javelin, itm_throwing_axes, itm_throwing_axes, itm_rp_enviro_gloves, itm_rp_enviro_boots, itm_rp_hem_hair_two, itm_rp_arrows, itm_rp_cartridges, itm_rp_cartridges, itm_rp_laser_pistol_a, itm_rp_hk_land_cruiser, itm_rp_trop_comfem, itm_rp_trop_comhelm_b, itm_rp_trop_comfem, itm_rp_trop_comhelm_b], 120326456583, 109697702415634159762, 118821158011030232062102169443840473186697216, 0x800000001124000000020000000000000001c00800000000000000000, 0xff10023084deeffffffffffff00000000001efff90000000000000000],
+  ['rp_k4_nord_huntsman', 'Space Scout', 'Space Scout', 82837506, 0, 0, fac_outlaws, [itm_rp_arrows, itm_hatchet, itm_hunting_bow, itm_rp_bufskin_jak, itm_rp_cowshirt, itm_rp_trapper_cap, itm_rp_enviro_gloves, itm_rp_cowboy_boots, itm_rp_space_cowjak_c], 47312012559, 80704505397706295357, 22306189716406428759352045184536206563606528, 0x400000001124000000020000000000000001c00800000000000000000, 0xc710023084deeffffffffffff00000000001efff90000000000000000],
+  ['rp_k4_nord_archer', 'Space Ranged Troop', 'Space Ranged Troops', 82837506, 0, 0, fac_outlaws, [itm_rp_arrows, itm_axe, itm_short_bow, itm_leather_jerkin, itm_rp_space_cowjak_c, itm_rp_cowboy_hat, itm_rp_cowboy_boots, itm_rp_enviro_gloves, itm_rp_trapper_cap, itm_rp_west_hat, itm_rp_bufskin_jak, itm_rp_cowshirt, itm_rp_webley_pistol, itm_rp_cartridges, itm_rp_cartridges, itm_rp_leather_armor_westjak, itm_rp_laser_pistol_a], 64491881743, 115292150557405446233, 44612379432809054566903405680586448040886272, 0x400000001124000000020000000000000001c00800000000000000000, 0xc710023084deeffffffffffff00000000001efff90000000000000000],
+  ['rp_k4_nord_veteran_archer', 'Space Gunslinger', 'Space Gunslingers', 82837506, 0, 0, fac_outlaws, [itm_rp_arrows, itm_one_handed_war_axe_a, itm_sword_viking_1, itm_long_bow, itm_rp_cobra_pistol, itm_rp_sixeigone_pistol, itm_rp_webley_pistol, itm_rp_cartridges, itm_rp_cartridges, itm_rp_rough_guy, itm_rp_enviro_gloves, itm_rp_enviro_boots, itm_rp_cowboy_boots, itm_rp_leather_armor_westjak, itm_rp_villantrench, itm_rp_cowshirt, itm_rp_bufskin_jak], 81671750927, 167173618286213565545, 68312365724119844320800748568395737135579136, 0x800000001124000000020000000000000001c00800000000000000000, 0xff10023084deeffffffffffff00000000001efff90000000000000000],
+  ['rp_k4_lord', 'High Command', 'High Commands', 2, 0, 0, fac_outlaws, [itm_cuir_bouilli, itm_gauntlets, itm_great_axe, itm_rp_cartridges, itm_rp_cartridges, itm_rp_henry_rifle, itm_rp_horus, itm_rp_trop_comsuit, itm_rp_enviro_gloves, itm_rp_enviro_boots, itm_rp_cowboy_hat_lite_two], 176514077716, 281563056650378782961, 143561047215547779323776114886694210570814352, 0xe2c0c028a068e8c18557b12a500000000001c0fe80000000000000000, 0xff10023084deeffffffffffff00000000001efff90000000000000000],
+  ['rp_k5_rhodok_tribesman', 'Termite Tribesman', 'Termite Tribesmen', 15728642, 0, 0, fac_outlaws, [itm_pitch_fork, itm_tab_shield_pavise_a, itm_shirt, itm_coarse_tunic, itm_wrapping_boots, itm_rp_termite_feet, itm_rp_termite_a, itm_rp_termite_gauntlets, itm_rp_termite_arm], 17247241479, 66493030182478905, 22311634234272172400529060524986721586118930, 0x9002003140000000000000000000000001c80400000000000000000, 0xbc00062c76ddcdf7feefbffff00000000001efdbc0000000000000000],
+  ['rp_k5_rhodok_spearman', 'Termite Spearman', 'Termite Spearmen', 49283074, 0, 0, fac_outlaws, [itm_spear, itm_tab_shield_pavise_a, itm_tab_shield_pavise_a, itm_wrapping_boots, itm_rp_termite_a, itm_rp_termite_feet, itm_rp_termite_gauntlets, itm_rp_sw_arm_vest, itm_rp_termite_arm], 38722077959, 103682936199532634, 47389083546899203464129795494103755652071698, 0x449002003140000000000000000000000001c80400000000000000000, 0xbc00062c76ddcdf7feefbffff00000000001efdbc0000000000000000],
+  ['rp_k5_rhodok_trained_spearman', 'Termite Trained Spearman', 'Termite Trained Spearmen', 49283074, 0, 0, fac_outlaws, [itm_pike, itm_spear, itm_tab_shield_pavise_b, itm_ragged_outfit, itm_gambeson, itm_rp_termite_feet, itm_rp_termite_a, itm_rp_termite_gauntlets, itm_rp_sw_arm_vest, itm_rp_rep_pad_coat], 60196914439, 130723258973679732, 69689828745451376665869393666577561112543506, 0x449002003140000000000000000000000001c80400000000000000000, 0xfc00062c76ddcdf7feefbffff00000000001efdbc0000000000000000],
+  ['rp_k5_rhodok_veteran_spearman', 'Termite Veteran Spearman', 'Termite Veteran Spearmen', 49283074, 0, 0, fac_outlaws, [itm_ashwood_pike, itm_war_spear, itm_pike, itm_club_with_spike_head, itm_tab_shield_pavise_c, itm_sword_medieval_a, itm_byrnie, itm_ragged_outfit, itm_rp_termite_gauntlets, itm_rp_termite_a, itm_rp_termite_feet, itm_rp_termite_b, itm_rp_termite_b, itm_rp_rep_pad_coat, itm_rp_alien_brigand, itm_rp_termite_arm_hvy], 81671750919, 141995469370940538, 117078912292350500901836674895780773267243282, 0x449002003140000000000000000000000001c80400000000000000000, 0xfc00062c76ddcdf7feefbffff00000000001efdbc0000000000000000],
+  ['rp_k5_rhodok_sergeant', 'Termite Sergeant', 'Termite Sergeants', 49283074, 0, 0, fac_outlaws, [itm_glaive, itm_war_spear, itm_sword_medieval_b, itm_tab_shield_pavise_d, itm_byrnie, itm_banded_armor, itm_rp_termite_gauntlets, itm_rp_termite_feet, itm_rp_rep_pad_coat, itm_rp_alien_brigand, itm_rp_termite_arm_hvy, itm_rp_termite_c], 103146587399, 161158862911724682, 163074199264363011251661853632768906782310674, 0x849002003140000000000000000000000001c80400000000000000000, 0xfc00062c76ddcdf7feefbffff00000000001efdbc0000000000000000],
+  ['rp_k5_rhodok_crossbowman', 'Termite Crossbowman', 'Termite Crossbowmen', 74448898, 0, 0, fac_outlaws, [itm_sword_medieval_a, itm_falchion, itm_club_with_spike_head, itm_tab_shield_pavise_a, itm_crossbow, itm_rp_bolts, itm_rp_sw_arm_vest, itm_rp_termite_a, itm_rp_tribal_mart_outfit, itm_rp_termite_feet], 43017045255, 110433944040734821, 45995286971992307168384041331464729761153298, 0x449002003140000000000000000000000001c80400000000000000000, 0xfc00062c76ddcdf7feefbffff00000000001efdbc0000000000000000],
+  ['rp_k5_rhodok_trained_crossbowman', 'Termite Trained Crossbowman', 'Termite Trained Crossbowmen', 108003330, 0, 0, fac_outlaws, [itm_sword_medieval_a, itm_sword_medieval_b_small, itm_club_with_spike_head, itm_tab_shield_pavise_a, itm_tab_shield_pavise_a, itm_crossbow, itm_rp_bolts, itm_rp_sw_arm_vest, itm_rp_tribal_mart_outfit, itm_rp_termite_a, itm_rp_termite_feet], 64491881735, 115448820627561, 69689828745452644316469621895979057815748882, 0x449002003140000000000000000000000001c80400000000000000000, 0xfc00062c76ddcdf7feefbffff00000000001efdbc0000000000000000],
+  ['rp_k5_rhodok_veteran_crossbowman', 'Termite Veteran Crossbowman', 'Termite Veteran Crossbowmen', 108003330, 0, 0, fac_outlaws, [itm_sword_medieval_a, itm_sword_medieval_b_small, itm_fighting_pick, itm_club_with_spike_head, itm_tab_shield_pavise_a, itm_tab_shield_pavise_b, itm_tab_shield_pavise_c, itm_heavy_crossbow, itm_rp_bolts, itm_padded_leather, itm_rp_sw_arm_vest, itm_rp_termite_feet, itm_rp_termite_b], 85966718215, 131941514991717, 93384370518912981464555202460493385870344466, 0x849002003140000000000000000000000001c80400000000000000000, 0xfc00062c76ddcdf7feefbffff00000000001efdbc0000000000000000],
+  ['rp_k5_rhodok_sharpshooter', 'Termite Sharpshooter', 'Termite Sharpshooters', 108003330, 0, 0, fac_outlaws, [itm_sword_medieval_b, itm_military_pick, itm_tab_shield_pavise_c, itm_sniper_crossbow, itm_rp_steel_bolts, itm_byrnie, itm_padded_leather, itm_leather_boots, itm_rp_alien_brigand, itm_rp_termite_feet, itm_rp_termite_c], 107441554695, 153931749649527, 117078912292374586263241011254409210628145426, 0x849002003140000000000000000000000001c80400000000000000000, 0xfc00062c76ddcdf7feefbffff00000000001efdbc0000000000000000],
+  ['rp_k5_lord', 'Termite Overlord', 'Termite Overlords', 15728642, 0, 0, fac_outlaws, [itm_bastard_sword_b, itm_tab_shield_heater_cav_b, itm_rp_cartridges, itm_rp_alien_brigand, itm_rp_termite_gauntlets, itm_rp_termite_feet, itm_rp_stissue_lrifle, itm_rp_maggot, itm_rp_termite_c, itm_rp_termite_arm_hvy], 129185354002, 255078506528530199783, 119866505442107645357131965723249910969533296, 0xefc04119225848dac5d50d62400000000001d48b80000000000000000, 0xbc00062c76ddcdf7feefbffff00000000001efdbc0000000000000000],
   ['rp_rock_golem', 'Rock Golem', 'Rock Golems', 15728642, 0, 0, fac_outlaws, [itm_rp_nohandgloves, itm_rp_golem_bod, itm_rp_golem_mnt, itm_rp_golemstones, itm_rp_golem_hed, itm_rp_golem_a_hnd, itm_rp_golem_def, itm_rp_golem_bts], 47312012040, 112697840643438697, 22311634234274707701729516983789714992529682, 0x449002003140000000000000000000000001c80400000000000000000, 0xbc00062c76ddcdf7feefbffff00000000001efdbc0000000000000000],
   ['rp_cactus_bandit', 'Cactus Bandit', 'Cactus Bandits', 74448898, 0, 0, fac_outlaws, [itm_rp_arrows, itm_axe, itm_hatchet, itm_quarter_staff, itm_short_bow, itm_hunting_bow, itm_leather_boots, itm_rp_poncho_a, itm_rp_cactus_bandit_a, itm_rp_cactus_bandit_b, itm_rp_space_male_fourteen, itm_rp_space_male_fifteen, itm_rp_space_male_eight, itm_coarse_tunic, itm_rp_alien_bandit_c, itm_rp_cow_sombre, itm_rp_dark_cowboy, itm_rp_cowboy_boots, itm_rp_cactus_bandit_b, itm_leather_gloves, itm_rp_reptileskin_jac, itm_rp_villian, itm_rp_reptile_bandit_b, itm_rp_cactus_bandit_a, itm_rp_cactus_bandit_b, itm_rp_cactus_bandit_b, itm_rp_cactus_bandit_a, itm_rp_poncho_c, itm_rp_poncho_b, itm_rp_ccard_b, itm_rp_ccard_b], 47312012549, 112698939068752991, 16333553617354876809669164789155091185938, 0x400000001124000000020000000000000001c00800000000000000000, 0xbc00062c76ddcdf7feefbffff00000000001efdbc0000000000000000],
   ['rp_deadman_bandit', 'Deadman Bandit', 'Deadman Bandits', 99615746, 0, 0, fac_outlaws, [itm_rp_arrows, itm_sword_khergit_1, itm_winged_mace, itm_nomad_bow, itm_nomad_bow, itm_short_bow, itm_rp_deadgang_bandit_a, itm_rp_deadgang_bandit_c, itm_rp_deadgang_bandit_d, itm_rp_deadgang_bandit_b, itm_rp_ghost_horse, itm_rp_ghost_horse, itm_rp_reptileskin_jac, itm_rp_cowboy_boots, itm_rp_robo_courser, itm_rp_deadgang_outfit, itm_rp_deadgang_outfit, itm_rp_buttnbrow, itm_rp_space_male_fifteen, itm_rp_deadgang_outfit, itm_leather_gloves], 51606979847, 112705546894822515, 16333553612526910656456181154098553290752, 0x3c9003109207000000000000000000000001c80470000000000000000, 0xb3f0061cd6d7ffbdf9df6ebee00000000001ffb7f0000000000000000],
   ['rp_saddled_bandit', 'Saddled Bandit', 'Saddled Banditos', 24117250, 0, 0, fac_outlaws, [itm_rp_arrows, itm_sword_viking_1, itm_falchion, itm_wooden_shield, itm_long_bow, itm_rp_saddle_horse, itm_rp_alien_bandit_c, itm_rp_alien_bandit_b, itm_rp_alien_bandit_a, itm_coarse_tunic, itm_rp_cowboy_boots, itm_rp_alien_bandit_c, itm_rp_space_male_fifteen, itm_rp_male_alien_one, itm_rp_poncho_a, itm_rp_poncho_a, itm_rp_saddle_horse, itm_rp_reptileskin_jac, itm_rp_deadgang_outfit, itm_rp_alien_bandit_a, itm_rp_alien_bandit_b, itm_rp_alien_bandit_c, itm_rp_poncho_b, itm_rp_poncho_b, itm_rp_reptile_bandit_b, itm_rp_reptile_bandit_a, itm_rp_poncho_c, itm_rp_poncho_c, itm_rp_pug_a, itm_rp_pug_b, itm_rp_donkey, itm_rp_ccard_a, itm_rp_ccard_a, itm_rp_new_jack_f, itm_rp_new_jack_b, itm_rp_throw_card], 68786849031, 121700645061361771, 16333553612363502571270511239286845604114, 0x400000001124000000020000000000000001c00800000000000000000, 0xfff0052064deeffffffffffff00000000001efff90000000000000000],
   ['rp_aquarian_raider', 'Aquarian Raider', 'Aquarian Raiders', 49283074, 0, 0, fac_outlaws, [itm_rp_arrows, itm_sword_viking_1, itm_sword_viking_2, itm_fighting_axe, itm_battle_axe, itm_spear, itm_nordic_shield, itm_nordic_shield, itm_nordic_shield, itm_wooden_shield, itm_long_bow, itm_javelin, itm_throwing_axes, itm_leather_jerkin, itm_byrnie, itm_rp_fishhed, itm_rp_alien_gauntlets, itm_rp_aquarin_tun, itm_mail_chausses, itm_rp_ccard_c, itm_rp_ccard_c], 68786849031, 123977757296296048, 47579641672355914244665861832680145348984832, 0x400000001124000000020000000000000001c00800000000000000000, 0xc710023084deeffffffffffff00000000001efff90000000000000000],
   ['rp_werewolf_raider', 'Werewolf Raider', 'Werewolf Raiders', 66061314, 0, 0, fac_outlaws, [itm_rp_wermale, itm_rp_werfemale, itm_rp_reptileskin_jac, itm_rp_bufskin_jak, itm_rp_cowboy_boots, itm_rp_enviro_gloves, itm_rp_dagsord, itm_rp_bastard_cimitar, itm_battle_axe, itm_throwing_axes, itm_rp_ghost_horse], 98851620103, 153254465231779967, 47574197154483045020622719843367310967439360, 0x7c9003109207000000000000000000000001c80470000000000000000, 0xfff0061cd6d7ffbdf9df6ebee00000000001ffb7f0000000000000000],
-  ['rp_k2_vaegir_messenger', 'Funguian Messenger', 'Funguian Messengers', 95421442, 0, 0, fac_kingdom_7, [itm_sword_medieval_b, itm_leather_jerkin, itm_leather_boots, itm_courser, itm_leather_gloves, itm_short_bow, itm_rp_arrows, itm_rp_mushroom_one], 107441558791, 165669061763674250, 27222589354254433015455527126144200474898, 0x400000001124000000020000000000000001c00800000000000000000, 0xff100230c4deeffffffffffff00000000001efff90000000000000000],
-  ['rp_k2_vaegir_deserter', 'Funguian Deserter', 'Funguian Deserters', 70254594, 0, 0, fac_deserters, [itm_rp_arrows, itm_spiked_mace, itm_axe, itm_falchion, itm_short_bow, itm_short_bow, itm_hunting_bow, itm_javelin, itm_javelin, itm_leather_vest, itm_leather_vest, itm_nomad_armor, itm_rp_red_fungu_boots, itm_rp_mushroom_one], 60196914447, 99183734612378704, 22306189716401358156951132266367269797363712, 0x400000001124000000020000000000000001c00800000000000000000, 0xff100230c4deeffffffffffff00000000001efff90000000000000000],
-  ['rp_k2_vaegir_prison_guard', 'Prison Guard', 'Prison Guards', 40894466, 0, 0, fac_kingdom_7, [itm_ashwood_pike, itm_battle_fork, itm_bardiche, itm_battle_axe, itm_fighting_axe, itm_tab_shield_kite_b, itm_studded_leather_coat, itm_lamellar_armor, itm_mail_chausses, itm_iron_greaves, itm_nordic_helmet, itm_nordic_helmet, itm_nordic_helmet, itm_spiked_helmet, itm_leather_gloves], 103146587399, 147652479253890193, 66902235595636237195615142846997469130129408, 0x800000001124000000020000000000000001c00800000000000000000, 0xff100230c4deeffffffffffff00000000001efff90000000000000000],
-  ['rp_k2_vaegir_castle_guard', 'Castle Guard', 'Castle Guards', 40894466, 0, 0, fac_kingdom_7, [itm_ashwood_pike, itm_battle_fork, itm_bardiche, itm_battle_axe, itm_fighting_axe, itm_tab_shield_kite_d, itm_studded_leather_coat, itm_lamellar_armor, itm_mail_chausses, itm_iron_greaves, itm_nordic_helmet, itm_nordic_helmet, itm_nordic_helmet, itm_spiked_helmet, itm_leather_gloves], 103146587399, 154412264951265423, 66902235595636237195615142846997469130129408, 0x800000001124000000020000000000000001c00800000000000000000, 0xff100230c4deeffffffffffff00000000001efff90000000000000000],
-  ['rp_k3_khergit_messenger', 'Ancestral Messenger', 'Ancestral Messengers', 99615746, 0, 0, fac_kingdom_8, [itm_sword_khergit_2, itm_leather_jerkin, itm_leather_boots, itm_courser, itm_leather_gloves, itm_short_bow, itm_rp_arrows, itm_rp_ancest_hd_a, itm_rp_ancest_hd_b, itm_rp_ancest_hd_c], 107441558791, 164542068790812816, 27222589354254433015455527126144200474898, 0x3c9003109207000000000000000000000001c80470000000000000000, 0xfff0061cd6d7ffbdf9df6ebee00000000001ffb7f0000000000000000],
-  ['rp_k3_khergit_deserter', 'Ancestral Deserter', 'Ancestral Deserters', 74448898, 0, 0, fac_deserters, [itm_rp_arrows, itm_spiked_mace, itm_axe, itm_sword_khergit_1, itm_short_bow, itm_short_bow, itm_hunting_bow, itm_javelin, itm_javelin, itm_rp_red_fungu_boots, itm_rp_buffahed, itm_rp_ancest_hd_a, itm_rp_dagsord, itm_rp_bufwarbod, itm_rp_ancest_hd_c, itm_rp_ancest_hd_b], 60196914447, 103686244404387925, 22306189716401358156951132266367269797363712, 0x3c9003109207000000000000000000000001c80470000000000000000, 0xfff0061cd6d7ffbdf9df6ebee00000000001ffb7f0000000000000000],
-  ['rp_k3_khergit_prison_guard', 'Prison Guard', 'Prison Guards', 40894466, 0, 0, fac_kingdom_8, [itm_rp_sword_khergit_3, itm_tab_shield_small_round_b, itm_tab_shield_small_round_a, itm_lamellar_vest, itm_lamellar_armor, itm_hide_boots, itm_iron_greaves, itm_khergit_guard_helmet, itm_khergit_cavalry_helmet, itm_leather_warrior_cap], 103146587399, 153286358582042769, 66902235595636237195615142846997469130129408, 0x7c9003109207000000000000000000000001c80470000000000000000, 0xfff0061cd6d7ffbdf9df6ebee00000000001ffb7f0000000000000000],
-  ['rp_k3_khergit_castle_guard', 'Castle Guard', 'Castle Guards', 40894466, 0, 0, fac_kingdom_8, [itm_rp_sword_khergit_4, itm_tab_shield_small_round_b, itm_tab_shield_small_round_a, itm_lamellar_vest, itm_lamellar_armor, itm_hide_boots, itm_iron_greaves, itm_khergit_guard_helmet, itm_khergit_cavalry_helmet, itm_leather_warrior_cap], 103146587399, 167921966470282378, 66902235595636237195615142846997469130129408, 0x7c9003109207000000000000000000000001c80470000000000000000, 0xfff0061cd6d7ffbdf9df6ebee00000000001ffb7f0000000000000000],
-  ['rp_k4_nord_messenger', 'Space Messenger', 'Space Messengers', 95421442, 0, 0, fac_kingdom_9, [itm_sword_viking_2, itm_leather_jerkin, itm_leather_boots, itm_courser, itm_leather_gloves, itm_short_bow, itm_rp_arrows], 107441558791, 155539256854590609, 27222589354254433015455527126144200474898, 0x400000001124000000020000000000000001c00800000000000000000, 0xff10023084deeffffffffffff00000000001efff90000000000000000],
-  ['rp_k4_nord_deserter', 'Space Deserter', 'Space Deserters', 70254594, 0, 0, fac_deserters, [itm_rp_arrows, itm_spiked_mace, itm_axe, itm_falchion, itm_short_bow, itm_short_bow, itm_hunting_bow, itm_javelin, itm_javelin, itm_rp_cowshirt, itm_rp_trapper_cap], 60196914447, 94670244764797015, 22306189716401358156951132266367269797363712, 0x400000001124000000020000000000000001c00800000000000000000, 0xff10023084deeffffffffffff00000000001efff90000000000000000],
-  ['rp_k4_nord_prison_guard', 'Prison Guard', 'Prison Guards', 40894466, 0, 0, fac_kingdom_9, [itm_ashwood_pike, itm_battle_fork, itm_battle_axe, itm_fighting_axe, itm_tab_shield_round_d, itm_mail_hauberk, itm_mail_chausses, itm_iron_greaves, itm_nordic_helmet, itm_nordic_helmet, itm_nordic_helmet, itm_spiked_helmet, itm_leather_gloves], 103146587399, 166783967625881731, 66902235595636237195615142846997469130129408, 0x800000001124000000020000000000000001c00800000000000000000, 0xff10023084deeffffffffffff00000000001efff90000000000000000],
-  ['rp_k4_nord_castle_guard', 'Castle Guard', 'Castle Guards', 40894466, 0, 0, fac_kingdom_9, [itm_ashwood_pike, itm_battle_fork, itm_battle_axe, itm_fighting_axe, itm_tab_shield_round_d, itm_tab_shield_round_e, itm_mail_hauberk, itm_heraldic_mail_with_tabard, itm_mail_chausses, itm_iron_greaves, itm_nordic_helmet, itm_nordic_helmet, itm_nordic_helmet, itm_spiked_helmet, itm_leather_gloves], 103146587399, 171304065297420439, 66902235595636237195615142846997469130129408, 0x800000001124000000020000000000000001c00800000000000000000, 0xff10023084deeffffffffffff00000000001efff90000000000000000],
-  ['rp_k5_rhodok_messenger', 'Termite Messenger', 'Termite Messengers', 99615746, 0, 0, fac_kingdom_10, [itm_sword_medieval_b, itm_leather_boots, itm_courser, itm_short_bow, itm_rp_arrows, itm_rp_termite_a, itm_rp_termite_feet, itm_rp_termite_gauntlets, itm_rp_sw_arm_vest, itm_rp_termite_arm], 107441558791, 155530474711822470, 27222589354254433015455527126144200474898, 0x849002003140000000000000000000000001c80400000000000000000, 0xfc00062c76ddcdf7feefbffff00000000001efdbc0000000000000000],
-  ['rp_k5_rhodok_deserter', 'Termite Deserter', 'Termite Deserters', 82837506, 0, 0, fac_deserters, [itm_rp_arrows, itm_spiked_mace, itm_axe, itm_falchion, itm_short_bow, itm_short_bow, itm_hunting_bow, itm_javelin, itm_javelin, itm_rp_termite_a, itm_rp_termite_gauntlets, itm_rp_termite_feet, itm_rp_termite_arm], 60196914447, 94670253339015265, 22306189716401358156951132266367269797363712, 0x849002003140000000000000000000000001c80400000000000000000, 0xfc00062c76ddcdf7feefbffff00000000001efdbc0000000000000000],
-  ['rp_k5_rhodok_prison_guard', 'Prison Guard', 'Prison Guards', 49283074, 0, 0, fac_kingdom_10, [itm_ashwood_pike, itm_battle_fork, itm_battle_axe, itm_fighting_axe, itm_tab_shield_pavise_b, itm_mail_hauberk, itm_byrnie, itm_mail_chausses, itm_iron_greaves, itm_leather_gloves, itm_rp_termite_gauntlets, itm_rp_termite_arm, itm_rp_termite_a, itm_rp_termite_feet], 103146587399, 157771262217832587, 66902235595636237195615142846997469130129408, 0x849002003140000000000000000000000001c80400000000000000000, 0xfc00062c76ddcdf7feefbffff00000000001efdbc0000000000000000],
-  ['rp_k5_rhodok_castle_guard', 'Castle Guard', 'Castle Guards', 49283074, 0, 0, fac_kingdom_10, [itm_ashwood_pike, itm_battle_fork, itm_battle_axe, itm_fighting_axe, itm_tab_shield_pavise_c, itm_mail_hauberk, itm_byrnie, itm_mail_chausses, itm_iron_greaves, itm_leather_gloves, itm_rp_termite_feet, itm_rp_termite_a, itm_rp_termite_arm, itm_rp_termite_gauntlets], 103146587399, 164527764390688908, 66902235595636237195615142846997469130129408, 0x849002003140000000000000000000000001c80400000000000000000, 0xfc00062c76ddcdf7feefbffff00000000001efdbc0000000000000000],
 ]
 
 TROOP_OVERRIDES = {
@@ -105,27 +93,6 @@ TROOP_OVERRIDES = {
   'kingdom_3_lord': {'name': 'The Boss', 'plural': 'Kingdom 3 Lord', 'flags': 82837520, 'inv': [itm_splinted_greaves, itm_cda_can_throw, itm_cda_bowler, itm_cda_swtd_tabard, itm_leather_gloves, itm_cda_throat_razor, itm_cda_can_throw], 'attrib': 176514077716, 'wp': 370680799160409428, 'skills': 166384466129670944649255023460607965354001296, 'f1': 0xcee0051cc44be2d14d370c65c00000000001ed6df0000000000000000, 'f2': 0xb3f0061cd6d7ffbdf9df6ebee00000000001ffb7f0000000000000000, 'keep_hero_flags': True},
   'kingdom_4_lord': {'name': 'Mr Cleaver', 'plural': 'Kingdom 4 Lord', 'flags': 116391952, 'inv': [itm_great_axe, itm_cda_cult_hands, itm_cda_can_kingbutch, itm_cda_can_greaves, itm_cda_meathook_wep, itm_cda_cotton_bud, itm_throwing_axes, itm_cda_can_throw, itm_cda_mr_cleaver_hed, itm_cda_meat_shield, itm_cda_heart, itm_cda_heart, itm_cda_heart], 'attrib': 176513750041, 'wp': 249949779675920725, 'skills': 146348640365364107216468079670775255759061904, 'f1': 0xe2c0c028a068e8c18557b12a500000000001c0fe80000000000000000, 'f2': 0xff10023084deeffffffffffff00000000001efff90000000000000000, 'keep_hero_flags': True},
   'kingdom_5_lord': {'name': 'The Overlord Manifest', 'plural': 'Kingdom 5 Lord', 'flags': 15728656, 'inv': [itm_gauntlets, itm_bastard_sword_b, itm_cda_demon_hed, itm_cda_demon_bod, itm_cda_demon_feet, itm_cda_cotton_bud, itm_throwing_axes], 'attrib': 129185354009, 'wp': 282854010417120587, 'skills': 190253232474969924647604076521296301972783984, 'f1': 0xefc04119225848dac5d50d62400000000001d48b80000000000000000, 'f2': 0xbc00062c76ddcdf7feefbffff00000000001efdbc0000000000000000, 'keep_hero_flags': True},
-  'kingdom_6_lord': {'name': 'Dark Mech Overlord Hakim', 'plural': 'Overlord Hakim', 'flags': None, 'inv': [itm_charger, itm_rich_outfit, itm_blue_hose, itm_iron_greaves, itm_gauntlets, itm_bastard_sword_b, itm_tab_shield_heater_cav_b, itm_rp_dark_mech_noble, itm_rp_razor_pistol, itm_rp_cartridges], 'attrib': None, 'wp': None, 'skills': None, 'f1': None, 'f2': None, 'keep_hero_flags': True},
-  'knight_6_1': {'name': 'Lord Malus', 'plural': 'Malus', 'flags': None, 'inv': [itm_courtly_outfit, itm_splinted_greaves, itm_rp_great_helmet, itm_rp_sword_medieval_c, itm_scale_gauntlets, itm_tab_shield_heater_cav_a, itm_rp_dark_mech_noble, itm_rp_drk_mech_mouth, itm_rp_drk_mch_swrd, itm_rp_drkmch_charger], 'attrib': None, 'wp': None, 'skills': None, 'f1': None, 'f2': None, 'keep_hero_flags': True},
-  'knight_6_10': {'name': 'Chief Loose Horse', 'plural': 'Loose Horse', 'flags': None, 'inv': [itm_rp_saddle_horse, itm_hide_boots, itm_leather_gloves, itm_khergit_bow, itm_rp_arrows, itm_rp_chief_armor, itm_rp_ancest_chief_hd], 'attrib': None, 'wp': None, 'skills': None, 'f1': None, 'f2': None, 'keep_hero_flags': True},
-  'knight_6_11': {'name': 'Chief Red Horn', 'plural': 'Red Horn', 'flags': None, 'inv': [itm_rp_saddle_horse, itm_tab_shield_small_round_c, itm_khergit_bow, itm_rp_arrows, itm_rp_ancest_chief_hd, itm_rp_chief_armor, itm_hide_boots, itm_one_handed_battle_axe_c], 'attrib': None, 'wp': None, 'skills': None, 'f1': None, 'f2': None, 'keep_hero_flags': True},
-  'knight_6_12': {'name': 'Chief Sky Light', 'plural': 'Sky Light', 'flags': None, 'inv': [itm_hide_boots, itm_rp_dagsord, itm_rp_ancest_chief_hd, itm_khergit_bow, itm_rp_bodkin_arrows, itm_rp_bodkin_arrows, itm_rp_chief_armor, itm_rp_bufalo_twhed, itm_javelin], 'attrib': None, 'wp': None, 'skills': None, 'f1': None, 'f2': None, 'keep_hero_flags': True},
-  'knight_6_13': {'name': 'Captain Earthspin', 'plural': 'Earthspin', 'flags': None, 'inv': [itm_rp_laser_pistol_a, itm_rp_enviro_gloves, itm_rp_enviro_boots, itm_rp_white_envosuit, itm_rp_mail_coif, itm_rp_cartridges, itm_rp_horus, itm_rp_sword_medieval_c], 'attrib': None, 'wp': None, 'skills': None, 'f1': None, 'f2': None, 'keep_hero_flags': True},
-  'knight_6_14': {'name': 'Captain Strikefast', 'plural': 'Strikefast', 'flags': None, 'inv': [itm_rp_mail_coif, itm_rp_white_envosuit, itm_rp_enviro_boots, itm_rp_enviro_gloves, itm_rp_laser_pistol_a, itm_rp_cartridges, itm_rp_cartridges, itm_rp_horus, itm_rp_sword_medieval_c], 'attrib': None, 'wp': None, 'skills': None, 'f1': None, 'f2': None, 'keep_hero_flags': True},
-  'knight_6_15': {'name': 'Captain Relay', 'plural': 'Relay', 'flags': None, 'inv': [itm_rp_cartridges, itm_rp_flint_shock_pistol, itm_rp_enviro_boots, itm_rp_enviro_gloves, itm_rp_white_envosuit, itm_rp_mail_coif, itm_rp_cartridges, itm_rp_drill_rifle, itm_rp_horus, itm_rp_sword_medieval_c], 'attrib': None, 'wp': None, 'skills': None, 'f1': None, 'f2': None, 'keep_hero_flags': True},
-  'knight_6_16': {'name': 'Captain Slowdance', 'plural': 'Slowdance', 'flags': None, 'inv': [itm_rp_mail_coif, itm_rp_enviro_boots, itm_rp_enviro_gloves, itm_rp_flint_shock_pistol, itm_rp_white_envosuit, itm_rp_cartridges, itm_rp_cartridges, itm_rp_horus, itm_rp_sword_medieval_c], 'attrib': None, 'wp': None, 'skills': None, 'f1': None, 'f2': None, 'keep_hero_flags': True},
-  'knight_6_17': {'name': 'Overlord Raddoun', 'plural': 'Raddoun', 'flags': None, 'inv': [itm_tabard, itm_heraldic_mail_with_surcoat, itm_leather_boots, itm_mail_boots, itm_leather_gloves, itm_fighting_pick, itm_tab_shield_heater_c, itm_rp_termite_c, itm_rp_termite_arm_hvy, itm_rp_maggot], 'attrib': None, 'wp': None, 'skills': None, 'f1': None, 'f2': None, 'keep_hero_flags': True},
-  'knight_6_18': {'name': 'Overlord Tilimsan', 'plural': 'Tilimsan', 'flags': None, 'inv': [itm_rp_merc_jack_a, itm_heraldic_mail_with_tabard, itm_leather_boots, itm_mail_boots, itm_leather_gloves, itm_military_pick, itm_rp_sword_two_handed_a, itm_tab_shield_heater_c, itm_rp_maggot, itm_rp_termite_c], 'attrib': None, 'wp': None, 'skills': None, 'f1': None, 'f2': None, 'keep_hero_flags': True},
-  'knight_6_19': {'name': 'Overlord Dhashwal', 'plural': 'Dhashwal', 'flags': None, 'inv': [itm_short_tunic, itm_mail_and_plate, itm_rp_red_fungu_boots, itm_splinted_leather_greaves, itm_gauntlets, itm_rp_shortened_military_scythe, itm_tab_shield_heater_d, itm_rp_termite_c, itm_rp_maggot], 'attrib': None, 'wp': None, 'skills': None, 'f1': None, 'f2': None, 'keep_hero_flags': True},
-  'knight_6_2': {'name': 'Lord Leech', 'plural': 'Leech', 'flags': None, 'inv': [itm_gambeson, itm_blue_hose, itm_mail_boots, itm_nasal_helmet, itm_scale_gauntlets, itm_fighting_pick, itm_tab_shield_heater_c, itm_rp_drk_mech_mouth, itm_rp_dark_mech_noble, itm_rp_maggot], 'attrib': None, 'wp': None, 'skills': None, 'f1': None, 'f2': None, 'keep_hero_flags': True},
-  'knight_6_20': {'name': 'Overlord Biliya', 'plural': 'Biliya', 'flags': None, 'inv': [itm_rp_hunter, itm_leather_jacket, itm_leather_jerkin, itm_woolen_hose, itm_splinted_greaves, itm_gauntlets, itm_bastard_sword_a, itm_tab_shield_heater_d, itm_rp_maggot, itm_rp_termite_c], 'attrib': None, 'wp': None, 'skills': None, 'f1': None, 'f2': None, 'keep_hero_flags': True},
-  'knight_6_3': {'name': 'Lord Grim Shade', 'plural': 'Grim Shade', 'flags': None, 'inv': [itm_mail_hauberk, itm_mail_chausses, itm_gauntlets, itm_rp_sword_two_handed_b, itm_tab_shield_heater_cav_b, itm_rp_dark_mech_noble, itm_rp_drk_mech_mouth, itm_rp_drkmch_charger], 'attrib': None, 'wp': None, 'skills': None, 'f1': None, 'f2': None, 'keep_hero_flags': True},
-  'knight_6_4': {'name': 'Lord Dreath', 'plural': 'Dreath', 'flags': None, 'inv': [itm_gauntlets, itm_bastard_sword_a, itm_tab_shield_heater_cav_b, itm_rp_shadboots, itm_rp_shadohelm, itm_rp_shad_arm, itm_rp_drkmch_charger], 'attrib': None, 'wp': None, 'skills': None, 'f1': None, 'f2': None, 'keep_hero_flags': True},
-  'knight_6_5': {'name': 'Lord Mundhalir', 'plural': 'Mundhalir', 'flags': None, 'inv': [itm_rp_saddle_horse, itm_fur_coat, itm_rp_red_fungu_boots, itm_splinted_leather_greaves, itm_mail_mittens, itm_sword_viking_3, itm_tab_shield_kite_c, itm_rp_mushroom_one], 'attrib': None, 'wp': None, 'skills': None, 'f1': None, 'f2': None, 'keep_hero_flags': True},
-  'knight_6_6': {'name': 'Lord Ghanawa', 'plural': 'Ghanawa', 'flags': None, 'inv': [itm_rp_saddle_horse, itm_rich_outfit, itm_lamellar_armor, itm_woolen_hose, itm_mail_chausses, itm_mail_mittens, itm_rp_shortened_military_scythe, itm_tab_shield_kite_cav_a, itm_rp_mushroom_one], 'attrib': None, 'wp': None, 'skills': None, 'f1': None, 'f2': None, 'keep_hero_flags': True},
-  'knight_6_7': {'name': 'Lord Nuam', 'plural': 'Nuam', 'flags': None, 'inv': [itm_rp_hunter, itm_short_tunic, itm_mail_hauberk, itm_woolen_hose, itm_mail_chausses, itm_scale_gauntlets, itm_rp_great_bardiche, itm_tab_shield_kite_cav_b, itm_rp_mushroom_red], 'attrib': None, 'wp': None, 'skills': None, 'f1': None, 'f2': None, 'keep_hero_flags': True},
-  'knight_6_8': {'name': 'Lord Dhiyul', 'plural': 'Dhiyul', 'flags': None, 'inv': [itm_rp_saddle_horse, itm_courtly_outfit, itm_lamellar_armor, itm_leather_boots, itm_mail_boots, itm_scale_gauntlets, itm_bastard_sword_b, itm_tab_shield_kite_cav_b, itm_rp_mushroom_red], 'attrib': None, 'wp': None, 'skills': None, 'f1': None, 'f2': None, 'keep_hero_flags': True},
-  'knight_6_9': {'name': 'Chief Blue Saddle', 'plural': 'Blue Saddle', 'flags': None, 'inv': [itm_rp_saddle_horse, itm_leather_gloves, itm_rp_sword_khergit_3, itm_khergit_bow, itm_rp_arrows, itm_rp_ancest_chief_hd, itm_rp_chief_armor, itm_hide_boots], 'attrib': None, 'wp': None, 'skills': None, 'f1': None, 'f2': None, 'keep_hero_flags': True},
   'looter': {'name': 'Looter', 'plural': 'Looters', 'flags': 4194304, 'inv': [itm_hatchet, itm_club, itm_butchering_knife, itm_stones, itm_wrapping_boots, itm_cda_ruf_hed_a, itm_cda_ruf_hed_b, itm_cda_rog_tunic, itm_spiked_club, itm_spiked_mace, itm_cda_throw_rat_2, itm_cda_rat_club], 'attrib': 17247241479, 'wp': 28178316230940698, 'skills': 79228162514264900543497371922, 'f1': 0x400000001124000000020000000000000001c00800000000000000000, 'f2': 0xfff0052064deeffffffffffff00000000001efff90000000000000000, 'keep_hero_flags': False},
   'mercenary_cavalry': {'name': 'Mercenary Cavalry', 'plural': 'Mercenary Cavalry', 'flags': 57672704, 'inv': [itm_lance, itm_bastard_sword_a, itm_sword_medieval_b, itm_tab_shield_heater_c, itm_mail_hauberk, itm_banded_armor, itm_hide_boots, itm_kettle_hat, itm_cda_flat_topped_helmet, itm_helmet_with_neckguard, itm_saddle_horse, itm_courser, itm_hunter], 'attrib': 107441554695, 'wp': 158885075003503739, 'skills': 71083625320377604633268628327589411727343890, 'f1': 0x1c00000000000000000000, 'f2': 0xcff00730b6db6db6db7fbffff00000000001efffe0000000000000000, 'keep_hero_flags': False},
   'mercenary_crossbowman': {'name': 'Mercenary Crossbowman', 'plural': 'Mercenary Crossbowmen', 'flags': 70254592, 'inv': [itm_bolts, itm_spiked_club, itm_fighting_pick, itm_sword_medieval_a, itm_boar_spear, itm_crossbow, itm_tab_shield_pavise_a, itm_tab_shield_round_b, itm_leather_jerkin, itm_nomad_boots, itm_wrapping_boots, itm_cda_merc_hat], 'attrib': 81671750919, 'wp': 131941489815642, 'skills': 22896938966622394127484155068690, 'f1': 0x1c00000000000000000000, 'f2': 0xcff00730b6db6db6db7fbffff00000000001efffe0000000000000000, 'keep_hero_flags': False},
@@ -174,20 +141,6 @@ TROOP_OVERRIDES = {
   'rhodok_tribesman': {'name': 'Cultist Believer', 'plural': 'Cultist Believer', 'flags': 5242880, 'inv': [itm_pitch_fork, itm_tab_shield_pavise_a, itm_coarse_tunic, itm_wrapping_boots, itm_cda_cult_hed_a, itm_cda_cult_hed_b, itm_cda_cult_jerkin, itm_cda_heart], 'attrib': 17247241479, 'wp': 66493030182478905, 'skills': 22311634234272172400529060524986721586118930, 'f1': 0x9002003140000000000000000000000001c80400000000000000000, 'f2': 0xbc00062c76ddcdf7feefbffff00000000001efdbc0000000000000000, 'keep_hero_flags': False},
   'rhodok_veteran_crossbowman': {'name': 'Cultist Heavy Gunner', 'plural': 'Cultist Heavy Gunners', 'flags': 108003328, 'inv': [itm_sword_medieval_a, itm_sword_medieval_b_small, itm_fighting_pick, itm_club_with_spike_head, itm_tab_shield_pavise_a, itm_heavy_crossbow, itm_bolts, itm_cda_cult_robe, itm_cda_cult_hood, itm_cda_cult_hood_b, itm_cda_can_greaves, itm_cda_heart], 'attrib': 85966718215, 'wp': 131941514991717, 'skills': 93384370518912981464555202460493385870344466, 'f1': 0x849002003140000000000000000000000001c80400000000000000000, 'f2': 0xfc00062c76ddcdf7feefbffff00000000001efdbc0000000000000000, 'keep_hero_flags': False},
   'rhodok_veteran_spearman': {'name': 'The Chosen', 'plural': 'The Chosen', 'flags': 49283072, 'inv': [itm_club_with_spike_head, itm_tab_shield_pavise_c, itm_sword_medieval_a, itm_cda_cult_hands, itm_cda_cult_boss, itm_cda_cult_hood, itm_cda_cult_hood_b, itm_cda_can_greaves, itm_cda_heart, itm_cda_heart, itm_cda_heart], 'attrib': 81671750919, 'wp': 141995469370940538, 'skills': 117078912292350500901836674895780773267243282, 'f1': 0x449002003140000000000000000000000001c80400000000000000000, 'f2': 0xfc00062c76ddcdf7feefbffff00000000001efdbc0000000000000000, 'keep_hero_flags': False},
-  'sarranid_archer': {'name': 'Dark Mech Tormentor', 'plural': 'Dark Mech Tormentors', 'flags': 82837506, 'inv': [itm_rp_bolts, itm_crossbow, itm_light_crossbow, itm_fighting_pick, itm_dagger, itm_sword_medieval_a, itm_voulge, itm_tab_shield_heater_b, itm_rp_drkmchfem_a, itm_rp_chain_boots, itm_rp_drk_mech_mouth, itm_rp_drkmchfem_a, itm_rp_shadboots, itm_rp_space_leather_fem, itm_rp_enviro_gloves, itm_rp_drkmch_fem_arm, itm_rp_drkmchfem_a], 'attrib': 81671750919, 'wp': 109951276123244, 'skills': 22300745198535931428424173983830078904074514, 'f1': 0x400000001124000000020000000000000001c00800000000000000000, 'f2': 0xbc00062c76ddcdf7feefbffff00000000001efdbc0000000000000000, 'keep_hero_flags': False},
-  'sarranid_castle_guard': {'name': 'Castle Guard', 'plural': 'Castle Guards', 'flags': 40894466, 'inv': [itm_awlpike, itm_pike, itm_great_sword, itm_morningstar, itm_sword_medieval_b, itm_tab_shield_heater_c, itm_tab_shield_heater_d, itm_coat_of_plates, itm_plate_armor, itm_mail_chausses, itm_iron_greaves, itm_guard_helmet, itm_helmet_with_neckguard, itm_bascinet, itm_guard_helmet, itm_leather_gloves], 'attrib': 107441554695, 'wp': 164546476507279495, 'skills': 71083625320377287720618571270239037551542546, 'f1': 0x400000001124000000020000000000000001c00800000000000000000, 'f2': 0xbc00062c76ddcdf7feefbffff00000000001efdbc0000000000000000, 'keep_hero_flags': False},
-  'sarranid_deserter': {'name': 'Dark Mech Deserter', 'plural': 'Dark Mech Deserters', 'flags': 70254594, 'inv': [itm_rp_bolts, itm_light_crossbow, itm_hunting_crossbow, itm_dagger, itm_club, itm_voulge, itm_wooden_shield, itm_leather_jerkin, itm_padded_cloth, itm_hide_boots, itm_padded_coif, itm_nasal_helmet, itm_footman_helmet], 'attrib': 60196914439, 'wp': 107055141588392026, 'skills': 22300745198530860826023261066224092091253010, 'f1': 0x400000001124000000020000000000000001c00800000000000000000, 'f2': 0xbc00062c76ddcdf7feefbffff00000000001efdbc0000000000000000, 'keep_hero_flags': False},
-  'sarranid_footman': {'name': 'Dark Mech Pathetic Worm', 'plural': 'Dark Mech Pathetic Worms', 'flags': 36700162, 'inv': [itm_rp_bolts, itm_spiked_club, itm_fighting_pick, itm_boar_spear, itm_hunting_crossbow, itm_tab_shield_heater_a, itm_wrapping_boots, itm_rp_chain_boots, itm_rp_space_male_metallic, itm_rp_enviro_gloves, itm_rp_helm_skull_a], 'attrib': 38722077959, 'wp': 85667439246913615, 'skills': 79228162514264900543497371922, 'f1': 0x400000001124000000020000000000000001c00800000000000000000, 'f2': 0xbc00062c76ddcdf7feefbffff00000000001efdbc0000000000000000, 'keep_hero_flags': False},
-  'sarranid_guard': {'name': 'Dark Mech Damnation', 'plural': 'Dark Mech Damnations', 'flags': 40895490, 'inv': [itm_awlpike, itm_bastard_sword_b, itm_morningstar, itm_rp_sword_medieval_c, itm_tab_shield_heater_d, itm_coat_of_plates, itm_rp_chain_boots, itm_rp_drk_mech_mouth, itm_rp_black_greaves, itm_rp_black_armor, itm_rp_dark_mech_noble, itm_rp_shadboots, itm_rp_shad_arm, itm_rp_shadohelm, itm_rp_enviro_gloves, itm_rp_gas_mask, itm_rp_drkmch_exohed], 'attrib': 107441554695, 'wp': 157428880, 'skills': 71083625320377287720618571270239037551542546, 'f1': 0x800000001124000000020000000000000001c00800000000000000000, 'f2': 0xfc00062c76ddcdf7feefbffff00000000001efdbc0000000000000000, 'keep_hero_flags': False},
-  'sarranid_horseman': {'name': 'Dark Mech Chaos Mounted', 'plural': 'Dark Mech Chaos Mounts', 'flags': 57672706, 'inv': [itm_lance, itm_fighting_pick, itm_bastard_sword_a, itm_sword_medieval_b, itm_rp_sword_medieval_c_small, itm_tab_shield_heater_cav_a, itm_rp_black_greaves, itm_rp_black_armor, itm_rp_shad_arm, itm_rp_shadohelm, itm_rp_shadboots, itm_rp_gas_mask, itm_rp_drkmch_exohed, itm_rp_drkmch_charger], 'attrib': 85966718215, 'wp': 107069555, 'skills': 48782880121826461397641715591504322338226450, 'f1': 0x400000001124000000020000000000000001c00800000000000000000, 'f2': 0xbc00062c76ddcdf7feefbffff00000000001efdbc0000000000000000, 'keep_hero_flags': False},
-  'sarranid_infantry': {'name': 'Dark Mech Heretic', 'plural': 'Dark Mech Heretics', 'flags': 40894466, 'inv': [itm_pike, itm_fighting_pick, itm_bastard_sword_a, itm_sword_medieval_a, itm_sword_medieval_b_small, itm_tab_shield_heater_c, itm_rp_drk_mech_mouth, itm_rp_chain_boots, itm_rp_black_greaves, itm_rp_black_armor, itm_rp_shadohelm, itm_rp_shad_arm, itm_rp_shadboots, itm_rp_enviro_gloves, itm_rp_gas_mask, itm_rp_drkmch_exohed, itm_rp_space_leather_male], 'attrib': 85966718215, 'wp': 112308337, 'skills': 44601490397122331196369934350144295351091474, 'f1': 0x800000001124000000020000000000000001c00800000000000000000, 'f2': 0xbc00062c76ddcdf7feefbffff00000000001efdbc0000000000000000, 'keep_hero_flags': False},
-  'sarranid_mamluke': {'name': 'Dark Mech Destructor', 'plural': 'Dark Mech Destructor', 'flags': 66061314, 'inv': [itm_heavy_lance, itm_bastard_sword_b, itm_morningstar, itm_rp_sword_medieval_c, itm_tab_shield_heater_cav_b, itm_coat_of_plates, itm_leather_gloves, itm_mail_mittens, itm_rp_black_greaves, itm_rp_black_armor, itm_rp_dark_mech_noble, itm_rp_shadohelm, itm_rp_shadboots, itm_rp_shad_arm, itm_rp_gas_mask, itm_rp_drkmch_exohed, itm_rp_drkmch_charger], 'attrib': 107441554695, 'wp': 159537286, 'skills': 73871218470193694841473050318657676283740434, 'f1': 0x800000001124000000020000000000000001c00800000000000000000, 'f2': 0xfc00062c76ddcdf7feefbffff00000000001efdbc0000000000000000, 'keep_hero_flags': False},
-  'sarranid_master_archer': {'name': 'Dark Mech Heartless', 'plural': 'Dark Mech Heartless', 'flags': 82838530, 'inv': [itm_rp_bolts, itm_rp_arrows, itm_crossbow, itm_crossbow, itm_heavy_crossbow, itm_sword_medieval_b_small, itm_sword_medieval_a, itm_voulge, itm_tab_shield_heater_c, itm_rp_drkmchfem_a, itm_rp_chain_boots, itm_rp_black_greaves, itm_rp_drk_mech_mouth, itm_rp_drkmchfem_a, itm_rp_shadboots, itm_rp_space_leather_fem, itm_rp_dagsord, itm_rp_enviro_gloves, itm_rp_drkmch_fem_arm, itm_rp_drkmch_fem_plate_armor, itm_rp_drkmch_exohed, itm_rp_drkmchfem_a], 'attrib': 103146587407, 'wp': 142936619719780, 'skills': 22322523270019980684361029659432021684912402, 'f1': 0x800000001124000000020000000000000001c00800000000000000000, 'f2': 0xfc00062c76ddcdf7feefbffff00000000001efdbc0000000000000000, 'keep_hero_flags': False},
-  'sarranid_messenger': {'name': 'Dark Mech Messenger', 'plural': 'Dark Mech Messengers', 'flags': 95421442, 'inv': [itm_sword_medieval_a, itm_leather_jerkin, itm_leather_boots, itm_courser, itm_leather_gloves, itm_light_crossbow, itm_rp_bolts], 'attrib': 107441558791, 'wp': 160036261558633616, 'skills': 579355938385558531602743558418, 'f1': 0x400000001124000000020000000000000001c00800000000000000000, 'f2': 0xbc00062c76ddcdf7feefbffff00000000001efdbc0000000000000000, 'keep_hero_flags': False},
-  'sarranid_prison_guard': {'name': 'Prison Guard', 'plural': 'Prison Guards', 'flags': 40894466, 'inv': [itm_awlpike, itm_pike, itm_great_sword, itm_morningstar, itm_sword_medieval_b, itm_tab_shield_heater_c, itm_coat_of_plates, itm_plate_armor, itm_mail_chausses, itm_iron_greaves, itm_guard_helmet, itm_helmet_with_neckguard, itm_bascinet, itm_guard_helmet, itm_leather_gloves], 'attrib': 107441554695, 'wp': 153288564067677327, 'skills': 71083625320377287720618571270239037551542546, 'f1': 0x400000001124000000020000000000000001c00800000000000000000, 'f2': 0xbc00062c76ddcdf7feefbffff00000000001efdbc0000000000000000, 'keep_hero_flags': False},
-  'sarranid_recruit': {'name': 'Dark Mech Enslaved', 'plural': 'Dark Mech Slaves', 'flags': 7340034, 'inv': [itm_scythe, itm_hatchet, itm_pickaxe, itm_club, itm_stones, itm_tab_shield_heater_a, itm_wrapping_boots, itm_rp_slavechain, itm_rp_mech_hood, itm_rp_slavechain, itm_rp_slavechain], 'attrib': 17247241479, 'wp': 74382038999834699, 'skills': 79228162514264900543497371922, 'f1': 0x1124000000020000000000000001c00800000000000000000, 'f2': 0x7c00062c76ddcdf7feefbffff00000000001efdbc0000000000000000, 'keep_hero_flags': False},
-  'sarranid_skirmisher': {'name': 'Dark Mech Inflictor', 'plural': 'Dark Mech Inflictor', 'flags': 82837506, 'inv': [itm_rp_bolts, itm_light_crossbow, itm_hunting_crossbow, itm_dagger, itm_club, itm_voulge, itm_tab_shield_heater_a, itm_rp_drkmchfem_a, itm_rp_chain_boots, itm_rp_space_leather_fem, itm_rp_enviro_gloves, itm_rp_drkmch_fem_arm], 'attrib': 60196914439, 'wp': 102554837274678360, 'skills': 22300745198534663777823945754428582200869138, 'f1': 0x400000001124000000020000000000000001c00800000000000000000, 'f2': 0x7c00062c76ddcdf7feefbffff00000000001efdbc0000000000000000, 'keep_hero_flags': False},
-  'sarranid_veteran_footman': {'name': 'Dark Mech Deviant', 'plural': 'Dark Mech Deviants', 'flags': 36700162, 'inv': [itm_spear, itm_fighting_pick, itm_sword_medieval_b_small, itm_sword_medieval_a, itm_tab_shield_heater_b, itm_rp_chain_boots, itm_rp_space_leather_male, itm_rp_space_male_metallic, itm_rp_enviro_gloves, itm_rp_gas_mask, itm_rp_helm_skull_b], 'attrib': 60196914439, 'wp': 92362840, 'skills': 22300745198571267188905535878396799505924370, 'f1': 0x400000001124000000020000000000000001c00800000000000000000, 'f2': 0xbc00062c76ddcdf7feefbffff00000000001efdbc0000000000000000, 'keep_hero_flags': False},
   'sea_raider': {'name': 'Drunken Looter', 'plural': 'Drunken Looters', 'flags': 36700160, 'inv': [itm_spear, itm_cda_drunkht_a, itm_cda_drunkht_b, itm_cda_rog_boots_a, itm_cda_grotty_hood, itm_cda_dirty_tunic, itm_cda_sack_outfit, itm_cda_dirty_tunic, itm_cda_dirty_tunic, itm_cda_can_lthr_vest, itm_cda_can_lthr_vest, itm_mace_1, itm_dagger, itm_knife, itm_butchering_knife, itm_spiked_club, itm_club, itm_wooden_stick, itm_cda_rog_tunic], 'attrib': 68786849031, 'wp': 123977757296296048, 'skills': 47579641672355914244665861832680145348984832, 'f1': 0x400000001124000000020000000000000001c00800000000000000000, 'f2': 0xc710023084deeffffffffffff00000000001efff90000000000000000, 'keep_hero_flags': False},
   'spy_walker_2': {'name': 'Townswoman', 'plural': 'Townswomen', 'flags': 7340033, 'inv': [itm_woolen_hose, itm_cda_girl_hed_b, itm_cda_girl_hed, itm_cda_p_red_dress, itm_cda_p_blue_dress], 'attrib': 8657306887, 'wp': 49583629032007731, 'skills': 79228162514264900543497371922, 'f1': 0x1000000000000000000000000001c00000000000000000000, 'f2': 0x3bf0030067ff7fbffefff6dff00000000001f6dbf0000000000000000, 'keep_hero_flags': False},
   'steppe_bandit': {'name': 'Highway Man', 'plural': 'Highway Men', 'flags': 91227136, 'inv': [itm_winged_mace, itm_saddle_horse, itm_steppe_horse, itm_steppe_horse, itm_cartridges, itm_cartridges, itm_cartridges, itm_sword_medieval_c_small, itm_cda_flintlock_pistol, itm_cda_thief_boots, itm_cda_hway_outfit, itm_cda_black_suit, itm_cda_hway_outfit, itm_cda_highwayman, itm_cda_highwayman, itm_quarter_staff], 'attrib': 51606979847, 'wp': 130392835581427174515, 'skills': 16333553612536814176770463070397839441920, 'f1': 0x3c9003109207000000000000000000000001c80470000000000000000, 'f2': 0xb3f0061cd6d7ffbdf9df6ebee00000000001ffb7f0000000000000000, 'keep_hero_flags': False},
@@ -250,13 +203,19 @@ def apply_troop_extensions(troops):
   # 2. Insert tavern mercenaries right before mercenaries_end
   merc_idx = next(i for i, t in enumerate(troops) if t[0] == "mercenaries_end")
   troops[merc_idx:merc_idx] = MERCENARY_TROOPS
+  merc_idx2 = next(i for i, t in enumerate(troops) if t[0] == "mercenaries_end")
+  troops[merc_idx2:merc_idx2] = K6_MERC_SISTERS
 
   # 3. Insert outlaw/invader troops right before town_walker_1 (soldiers_end)
   sol_end_idx = next(i for i, t in enumerate(troops) if t[0] == "town_walker_1")
   troops[sol_end_idx:sol_end_idx] = INVADER_TROOPS
+  sol_end_idx2 = next(i for i, t in enumerate(troops) if t[0] == "town_walker_1")
+  troops[sol_end_idx2:sol_end_idx2] = K6_EXTRA_TROOPS
 
-  # 4. Apply Southern K6..K10 alien overhaul (Northern K1..K5 untouched)
-  apply_southern_k6_k10_overhaul(troops)
+  # 4. Apply K6 Order of the Pale Sands pure-human DD overhaul (K1..K5 untouched)
+  apply_k6_pale_sands_overhaul(troops)
+  # 5. Apply M2 alien kingdoms K7..K14 & 6 catastrophe roamer bosses
+  apply_m2_alien_troops(troops)
 
 
 def apply_merged_upgrades(troops):
@@ -268,7 +227,7 @@ def apply_merged_upgrades(troops):
   upgrade2(troops, "rp_merc_villain", "rp_tarusaur_rider", "rp_assassin_droid")
   upgrade2(troops, "rp_arachnibrian_monk", "rp_arachnibrian_monk_leader", "rp_mercenary_assassin")
   upgrade2(troops, "rp_mercenary_assassin", "rp_assassin_droid", "rp_mercenary_scorpion")
-  upgrade(troops, "rp_mercenary_horseman", "rp_tarusaur_rider")
+  upgrade2(troops, "rp_mercenary_horseman", "rp_tarusaur_rider", "rp_camel_rider")
   # DD mercenaries
   upgrade(troops, "dd_flagellant_fighter", "dd_witch_hunter_crossbowman")
   # DD plague/death invaders
@@ -303,275 +262,763 @@ def apply_merged_upgrades(troops):
   upgrade(troops, 'rp_k5_rhodok_veteran_crossbowman', 'rp_k5_rhodok_sharpshooter')
 
 
-def _set_face_skin(fc, skin_idx):
+# ---------------------------------------------------------------------------
+# K6: Order of the Pale Sands (100% pure-human DD religious order)
+# ---------------------------------------------------------------------------
+
+from header_skills import *
+
+
+def wp(x):
+  n = 0
+  n |= wp_one_handed(x)
+  n |= wp_two_handed(x)
+  n |= wp_polearm(x)
+  n |= wp_archery(x)
+  n |= wp_crossbow(x)
+  n |= wp_throwing(x)
+  return n
+
+
+def wp_melee(x):
+  n = 0
+  n |= wp_one_handed(x + 20)
+  n |= wp_two_handed(x)
+  n |= wp_polearm(x + 10)
+  return n
+
+
+knows_common = knows_riding_1|knows_trade_2|knows_inventory_management_2|knows_prisoner_management_1|knows_leadership_1
+def_attrib = str_7 | agi_5 | int_4 | cha_4
+
+
+from header_skills import *
+
+def wp(x):
+  return (wp_one_handed(x) | wp_two_handed(x) | wp_polearm(x) |
+          wp_archery(x) | wp_crossbow(x) | wp_throwing(x))
+
+def wp_melee(x):
+  return wp_one_handed(x + 20) | wp_two_handed(x) | wp_polearm(x + 10)
+
+knows_common = knows_riding_1 | knows_trade_2 | knows_inventory_management_2 | knows_prisoner_management_1 | knows_leadership_1
+def_attrib = str_7 | agi_5 | int_4 | cha_4
+
+
+def _k6_set_face_skin(fc, skin_idx):
   return (fc & ~(0x3F << 204)) | ((skin_idx & 0x3F) << 204)
 
 
-def _get_face_skin(fc):
+def _k6_get_face_skin(fc):
   return (fc >> 204) & 0x3F
 
 
-def _lock_female_alien_faces(t, idx_seed=0, randomize=False):
+def _k6_lock_human_male(t):
+  t[3] = (t[3] & ~0xF) | 0
+  if len(t) > 11 and _k6_get_face_skin(t[11]) > 7:
+    t[11] = _k6_set_face_skin(t[11], _k6_get_face_skin(t[11]) % 8)
+  if len(t) > 12 and t[12] != 0 and _k6_get_face_skin(t[12]) > 7:
+    t[12] = _k6_set_face_skin(t[12], _k6_get_face_skin(t[12]) % 8)
+
+
+def _k6_lock_human_female(t, idx_seed=0, randomize=False):
   t[3] = (t[3] & ~0xF) | tf_female
   while len(t) <= 12:
     t.append(0)
-  f1 = t[11]
+  f1 = t[11] if t[11] != 0 else 0x000000000000000100000000000000000000000000000000
   f2 = t[12]
   if randomize or (t[3] & tf_randomize_face) or (f2 != 0 and f2 != f1):
-    t[11] = _set_face_skin(f1, 6)
-    t[12] = _set_face_skin(f2 if f2 != 0 else f1, 11)
+    t[11] = _k6_set_face_skin(f1, 0)
+    t[12] = _k6_set_face_skin(f2 if f2 != 0 else f1, 4)
   else:
-    s_idx = 6 + (idx_seed % 6)
-    nf = _set_face_skin(f1, s_idx)
+    s_idx = idx_seed % 5
+    nf = _k6_set_face_skin(f1, s_idx)
     t[11] = nf
     t[12] = nf
 
 
-def _set_male_alien_skin(t):
-  t[3] = (t[3] & ~0xF) | 2
-  if len(t) > 11 and _get_face_skin(t[11]) > 8:
-    t[11] = _set_face_skin(t[11], _get_face_skin(t[11]) % 9)
-  if len(t) > 12 and t[12] != 0 and _get_face_skin(t[12]) > 8:
-    t[12] = _set_face_skin(t[12], _get_face_skin(t[12]) % 9)
+_K6_MALE_FACE_1 = 0x000000018000000136db6db6db6db6db00000000001db6db0000000000000000
+_K6_MALE_FACE_2 = 0x00000003bf0030037fffffff7fffffff00000000001fffff0000000000000000
+_K6_WOMAN_FACE_1 = 0x0000000000000001000000000000000000000000000000000000000000000000
+_K6_WOMAN_FACE_2 = 0x00000004000030037fffffff7fffffff00000000001fffff0000000000000000
+
+K6_MERC_SISTERS = [
+  ["k6_bandaged_sister", "Bandaged Sister", "Bandaged Sisters",
+   tf_female|tf_guarantee_boots|tf_guarantee_armor|tf_guarantee_helmet, 0, 0, fac_kingdom_6,
+   [itm_dd_head_wrappings, itm_dd_bandaged_fem, itm_dd_tattered_dress, itm_wrapping_boots, itm_sarranid_mace_1],
+   def_attrib|level(9), wp_melee(75), knows_common|knows_ironflesh_1|knows_athletics_2|knows_power_strike_1,
+   _K6_WOMAN_FACE_1, _K6_WOMAN_FACE_2],
+]
+
+K6_EXTRA_TROOPS = [
+  # Male mainline extra 5 nodes (fac_kingdom_6, skin=0)
+  ["k6_plague_doctor", "Plague Doctor", "Plague Doctors",
+   tf_guarantee_boots|tf_guarantee_armor|tf_guarantee_helmet|tf_guarantee_gloves|tf_guarantee_ranged|tf_guarantee_shield, 0, 0, fac_kingdom_6,
+   [itm_dd_plague_doctor, itm_dd_doctor_outfit, itm_dd_throwing_skull, itm_dd_silver_bolts, itm_dd_siege_crossbow, itm_dd_sickle_shield, itm_sarranid_boots_b, itm_leather_gloves, itm_arabian_sword_b],
+   def_attrib|level(19), wp_melee(105)|wp_crossbow(120), knows_common|knows_ironflesh_3|knows_power_strike_3|knows_power_throw_3|knows_shield_3|knows_athletics_3,
+   _K6_MALE_FACE_1, _K6_MALE_FACE_2],
+  ["k6_chief_physician", "Chief Plague Physician", "Chief Plague Physicians",
+   tf_guarantee_boots|tf_guarantee_armor|tf_guarantee_helmet|tf_guarantee_gloves|tf_guarantee_ranged, 0, 0, fac_kingdom_6,
+   [itm_dd_plague_doctor, itm_dd_doctor_outfit, itm_dd_the_the_book, itm_dd_throwing_skull, itm_dd_witch_crossbow, itm_dd_silver_bolts, itm_sarranid_boots_c, itm_mail_mittens, itm_arabian_sword_d],
+   def_attrib|level(25), wp_melee(125)|wp_crossbow(145)|wp_firearm(145), knows_common|knows_ironflesh_4|knows_power_strike_4|knows_power_throw_4|knows_athletics_4,
+   _K6_MALE_FACE_1, _K6_MALE_FACE_2],
+  ["k6_black_death_reaper", "Black Death Reaper", "Black Death Reapers",
+   tf_mounted|tf_guarantee_boots|tf_guarantee_armor|tf_guarantee_helmet|tf_guarantee_gloves|tf_guarantee_horse, 0, 0, fac_kingdom_6,
+   [itm_dd_black_death_hood, itm_dd_bone_winged_helmet, itm_dd_death_robe, itm_dd_scythe1, itm_dd_blood_hunter, itm_sarranid_boots_d, itm_lamellar_gauntlets],
+   def_attrib|level(27), wp_melee(150), knows_common|knows_riding_5|knows_ironflesh_5|knows_power_strike_5|knows_athletics_4,
+   _K6_MALE_FACE_1, _K6_MALE_FACE_2],
+  ["k6_witch_inquisitor", "Witch Inquisitor", "Witch Inquisitors",
+   tf_guarantee_boots|tf_guarantee_armor|tf_guarantee_helmet|tf_guarantee_gloves|tf_guarantee_ranged|tf_guarantee_shield, 0, 0, fac_kingdom_6,
+   [itm_dd_skull_byzantion, itm_dd_black_helmet, itm_dd_witch_hunter, itm_dd_witch_crossbow, itm_dd_silver_bolts, itm_dd_shield_bastard, itm_sarranid_boots_d, itm_mail_mittens, itm_arabian_sword_d],
+   def_attrib|level(25), wp_melee(125)|wp_crossbow(150)|wp_firearm(150), knows_common|knows_ironflesh_4|knows_power_strike_4|knows_shield_4|knows_athletics_4,
+   _K6_MALE_FACE_1, _K6_MALE_FACE_2],
+  ["k6_witch_outrider", "Witch Outrider", "Witch Outriders",
+   tf_mounted|tf_guarantee_boots|tf_guarantee_armor|tf_guarantee_helmet|tf_guarantee_gloves|tf_guarantee_horse|tf_guarantee_shield, 0, 0, fac_kingdom_6,
+   [itm_dd_skull_byzantion, itm_dd_witch_hunter, itm_dd_witch_courser, itm_dd_shield_bastard, itm_sarranid_boots_c, itm_mail_mittens, itm_sarranid_cavalry_sword],
+   def_attrib|level(20), wp_melee(115), knows_common|knows_riding_4|knows_ironflesh_3|knows_power_strike_3|knows_shield_3,
+   _K6_MALE_FACE_1, _K6_MALE_FACE_2],
+
+  # Female Quarantine Sister branch (5 upgraded nodes, pure tf_female + human female faces 0..4)
+  ["k6_blood_rose_sister", "Blood Rose Sister", "Blood Rose Sisters",
+   tf_female|tf_guarantee_boots|tf_guarantee_armor|tf_guarantee_helmet, 0, 0, fac_kingdom_6,
+   [itm_dd_pilgrim_hood, itm_dd_dark_rose_dress, itm_dd_fem_lion, itm_dd_throwing_sickle, itm_sarranid_boots_a, itm_arabian_sword_a],
+   def_attrib|level(14), wp_melee(95), knows_common|knows_ironflesh_2|knows_power_strike_2|knows_power_throw_2|knows_athletics_3,
+   _K6_WOMAN_FACE_1, _K6_WOMAN_FACE_2],
+  ["k6_crimson_lion_sister", "Crimson Lion Sister", "Crimson Lion Sisters",
+   tf_female|tf_guarantee_boots|tf_guarantee_armor|tf_guarantee_helmet|tf_guarantee_gloves|tf_guarantee_shield, 0, 0, fac_kingdom_6,
+   [itm_dd_byzantion_helmet_a, itm_dd_fem_lion_sleeve, itm_dd_sickle_shield, itm_sarranid_boots_b, itm_leather_gloves, itm_arabian_sword_b],
+   def_attrib|level(19), wp_melee(115), knows_common|knows_ironflesh_3|knows_power_strike_3|knows_shield_3|knows_athletics_4,
+   _K6_WOMAN_FACE_1, _K6_WOMAN_FACE_2],
+  ["k6_resown_sister", "Resown Sister", "Resown Sisters",
+   tf_female|tf_guarantee_boots|tf_guarantee_armor|tf_guarantee_helmet, 0, 0, fac_kingdom_6,
+   [itm_dd_pilgrim_hood, itm_dd_resown_dress, itm_dd_throwing_sickle, itm_sarranid_boots_a, itm_arabian_sword_a],
+   def_attrib|level(14), wp_melee(95), knows_common|knows_ironflesh_2|knows_power_strike_2|knows_power_throw_2|knows_athletics_3,
+   _K6_WOMAN_FACE_1, _K6_WOMAN_FACE_2],
+  ["k6_mail_sister", "Mail Quarantine Sister", "Mail Quarantine Sisters",
+   tf_female|tf_guarantee_boots|tf_guarantee_armor|tf_guarantee_helmet|tf_guarantee_gloves|tf_guarantee_shield, 0, 0, fac_kingdom_6,
+   [itm_dd_byzantion_helmet_a, itm_dd_fem_mail, itm_dd_sickle_shield, itm_sarranid_boots_b, itm_leather_gloves, itm_arabian_sword_b],
+   def_attrib|level(19), wp_melee(115), knows_common|knows_ironflesh_3|knows_power_strike_3|knows_shield_3|knows_athletics_4,
+   _K6_WOMAN_FACE_1, _K6_WOMAN_FACE_2],
+  ["k6_relic_inquisitor_sister", "Relic Inquisitor Sister", "Relic Inquisitor Sisters",
+   tf_female|tf_guarantee_boots|tf_guarantee_armor|tf_guarantee_helmet|tf_guarantee_gloves|tf_guarantee_shield, 0, 0, fac_kingdom_6,
+   [itm_dd_black_death_hood, itm_dd_fem_mail_sleev, itm_dd_great_bardiche, itm_dd_shield_bastard, itm_sarranid_boots_c, itm_mail_mittens, itm_arabian_sword_d],
+   def_attrib|level(24), wp_melee(135), knows_common|knows_ironflesh_4|knows_power_strike_4|knows_shield_4|knows_athletics_5,
+   _K6_WOMAN_FACE_1, _K6_WOMAN_FACE_2],
+]
 
 
-def _replace_inv_items(inv, remove_set, add_list):
-  out = [x for x in inv if x not in remove_set]
-  for x in add_list:
-    if x not in out:
-      out.append(x)
-  return out
-
-
-def apply_southern_k6_k10_overhaul(troops):
-  # Medieval items to purge from specific K6..K10 troops
-  _k6_lord_rm = {itm_rich_outfit, itm_nasal_helmet, itm_courtly_outfit, itm_gambeson, itm_mail_hauberk}
-  _k7_med_rm = {
-      itm_nordic_helmet, itm_spiked_helmet, itm_courtly_outfit, itm_heraldic_mail_with_surcoat,
-      itm_fur_coat, itm_rich_outfit, itm_lamellar_armor, itm_lamellar_vest, itm_short_tunic,
-      itm_mail_hauberk, itm_rawhide_coat, itm_nomad_armor, itm_leather_vest, itm_leather_jerkin,
-      itm_studded_leather_coat, itm_banded_armor,
-  }
-  _k8_med_rm = {
-      itm_tribal_warrior_outfit, itm_leather_jerkin, itm_lamellar_vest, itm_lamellar_armor,
-      itm_khergit_guard_helmet, itm_khergit_cavalry_helmet, itm_leather_warrior_cap,
-  }
-  _k9_med_rm = {
-      itm_cuir_bouilli, itm_leather_jerkin, itm_mail_hauberk, itm_heraldic_mail_with_tabard,
-      itm_nordic_helmet, itm_spiked_helmet,
-  }
-  _k10_med_rm = {
-      itm_tabard, itm_heraldic_mail_with_surcoat, itm_heraldic_mail_with_tabard,
-      itm_short_tunic, itm_mail_and_plate, itm_leather_jacket, itm_leather_jerkin,
-      itm_shirt, itm_coarse_tunic, itm_ragged_outfit, itm_gambeson, itm_byrnie,
-      itm_banded_armor, itm_padded_leather, itm_mail_hauberk,
-  }
-  _k6_aux_rm = {
-      itm_coat_of_plates, itm_plate_armor, itm_guard_helmet, itm_helmet_with_neckguard,
-      itm_bascinet, itm_leather_jerkin, itm_padded_cloth, itm_padded_coif,
-      itm_nasal_helmet, itm_footman_helmet,
-  }
-
-  # K7 Funguian regular troop tiered RP body armor map
-  _k7_reg_armors = {
-      "rp_k2_vaegir_recruit": [itm_rp_brwn_gwn, itm_rp_poncho_a],
-      "rp_k2_vaegir_footman": [itm_rp_poncho_a, itm_rp_tribal_mart_outfit],
-      "rp_k2_vaegir_skirmisher": [itm_rp_merc_padded, itm_rp_tribal_mart_outfit],
-      "rp_k2_vaegir_archer": [itm_rp_merc_padded, itm_rp_sw_arm_vest],
-      "rp_k2_vaegir_veteran": [itm_rp_merc_padded, itm_rp_rep_pad_coat, itm_rp_sw_arm_vest],
-      "rp_k2_vaegir_marksman": [itm_rp_rep_pad_coat, itm_rp_sw_arm_vest, itm_rp_merc_pad_full],
-      "rp_k2_vaegir_infantry": [itm_rp_rep_pad_coat, itm_rp_alien_brigand, itm_rp_merc_pad_full],
-      "rp_k2_vaegir_horseman": [itm_rp_rep_pad_coat, itm_rp_alien_brigand, itm_rp_jellfish_armor],
-      "rp_k2_vaegir_guard": [itm_rp_jellfish_armor, itm_rp_alien_brigand, itm_rp_armure_samurai01],
-      "rp_k2_vaegir_knight": [itm_rp_jellfish_armor, itm_rp_alien_brigand, itm_rp_armure_samurai01],
-  }
-
-  # Castle seneschals (castle_41..48) -> kingdom 6..10
-  _castle_k = {
-      "castle_41_seneschal": 7, "castle_42_seneschal": 7,
-      "castle_43_seneschal": 9, "castle_44_seneschal": 8,
-      "castle_45_seneschal": 6, "castle_46_seneschal": 6,
-      "castle_47_seneschal": 10, "castle_48_seneschal": 8,
-  }
-  # Southern village elders (village_91..110; village_90 Jamiche is Northern K5!)
-  _village_k = {
-      "village_91_elder": 6, "village_92_elder": 6,
-      "village_93_elder": 7, "village_94_elder": 7, "village_95_elder": 7,
-      "village_96_elder": 10, "village_97_elder": 7, "village_98_elder": 10,
-      "village_99_elder": 9, "village_100_elder": 9, "village_101_elder": 8,
-      "village_102_elder": 7, "village_103_elder": 8, "village_104_elder": 9,
-      "village_105_elder": 8, "village_106_elder": 6, "village_107_elder": 8,
-      "village_108_elder": 6, "village_109_elder": 6, "village_110_elder": 6,
-  }
-  _seneschal_gear = {
-      6: [itm_rp_dark_mech_noble, itm_rp_drk_mech_mouth, itm_rp_chain_boots],
-      7: [itm_rp_brwn_gwn, itm_rp_mushroom_two_head_red, itm_rp_red_fungu_boots],
-      8: [itm_rp_chief_armor, itm_rp_ancest_chief_hd, itm_rp_cowboy_boots],
-      9: [itm_rp_white_envosuit, itm_rp_trop_comhelm, itm_rp_enviro_boots],
-      10: [itm_rp_termite_arm_hvy, itm_rp_termite_c, itm_rp_termite_feet],
-  }
-  _elder_gear = {
-      6: [itm_rp_space_male_outfit_blak, itm_rp_mech_hood, itm_rp_chain_boots],
-      7: [itm_rp_poncho_a, itm_rp_mushroom_one, itm_rp_red_fungu_boots],
-      8: [itm_rp_ancest_war_fit, itm_rp_ancest_hd_a, itm_rp_cowboy_boots],
-      9: [itm_rp_space_male_outfit_grey, itm_rp_space_helm, itm_rp_enviro_boots],
-      10: [itm_rp_tribal_mart_outfit, itm_rp_termite_a, itm_rp_termite_feet],
+def apply_k6_pale_sands_overhaul(troops):
+  # 10 native sarranid_* regular slots -> K6 Order of the Pale Sands male mainline
+  _k6_regulars = {
+    "sarranid_recruit": (
+      "Oasis Pilgrim", "Oasis Pilgrims",
+      tf_guarantee_boots|tf_guarantee_armor|tf_guarantee_helmet,
+      [itm_dd_head_wrappings, itm_dd_straw_arm, itm_dd_clergy_robe, itm_wrapping_boots, itm_sickle, itm_sarranid_mace_1],
+      def_attrib|level(4), wp_melee(60), knows_common|knows_athletics_1,
+    ),
+    "sarranid_footman": (
+      "Flagellant Ascetic", "Flagellant Ascetics",
+      tf_guarantee_boots|tf_guarantee_armor|tf_guarantee_helmet,
+      [itm_dd_plague_hood, itm_dd_flagellant_body, itm_dd_throwing_sickle, itm_wrapping_boots, itm_sarranid_mace_1, itm_sarranid_axe_a],
+      def_attrib|level(9), wp_melee(80), knows_common|knows_ironflesh_1|knows_power_strike_2|knows_power_throw_2|knows_athletics_2,
+    ),
+    "sarranid_veteran_footman": (
+      "Flagellant Martyr", "Flagellant Martyrs",
+      tf_guarantee_boots|tf_guarantee_armor|tf_guarantee_helmet|tf_guarantee_shield,
+      [itm_dd_plague_hood, itm_dd_flagellant_outfit, itm_dd_shortened_military_scythe, itm_dd_throwing_sickle, itm_dd_sickle_shield, itm_sarranid_boots_a, itm_sarranid_axe_a],
+      def_attrib|level(14), wp_melee(95), knows_common|knows_ironflesh_2|knows_power_strike_3|knows_power_throw_2|knows_shield_2|knows_athletics_3,
+    ),
+    "sarranid_infantry": (
+      "Horse-Head Zealot", "Horse-Head Zealots",
+      tf_guarantee_boots|tf_guarantee_armor|tf_guarantee_helmet|tf_guarantee_gloves,
+      [itm_dd_horse_head_mask, itm_dd_wood_plate_armor, itm_dd_sword_two_handed_b, itm_dd_throwing_skull, itm_sarranid_boots_b, itm_leather_gloves],
+      def_attrib|level(19), wp_melee(115), knows_common|knows_ironflesh_3|knows_power_strike_4|knows_power_throw_3|knows_athletics_3,
+    ),
+    "sarranid_guard": (
+      "Black Executioner", "Black Executioners",
+      tf_guarantee_boots|tf_guarantee_armor|tf_guarantee_helmet|tf_guarantee_gloves,
+      [itm_dd_black_helmet, itm_dd_black_armor, itm_dd_sword_two_handed_a, itm_dd_great_bardiche, itm_sarranid_boots_d, itm_lamellar_gauntlets],
+      def_attrib|level(25), wp_melee(140), knows_common|knows_ironflesh_5|knows_power_strike_5|knows_athletics_4,
+    ),
+    "sarranid_skirmisher": (
+      "Order Pilgrim Guard", "Order Pilgrim Guards",
+      tf_guarantee_boots|tf_guarantee_armor|tf_guarantee_helmet|tf_guarantee_ranged,
+      [itm_dd_pilgrim_hood, itm_dd_clergy_shirt, itm_dd_pilgrim_disguise, itm_sarranid_boots_a, itm_arabian_sword_a, itm_light_crossbow, itm_bolts],
+      def_attrib|level(9), wp_melee(75)|wp_crossbow(85), knows_common|knows_athletics_2|knows_ironflesh_1,
+    ),
+    "sarranid_archer": (
+      "Quarantine Crossbowman", "Quarantine Crossbowmen",
+      tf_guarantee_boots|tf_guarantee_armor|tf_guarantee_helmet|tf_guarantee_ranged,
+      [itm_dd_byzantion_helmet_a, itm_dd_red_rich, itm_dd_siege_crossbow, itm_bolts, itm_sarranid_boots_b, itm_arabian_sword_a],
+      def_attrib|level(14), wp_melee(85)|wp_crossbow(110), knows_common|knows_ironflesh_2|knows_power_strike_2|knows_athletics_2,
+    ),
+    "sarranid_master_archer": (
+      "Witch Hunter Crossbowman", "Witch Hunter Crossbowmen",
+      tf_guarantee_boots|tf_guarantee_armor|tf_guarantee_helmet|tf_guarantee_gloves|tf_guarantee_ranged,
+      [itm_dd_skull_byzantion, itm_dd_witch_hunter, itm_dd_witch_crossbow, itm_dd_silver_bolts, itm_sarranid_boots_c, itm_leather_gloves, itm_arabian_sword_b],
+      def_attrib|level(20), wp_melee(105)|wp_crossbow(135)|wp_firearm(135), knows_common|knows_ironflesh_3|knows_power_strike_3|knows_athletics_3,
+    ),
+    "sarranid_horseman": (
+      "Desert Corpse Collector", "Desert Corpse Collectors",
+      tf_mounted|tf_guarantee_boots|tf_guarantee_armor|tf_guarantee_helmet|tf_guarantee_horse,
+      [itm_dd_skull_fur, itm_dd_wood_plate_armor, itm_dd_red_rich, itm_dd_throwing_skull, itm_sarranid_boots_b, itm_arabian_horse_a, itm_sarranid_axe_b],
+      def_attrib|level(14), wp_melee(95), knows_common|knows_riding_3|knows_ironflesh_2|knows_power_strike_2|knows_power_throw_2,
+    ),
+    "sarranid_mamluke": (
+      "Bone Inquisitor Knight", "Bone Inquisitor Knights",
+      tf_mounted|tf_guarantee_boots|tf_guarantee_armor|tf_guarantee_helmet|tf_guarantee_gloves|tf_guarantee_horse|tf_guarantee_shield,
+      [itm_dd_bone_helmet, itm_dd_bone_winged_helmet, itm_dd_black_armor, itm_dd_blood_hunter, itm_dd_shield_bastard, itm_sarranid_boots_d, itm_lamellar_gauntlets, itm_sarranid_cavalry_sword, itm_dd_sword_two_handed_a],
+      def_attrib|level(26), wp_melee(145), knows_common|knows_riding_5|knows_ironflesh_5|knows_power_strike_5|knows_shield_4,
+    ),
   }
 
-  _k_kings = {"kingdom_6_lord", "kingdom_7_lord", "kingdom_8_lord", "kingdom_9_lord", "kingdom_10_lord"}
-  _k_lords = {f"knight_6_{i}" for i in range(1, 21)}
-  _k_ladies = {f"kingdom_6_lady_{i}": i for i in range(1, 21)}
-  _walker_f = {"rp_k6_walker_f", "rp_k7_walker_f", "rp_k8_walker_f", "rp_k9_walker_f", "rp_k10_walker_f"}
-  _south_town_prefixes = ("town_19_", "town_20_", "town_21_", "town_22_", "town_23_")
+  _lord_helmets = [itm_dd_bone_winged_helmet, itm_dd_black_helmet, itm_dd_plague_doctor, itm_dd_skull_byzantion]
+  _lord_armors = [itm_dd_black_armor, itm_dd_witch_hunter, itm_dd_death_robe]
+  _lord_horses = [itm_dd_blood_hunter, itm_dd_witch_courser]
+  _lord_weapons = [itm_dd_sword_two_handed_a, itm_sarranid_cavalry_sword]
+  _lady_dresses = [itm_dd_dark_rose_dress, itm_dd_resown_dress, itm_dd_tattered_dress]
+  _k6_town_prefixes = ("town_19_", "town_20_", "town_21_", "town_22_")
+  _k6_castle_seneschals = {f"castle_{i}_seneschal" for i in range(41, 49)}
+  _k6_village_elders = {f"village_{i}_elder" for i in range(91, 111)}
+  _k6_lord_ids = {f"knight_6_{i}": i for i in range(1, 21)}
+  _k6_lady_ids = {f"kingdom_6_lady_{i}": i for i in range(1, 21)}
 
   for idx, t in enumerate(troops):
     tid = t[0]
 
-    # A. 5 Southern Kings + 20 Southern Lords -> skin=2 + gear cleanup
-    if tid in _k_kings or tid in _k_lords:
-      _set_male_alien_skin(t)
-      if tid == "kingdom_6_lord":
-        t[7] = _replace_inv_items(t[7], _k6_lord_rm, [itm_rp_drkmch_exohed, itm_rp_dark_mech_noble])
-      elif tid in ("knight_6_1", "knight_6_2", "knight_6_3", "knight_6_4"):
-        t[7] = _replace_inv_items(t[7], _k6_lord_rm, [])
-      elif tid == "kingdom_7_lord":
-        t[7] = _replace_inv_items(t[7], _k7_med_rm, [itm_rp_armure_samurai01, itm_rp_jellfish_armor])
-      elif tid in ("knight_6_5", "knight_6_6", "knight_6_7", "knight_6_8"):
-        t[7] = _replace_inv_items(t[7], _k7_med_rm, [itm_rp_jellfish_armor, itm_rp_alien_brigand, itm_rp_armure_samurai01])
-      elif tid == "kingdom_9_lord":
-        t[7] = _replace_inv_items(t[7], _k9_med_rm, [itm_rp_trop_comsuit])
-      elif tid in ("knight_6_17", "knight_6_18", "knight_6_19", "knight_6_20"):
-        t[7] = _replace_inv_items(t[7], _k10_med_rm, [itm_rp_termite_arm_hvy, itm_rp_termite_arm, itm_rp_alien_brigand])
+    # 1. K6 Regulars (10 native sarranid_* slots)
+    if tid in _k6_regulars:
+      nm, pl, fl, inv, att, wp_val, skl = _k6_regulars[tid]
+      t[1] = nm
+      t[2] = pl
+      t[3] = fl
+      t[6] = fac_kingdom_6
+      t[7] = list(inv)
+      t[8] = att
+      t[9] = wp_val
+      t[10] = skl
+      _k6_lock_human_male(t)
       continue
 
-    # B. 20 Southern Ladies -> skin=1, face1/face2 skin locked in 6..11
-    if tid in _k_ladies:
-      _lock_female_alien_faces(t, idx_seed=_k_ladies[tid] - 1, randomize=False)
+    # 2. K6 King (Grand Inquisitor Hakim)
+    if tid == "kingdom_6_lord":
+      t[1] = "Grand Inquisitor Hakim"
+      t[2] = "Hakim"
+      t[6] = fac_kingdom_6
+      t[7] = [itm_dd_headless, itm_dd_black_armor, itm_dd_scythe1, itm_dd_blood_hunter, itm_sarranid_boots_d, itm_lamellar_gauntlets]
+      t[10] = t[10] | knows_leadership_8 | knows_trainer_6
+      _k6_lock_human_male(t)
       continue
 
-    # B2. K6 Pretender (Arwa) -> Dark Mech female alien (skin=1, face 6..11, RP armor/helm)
+    # 3. K6 20 Lords (knight_6_1..20)
+    if tid in _k6_lord_ids:
+      n = _k6_lord_ids[tid] - 1
+      t[6] = fac_kingdom_6
+      t[7] = [
+        _lord_helmets[n % len(_lord_helmets)],
+        _lord_armors[n % len(_lord_armors)],
+        _lord_horses[n % len(_lord_horses)],
+        _lord_weapons[n % len(_lord_weapons)],
+        itm_dd_shield_bastard,
+        itm_sarranid_boots_d,
+        itm_lamellar_gauntlets,
+      ]
+      _k6_lock_human_male(t)
+      continue
+
+    # 4. K6 20 Ladies (kingdom_6_lady_1..20)
+    if tid in _k6_lady_ids:
+      n = _k6_lady_ids[tid] - 1
+      t[6] = fac_kingdom_6
+      t[7] = [_lady_dresses[n % len(_lady_dresses)], itm_sarranid_head_cloth, itm_sarranid_boots_a]
+      _k6_lock_human_female(t, idx_seed=n, randomize=False)
+      continue
+
+    # 5. K6 Pretender (Arwa)
     if tid == "kingdom_6_pretender":
-      _lock_female_alien_faces(t, idx_seed=3, randomize=False)
-      t[7] = _replace_inv_items(
-          t[7],
-          {itm_sarranid_mail_shirt, itm_sarranid_boots_c},
-          [itm_rp_drkmch_fem_plate_armor, itm_rp_drkmchfem_a, itm_rp_shadboots],
-      )
+      t[6] = fac_kingdom_6
+      t[7] = [itm_dd_dark_rose_dress, itm_dd_resown_dress, itm_sarranid_head_cloth, itm_sarranid_boots_b, itm_arabian_horse_b, itm_arabian_sword_d]
+      _k6_lock_human_female(t, idx_seed=2, randomize=False)
       continue
 
-    # C. Southern alien female walkers
-    if tid in _walker_f:
-      _lock_female_alien_faces(t, idx_seed=idx, randomize=True)
-      continue
-
-    # D. town_19..23 static NPCs: lock female faces to 6..11
-    if tid.startswith(_south_town_prefixes):
-      if (t[3] & 0xF) == tf_female:
-        _lock_female_alien_faces(t, idx_seed=idx, randomize=True)
-      else:
-        _set_male_alien_skin(t)
-      continue
-
-    # E. K6 regulars & aux (sarranid_*)
-    if tid in ("sarranid_skirmisher", "sarranid_archer", "sarranid_master_archer"):
-      # RP K1 Dark Mech ranged line wears female armor meshes (drkmch_fem_arm / space_leather_fem)
-      _lock_female_alien_faces(t, idx_seed=idx, randomize=True)
-    elif tid in ("sarranid_guard", "sarranid_mamluke"):
-      t[7] = _replace_inv_items(t[7], {itm_coat_of_plates}, [])
-    elif tid in ("sarranid_prison_guard", "sarranid_castle_guard"):
-      _set_male_alien_skin(t)
-      t[3] |= tf_guarantee_helmet | tf_guarantee_armor
-      t[7] = _replace_inv_items(t[7], _k6_aux_rm, [itm_rp_drkmch_exohed, itm_rp_shadohelm, itm_rp_dark_mech_noble, itm_rp_shad_arm])
+    # 6. K6 Auxiliaries & Citizens & Desert Bandit
+    if tid in ("sarranid_prison_guard", "sarranid_castle_guard"):
+      _k6_lock_human_male(t)
+      t[3] |= tf_guarantee_helmet | tf_guarantee_armor | tf_guarantee_boots
+      t[7] = [itm_dd_byzantion_helmet_a, itm_dd_black_helmet, itm_dd_wood_plate_armor, itm_dd_witch_hunter, itm_dd_sickle_shield, itm_sarranid_boots_c, itm_arabian_sword_b]
     elif tid in ("sarranid_messenger", "sarranid_deserter"):
-      _set_male_alien_skin(t)
-      t[3] |= tf_guarantee_helmet | tf_guarantee_armor
-      t[7] = _replace_inv_items(t[7], _k6_aux_rm, [itm_rp_gas_mask, itm_rp_mech_hood, itm_rp_space_leather_male, itm_rp_space_male_outfit_blak])
+      _k6_lock_human_male(t)
+      t[3] |= tf_guarantee_helmet | tf_guarantee_armor | tf_guarantee_boots
+      t[7] = [itm_dd_pilgrim_hood, itm_dd_plague_hood, itm_dd_clergy_shirt, itm_dd_pilgrim_disguise, itm_sarranid_boots_a, itm_arabian_sword_a]
     elif tid == "sarranid_merchant":
-      _set_male_alien_skin(t)
+      _k6_lock_human_male(t)
       t[3] |= tf_guarantee_helmet | tf_guarantee_armor | tf_guarantee_boots
-      t[7] = [itm_sword_two_handed_a, itm_rp_dark_mech_noble, itm_rp_drk_mech_mouth, itm_rp_chain_boots]
+      t[7] = [itm_dd_pilgrim_hood, itm_dd_red_rich, itm_sarranid_boots_b, itm_arabian_sword_a]
     elif tid == "sarranid_townsman":
-      _set_male_alien_skin(t)
+      _k6_lock_human_male(t)
       t[3] |= tf_guarantee_helmet | tf_guarantee_armor | tf_guarantee_boots
-      t[7] = [itm_rp_mech_hood, itm_rp_gas_mask, itm_rp_drk_mech_mouth, itm_rp_space_leather_male, itm_rp_space_male_outfit_blak, itm_rp_chain_boots, itm_rp_shadboots]
+      t[7] = [itm_dd_head_wrappings, itm_dd_pilgrim_hood, itm_dd_clergy_robe, itm_dd_clergy_shirt, itm_dd_pilgrim_disguise, itm_wrapping_boots, itm_sarranid_boots_a]
     elif tid == "sarranid_townswoman":
-      _lock_female_alien_faces(t, idx_seed=idx, randomize=True)
+      _k6_lock_human_female(t, idx_seed=idx, randomize=True)
+      t[3] |= tf_guarantee_armor | tf_guarantee_boots
+      t[7] = [itm_dd_tattered_dress, itm_dd_resown_dress, itm_dd_dark_rose_dress, itm_sarranid_head_cloth, itm_wrapping_boots, itm_sarranid_boots_a]
+    elif tid == "desert_bandit":
+      _k6_lock_human_male(t)
+      t[3] |= tf_guarantee_helmet | tf_guarantee_armor | tf_guarantee_boots | tf_guarantee_horse | tf_mounted
+      t[7] = [itm_dd_head_wrappings, itm_dd_plague_hood, itm_dd_flagellant_body, itm_dd_clergy_robe, itm_dd_throwing_sickle, itm_sarranid_boots_a, itm_arabian_horse_a, itm_arabian_sword_a, itm_sarranid_axe_a]
+    elif tid.startswith(_k6_town_prefixes):
+      if (t[3] & 0xF) == tf_female:
+        _k6_lock_human_female(t, idx_seed=idx, randomize=True)
+        t[3] |= tf_guarantee_armor | tf_guarantee_boots
+        t[7] = [itm_dd_resown_dress, itm_dd_dark_rose_dress, itm_sarranid_head_cloth, itm_sarranid_boots_a]
+      else:
+        _k6_lock_human_male(t)
+        t[3] |= tf_guarantee_helmet | tf_guarantee_armor | tf_guarantee_boots
+        t[7] = [itm_dd_pilgrim_hood, itm_dd_clergy_robe, itm_dd_red_rich, itm_sarranid_boots_b]
+    elif tid in _k6_castle_seneschals:
+      _k6_lock_human_male(t)
       t[3] |= tf_guarantee_helmet | tf_guarantee_armor | tf_guarantee_boots
-      t[7] = [itm_rp_drkmchfem_a, itm_rp_mech_hood, itm_rp_space_leather_fem, itm_rp_space_fem_blak, itm_rp_chain_boots, itm_rp_shadboots]
-
-    # F. K7 Funguian regulars & aux
-    elif tid in _k7_reg_armors:
-      _set_male_alien_skin(t)
-      t[7] = _replace_inv_items(t[7], _k7_med_rm, _k7_reg_armors[tid])
-    elif tid in ("rp_k2_vaegir_prison_guard", "rp_k2_vaegir_castle_guard"):
-      _set_male_alien_skin(t)
-      t[3] |= tf_guarantee_helmet | tf_guarantee_armor
-      t[7] = _replace_inv_items(t[7], _k7_med_rm, [itm_rp_mushroom_two_head_red, itm_rp_mushroom_two_head_green, itm_rp_jellfish_armor, itm_rp_alien_brigand])
-    elif tid in ("rp_k2_vaegir_messenger", "rp_k2_vaegir_deserter"):
-      _set_male_alien_skin(t)
-      t[3] |= tf_guarantee_helmet | tf_guarantee_armor
-      t[7] = _replace_inv_items(t[7], _k7_med_rm, [itm_rp_mushroom_one, itm_rp_merc_padded, itm_rp_poncho_a])
-
-    # G. K8 Ancestral regulars & aux
-    elif tid in ("rp_k3_khergit_horse_archer", "rp_k3_khergit_veteran_horse_archer"):
-      _set_male_alien_skin(t)
-      t[7] = _replace_inv_items(t[7], _k8_med_rm, [itm_rp_ancest_war_fit, itm_rp_ancest_fleg, itm_rp_bufwarbod])
-    elif tid in ("rp_k3_khergit_prison_guard", "rp_k3_khergit_castle_guard"):
-      _set_male_alien_skin(t)
-      t[3] |= tf_guarantee_helmet | tf_guarantee_armor
-      t[7] = _replace_inv_items(t[7], _k8_med_rm, [itm_rp_ancest_chief_hd, itm_rp_ancest_hd_a, itm_rp_chief_armor, itm_rp_bufwarbod])
-    elif tid in ("rp_k3_khergit_messenger", "rp_k3_khergit_deserter"):
-      _set_male_alien_skin(t)
-      t[3] |= tf_guarantee_helmet | tf_guarantee_armor
-      t[7] = _replace_inv_items(t[7], _k8_med_rm, [itm_rp_ancest_hd_a, itm_rp_ancest_war_fit, itm_rp_bufskin_jak])
-
-    # H. K9 Space Federation regulars & aux
-    elif tid == "rp_k4_nord_archer":
-      _set_male_alien_skin(t)
-      t[7] = _replace_inv_items(t[7], _k9_med_rm, [])
-    elif tid == "rp_k4_nord_champion":
-      # Space Sister wears itm_rp_trop_comfem (female mesh) -> skin=1 + RP alien female face 6..11
-      _lock_female_alien_faces(t, idx_seed=idx, randomize=True)
-    elif tid in ("rp_k4_nord_prison_guard", "rp_k4_nord_castle_guard"):
-      _set_male_alien_skin(t)
-      t[3] |= tf_guarantee_helmet | tf_guarantee_armor
-      t[7] = _replace_inv_items(t[7], _k9_med_rm, [itm_rp_trop_comhelm, itm_rp_space_helm, itm_rp_trop_comsuit, itm_rp_white_envosuit])
-    elif tid in ("rp_k4_nord_messenger", "rp_k4_nord_deserter"):
-      _set_male_alien_skin(t)
-      t[3] |= tf_guarantee_helmet | tf_guarantee_armor
-      t[7] = _replace_inv_items(t[7], _k9_med_rm, [itm_rp_space_helm, itm_rp_white_envosuit, itm_rp_space_male_outfit_grey])
-
-    # I. K10 Termite Colony regulars & aux
-    elif tid in (
-        "rp_k5_rhodok_tribesman", "rp_k5_rhodok_spearman", "rp_k5_rhodok_trained_spearman",
-        "rp_k5_rhodok_veteran_spearman", "rp_k5_rhodok_sergeant",
-        "rp_k5_rhodok_crossbowman", "rp_k5_rhodok_trained_crossbowman",
-        "rp_k5_rhodok_veteran_crossbowman", "rp_k5_rhodok_sharpshooter",
-    ):
-      _set_male_alien_skin(t)
-      extra = []
-      if tid == "rp_k5_rhodok_veteran_crossbowman":
-        extra = [itm_rp_tribal_mart_outfit]
-      elif tid == "rp_k5_rhodok_sharpshooter":
-        extra = [itm_rp_termite_arm_hvy]
-      t[7] = _replace_inv_items(t[7], _k10_med_rm, extra)
-    elif tid in ("rp_k5_rhodok_prison_guard", "rp_k5_rhodok_castle_guard"):
-      _set_male_alien_skin(t)
-      t[3] |= tf_guarantee_helmet | tf_guarantee_armor
-      t[7] = _replace_inv_items(t[7], _k10_med_rm, [itm_rp_termite_c, itm_rp_termite_arm_hvy, itm_rp_alien_brigand])
-    elif tid in ("rp_k5_rhodok_messenger", "rp_k5_rhodok_deserter"):
-      _set_male_alien_skin(t)
-      t[3] |= tf_guarantee_helmet | tf_guarantee_armor
-      t[7] = _replace_inv_items(t[7], _k10_med_rm, [itm_rp_termite_a, itm_rp_termite_arm])
-
-    # J. 8 Southern Castle Seneschals (castle_41..48)
-    elif tid in _castle_k:
-      _set_male_alien_skin(t)
+      t[7] = [itm_dd_plague_hood, itm_dd_doctor_outfit, itm_dd_red_rich, itm_sarranid_boots_b]
+    elif tid in _k6_village_elders:
+      _k6_lock_human_male(t)
       t[3] |= tf_guarantee_helmet | tf_guarantee_armor | tf_guarantee_boots
-      t[7] = list(_seneschal_gear[_castle_k[tid]])
+      t[7] = [itm_dd_head_wrappings, itm_dd_clergy_robe, itm_dd_straw_arm, itm_wrapping_boots]
 
-    # K. 20 Southern Village Elders (village_91..110)
-    elif tid in _village_k:
-      _set_male_alien_skin(t)
-      t[3] |= tf_guarantee_helmet | tf_guarantee_armor | tf_guarantee_boots
-      t[7] = list(_elder_gear[_village_k[tid]])
+
+# ---------------------------------------------------------------------------
+# Milestone M2: K7..K14 Alien Kingdoms, 8 Kings, 32 Lords, 16 Walkers, 6 Roamer Bosses
+# ---------------------------------------------------------------------------
+
+_M2_ALIEN_MALE_F1 = 0x0000000000000001000000000000000000000000000000000000000000000000
+_M2_ALIEN_MALE_F2 = 0x00000008000030037fffffff7fffffff00000000001fffff0000000000000000
+_M2_ALIEN_FEM_F1  = 0x0000000600000001000000000000000000000000000000000000000000000000
+_M2_ALIEN_FEM_F2  = 0x0000000b000030037fffffff7fffffff00000000001fffff0000000000000000
+
+_M2_ALL_RP_ITEM_IDS = {v for k, v in globals().items() if k.startswith("itm_rp_") and isinstance(v, int)}
+
+
+def _m2_lock_alien_male(t, seed=0, randomize=True):
+  t[3] = (t[3] & ~0xF) | 2
+  while len(t) <= 12:
+    t.append(0)
+  if randomize:
+    t[11] = _k6_set_face_skin(_M2_ALIEN_MALE_F1, 0)
+    t[12] = _k6_set_face_skin(_M2_ALIEN_MALE_F2, 8)
+  else:
+    f = _k6_set_face_skin(_M2_ALIEN_MALE_F1 | ((seed * 0x13579BDF) & 0xFFFFFFFFFFFF), seed % 9)
+    t[11] = f
+    t[12] = f
+
+
+def _m2_lock_alien_female(t, seed=0, randomize=True):
+  t[3] = (t[3] & ~0xF) | tf_female
+  while len(t) <= 12:
+    t.append(0)
+  if randomize:
+    t[11] = _k6_set_face_skin(_M2_ALIEN_FEM_F1, 6)
+    t[12] = _k6_set_face_skin(_M2_ALIEN_FEM_F2, 11)
+  else:
+    f = _k6_set_face_skin(_M2_ALIEN_FEM_F1 | ((seed * 0x2468ACE1) & 0xFFFFFFFFFFFF), 6 + (seed % 6))
+    t[11] = f
+    t[12] = f
+
+
+def _m2_mk(tid, name, plural, flags, fac, inv, lvl, wp_v, skl, female=False, seed=0):
+  f1, f2 = (_M2_ALIEN_FEM_F1, _M2_ALIEN_FEM_F2) if female else (_M2_ALIEN_MALE_F1, _M2_ALIEN_MALE_F2)
+  skin_bit = tf_female if female else 2
+  t = [tid, name, plural, (flags & ~0xF) | skin_bit, 0, 0, fac, list(inv), def_attrib|level(lvl), wp_v, skl, f1, f2]
+  if female:
+    _m2_lock_alien_female(t, seed=seed, randomize=True)
+  else:
+    _m2_lock_alien_male(t, seed=seed, randomize=True)
+  return t
+
+
+_G_INF = tf_guarantee_boots|tf_guarantee_armor|tf_guarantee_helmet
+_G_INFG = _G_INF|tf_guarantee_gloves
+_G_RNG = _G_INF|tf_guarantee_ranged
+_G_RNGG = _G_INFG|tf_guarantee_ranged
+_G_CAV = tf_mounted|_G_INFG|tf_guarantee_horse
+
+M2_SOLDIER_TROOPS = [
+  # --- K7: The Dark Mech Dominion (independent rp_k1_* 10 mainline + 4 aux) ---
+  _m2_mk("rp_k1_recruit", "Dark Mech Recruit", "Dark Mech Recruits", _G_INF, fac_kingdom_7,
+         [itm_rp_mech_hood, itm_rp_shad_arm, itm_rp_shadboots, itm_rp_drk_mch_swrd], 5, wp_melee(70), knows_common|knows_athletics_2),
+  _m2_mk("rp_k1_militia", "Dark Mech Trooper", "Dark Mech Troopers", _G_INF, fac_kingdom_7,
+         [itm_rp_mech_hood, itm_rp_drk_mech_mouth, itm_rp_shad_arm, itm_rp_shadboots, itm_rp_mech_gloves, itm_rp_drk_mch_swrd], 10, wp_melee(90), knows_common|knows_ironflesh_2|knows_power_strike_2|knows_athletics_2),
+  _m2_mk("rp_k1_footman", "Dark Mech Footman", "Dark Mech Footmen", _G_INFG, fac_kingdom_7,
+         [itm_rp_shadohelm, itm_rp_drk_mech_mouth, itm_rp_shad_arm, itm_rp_dark_mech_noble, itm_rp_shadboots, itm_rp_mech_gloves, itm_rp_drk_mch_swrd], 15, wp_melee(110), knows_common|knows_ironflesh_3|knows_power_strike_3|knows_athletics_3),
+  _m2_mk("rp_k1_infantry", "Dark Mech Exo-Infantry", "Dark Mech Exo-Infantry", _G_INFG, fac_kingdom_7,
+         [itm_rp_drkmch_exohed, itm_rp_shadohelm, itm_rp_dark_mech_noble, itm_rp_black_armor, itm_rp_chain_boots, itm_rp_mech_gloves, itm_rp_drk_mch_swrd, itm_rp_drk_lrd_swrd], 20, wp_melee(130), knows_common|knows_ironflesh_4|knows_power_strike_4|knows_athletics_3),
+  _m2_mk("rp_k1_sergeant", "Dark Mech Heavy Guard", "Dark Mech Heavy Guards", _G_INFG, fac_kingdom_7,
+         [itm_rp_drkmch_exohed, itm_rp_visor_helm, itm_rp_black_armor, itm_rp_dark_mech_noble, itm_rp_chain_boots, itm_rp_mech_gloves, itm_rp_drk_lrd_swrd], 25, wp_melee(150), knows_common|knows_ironflesh_5|knows_power_strike_5|knows_athletics_4),
+  _m2_mk("rp_k1_skirmisher", "Dark Mech Skirmisher", "Dark Mech Skirmishers", _G_RNG, fac_kingdom_7,
+         [itm_rp_mech_hood, itm_rp_shad_arm, itm_rp_shadboots, itm_rp_laser_pistol_a, itm_rp_cartridges, itm_rp_cartridges, itm_rp_drk_mch_swrd], 11, wp_melee(85)|wp_firearm(110), knows_common|knows_athletics_2|knows_ironflesh_2),
+  _m2_mk("rp_k1_crossbowman", "Dark Mech Rifleman", "Dark Mech Riflemen", _G_RNGG, fac_kingdom_7,
+         [itm_rp_visor_helm, itm_rp_shad_arm, itm_rp_shadboots, itm_rp_mech_gloves, itm_rp_stissue_lrifle, itm_rp_cartridges, itm_rp_cartridges, itm_rp_drk_mch_swrd], 17, wp_melee(100)|wp_firearm(135), knows_common|knows_ironflesh_3|knows_power_strike_2|knows_athletics_3),
+  _m2_mk("rp_k1_sharpshooter", "Dark Mech Marksman", "Dark Mech Marksmen", _G_RNGG, fac_kingdom_7,
+         [itm_rp_drkmch_exohed, itm_rp_dark_mech_noble, itm_rp_chain_boots, itm_rp_mech_gloves, itm_rp_alien_rifle_a, itm_rp_cartridges, itm_rp_cartridges, itm_rp_drk_mch_swrd], 23, wp_melee(115)|wp_firearm(160), knows_common|knows_ironflesh_4|knows_power_strike_3|knows_athletics_3),
+  _m2_mk("rp_k1_man_at_arms", "Dark Mech Outrider", "Dark Mech Outriders", _G_CAV, fac_kingdom_7,
+         [itm_rp_shadohelm, itm_rp_dark_mech_noble, itm_rp_chain_boots, itm_rp_mech_gloves, itm_rp_robo_courser, itm_rp_drk_mch_swrd], 21, wp_melee(130), knows_common|knows_riding_4|knows_ironflesh_4|knows_power_strike_4),
+  _m2_mk("rp_k1_knight", "Dark Mech Exo-Knight", "Dark Mech Exo-Knights", _G_CAV, fac_kingdom_7,
+         [itm_rp_drkmch_exohed, itm_rp_black_armor, itm_rp_chain_boots, itm_rp_mech_gloves, itm_rp_drkmch_charger, itm_rp_drk_lrd_swrd], 27, wp_melee(160), knows_common|knows_riding_6|knows_ironflesh_5|knows_power_strike_5),
+  _m2_mk("rp_k1_deserter", "Dark Mech Deserter", "Dark Mech Deserters", _G_INF, fac_kingdom_7,
+         [itm_rp_mech_hood, itm_rp_shad_arm, itm_rp_shadboots, itm_rp_drk_mch_swrd], 12, wp_melee(95), knows_common|knows_athletics_2),
+  _m2_mk("rp_k1_messenger", "Dark Mech Messenger", "Dark Mech Messengers", _G_CAV, fac_kingdom_7,
+         [itm_rp_visor_helm, itm_rp_shad_arm, itm_rp_shadboots, itm_rp_mech_gloves, itm_rp_robo_courser, itm_rp_drk_mch_swrd], 18, wp_melee(110), knows_common|knows_riding_5),
+  _m2_mk("rp_k1_prison_guard", "Dark Mech Prison Guard", "Dark Mech Prison Guards", _G_INFG, fac_kingdom_7,
+         [itm_rp_shadohelm, itm_rp_dark_mech_noble, itm_rp_chain_boots, itm_rp_mech_gloves, itm_rp_drk_mch_swrd], 20, wp_melee(125), knows_common|knows_ironflesh_3|knows_power_strike_3),
+  _m2_mk("rp_k1_castle_guard", "Dark Mech Citadel Guard", "Dark Mech Citadel Guards", _G_INFG, fac_kingdom_7,
+         [itm_rp_drkmch_exohed, itm_rp_black_armor, itm_rp_chain_boots, itm_rp_mech_gloves, itm_rp_drk_lrd_swrd], 24, wp_melee(140), knows_common|knows_ironflesh_4|knows_power_strike_4),
+
+  # --- K8..K11 Auxiliaries (deserter, messenger, prison_guard, castle_guard) ---
+  _m2_mk("rp_k2_deserter", "Funguian Deserter", "Funguian Deserters", _G_INF, fac_kingdom_8,
+         [itm_rp_mushroom_two, itm_rp_rep_pad_coat, itm_rp_red_fungu_boots, itm_rp_dagsord], 12, wp_melee(95), knows_common|knows_athletics_2),
+  _m2_mk("rp_k2_messenger", "Funguian Messenger", "Funguian Messengers", _G_CAV, fac_kingdom_8,
+         [itm_rp_mushroom_one, itm_rp_alien_brigand, itm_rp_red_fungu_boots, itm_rp_alien_gauntlets, itm_rp_steppe_horse, itm_rp_strange_sword], 18, wp_melee(110), knows_common|knows_riding_5),
+  _m2_mk("rp_k2_prison_guard", "Funguian Prison Guard", "Funguian Prison Guards", _G_INFG, fac_kingdom_8,
+         [itm_rp_mushroom_red_two, itm_rp_alien_brigand, itm_rp_red_fungu_boots, itm_rp_alien_gauntlets, itm_rp_strange_sword], 20, wp_melee(125), knows_common|knows_ironflesh_3|knows_power_strike_3),
+  _m2_mk("rp_k2_castle_guard", "Funguian Spore Guard", "Funguian Spore Guards", _G_INFG, fac_kingdom_8,
+         [itm_rp_mushroom_two_head_red, itm_rp_alien_brigand, itm_rp_red_fungu_boots, itm_rp_alien_gauntlets, itm_rp_strange_great_sword], 24, wp_melee(140), knows_common|knows_ironflesh_4|knows_power_strike_4),
+
+  _m2_mk("rp_k3_deserter", "Ancestral Deserter", "Ancestral Deserters", _G_INF, fac_kingdom_9,
+         [itm_rp_ancest_hd_a, itm_rp_ancest_war_fit, itm_rp_red_fungu_boots, itm_rp_dagsord], 12, wp_melee(95), knows_common|knows_athletics_2),
+  _m2_mk("rp_k3_messenger", "Ancestral Messenger", "Ancestral Messengers", _G_CAV, fac_kingdom_9,
+         [itm_rp_ancest_hd_b, itm_rp_bufwarbod, itm_rp_red_fungu_boots, itm_rp_ancest_gauntlets, itm_rp_steppe_horse, itm_rp_sword_khergit_3], 18, wp_melee(110), knows_common|knows_riding_5),
+  _m2_mk("rp_k3_prison_guard", "Ancestral Prison Guard", "Ancestral Prison Guards", _G_INFG, fac_kingdom_9,
+         [itm_rp_buffahed, itm_rp_bufwarbod_b, itm_rp_red_fungu_boots, itm_rp_ancest_gauntlets, itm_rp_sword_khergit_3], 20, wp_melee(125), knows_common|knows_ironflesh_3|knows_power_strike_3),
+  _m2_mk("rp_k3_castle_guard", "Ancestral Totem Guard", "Ancestral Totem Guards", _G_INFG, fac_kingdom_9,
+         [itm_rp_ancest_chief_hd, itm_rp_chief_armor, itm_rp_red_fungu_boots, itm_rp_ancest_gauntlets, itm_rp_sword_khergit_4], 24, wp_melee(140), knows_common|knows_ironflesh_4|knows_power_strike_4),
+
+  _m2_mk("rp_k4_deserter", "Federation Deserter", "Federation Deserters", _G_RNG, fac_kingdom_10,
+         [itm_rp_cowboy_hat_lite, itm_rp_white_envosuit, itm_rp_enviro_boots, itm_rp_laser_pistol_a, itm_rp_cartridges, itm_rp_dagsord], 12, wp_melee(95)|wp_firearm(110), knows_common|knows_athletics_2),
+  _m2_mk("rp_k4_messenger", "Federation Courier", "Federation Couriers", _G_CAV, fac_kingdom_10,
+         [itm_rp_space_helm, itm_rp_red_envosuit, itm_rp_enviro_boots, itm_rp_enviro_gloves, itm_rp_hk_land_cruiser, itm_rp_laser_pistol_a, itm_rp_cartridges], 18, wp_melee(110)|wp_firearm(125), knows_common|knows_riding_5),
+  _m2_mk("rp_k4_prison_guard", "Federation Prison Guard", "Federation Prison Guards", _G_RNGG, fac_kingdom_10,
+         [itm_rp_trop_comhelm, itm_rp_trop_comsuit, itm_rp_enviro_boots, itm_rp_enviro_gloves, itm_rp_laser_pistol_a, itm_rp_cartridges, itm_rp_dagsord], 20, wp_melee(125)|wp_firearm(135), knows_common|knows_ironflesh_3|knows_power_strike_3),
+  _m2_mk("rp_k4_castle_guard", "Federation Honor Guard", "Federation Honor Guards", _G_RNGG, fac_kingdom_10,
+         [itm_rp_trop_comhelm_b, itm_rp_trop_comsuit, itm_rp_enviro_boots, itm_rp_enviro_gloves, itm_rp_henry_rifle, itm_rp_cartridges, itm_rp_dagsord], 24, wp_melee(140)|wp_firearm(150), knows_common|knows_ironflesh_4|knows_power_strike_4),
+
+  _m2_mk("rp_k5_deserter", "Termite Deserter", "Termite Deserters", _G_INF, fac_kingdom_11,
+         [itm_rp_termite_a, itm_rp_termite_arm, itm_rp_termite_feet, itm_rp_dagsord], 12, wp_melee(95), knows_common|knows_athletics_2),
+  _m2_mk("rp_k5_messenger", "Termite Runner", "Termite Runners", _G_CAV, fac_kingdom_11,
+         [itm_rp_termite_b, itm_rp_alien_brigand, itm_rp_termite_feet, itm_rp_termite_gauntlets, itm_rp_maggot, itm_rp_dagsord], 18, wp_melee(110), knows_common|knows_riding_5),
+  _m2_mk("rp_k5_prison_guard", "Termite Hive Jailer", "Termite Hive Jailers", _G_INFG, fac_kingdom_11,
+         [itm_rp_termite_b, itm_rp_termite_arm_hvy, itm_rp_termite_feet, itm_rp_termite_gauntlets, itm_rp_dagsord], 20, wp_melee(125), knows_common|knows_ironflesh_3|knows_power_strike_3),
+  _m2_mk("rp_k5_castle_guard", "Termite Royal Guard", "Termite Royal Guards", _G_INFG, fac_kingdom_11,
+         [itm_rp_termite_c, itm_rp_termite_arm_hvy, itm_rp_termite_feet, itm_rp_termite_gauntlets, itm_rp_stissue_lrifle, itm_rp_cartridges, itm_rp_dagsord], 24, wp_melee(140)|wp_firearm(135), knows_common|knows_ironflesh_4|knows_power_strike_4),
+
+  # --- K12: The Venusian Dominion (Plan A: 9 mainline + 4 aux) ---
+  _m2_mk("rp_k12_recruit", "Venusian Acolyte", "Venusian Acolytes", _G_INF, fac_kingdom_12,
+         [itm_rp_venus_head, itm_rp_aquarin_tun, itm_rp_trans_legs, itm_rp_lui_lngsword], 5, wp_melee(75), knows_common|knows_athletics_2),
+  _m2_mk("rp_k12_footman", "Venusian Spore-Guard", "Venusian Spore-Guards", _G_INFG, fac_kingdom_12,
+         [itm_rp_venus_helm, itm_rp_vnsfly_body, itm_rp_trans_legs, itm_rp_alien_gauntlets, itm_rp_lui_lngsword, itm_rp_lui_sword_two_handed], 12, wp_melee(100), knows_common|knows_ironflesh_2|knows_power_strike_3|knows_athletics_3),
+  _m2_mk("rp_k12_infantry", "Venusian Flytrap Warrior", "Venusian Flytrap Warriors", _G_INFG, fac_kingdom_12,
+         [itm_rp_vns_flytrap, itm_rp_vnsfly_body, itm_rp_jellfish_armor, itm_rp_trans_legs, itm_rp_alien_gauntlets, itm_rp_lui_sword_two_handed_b, itm_rp_vns_dth_swrd], 19, wp_melee(125), knows_common|knows_ironflesh_4|knows_power_strike_4|knows_athletics_3),
+  _m2_mk("rp_k12_elite_guard", "Venusian Crystal Paladin", "Venusian Crystal Paladins", _G_INFG, fac_kingdom_12,
+         [itm_rp_hadesicehelm, itm_rp_spaladknit, itm_rp_hades_blue, itm_rp_jellfish_armor, itm_rp_trans_legs, itm_rp_alien_gauntlets, itm_rp_vns_guardian_swrd, itm_rp_lui_sword_two_handed_c], 26, wp_melee(155), knows_common|knows_ironflesh_5|knows_power_strike_5|knows_athletics_4),
+  _m2_mk("rp_k12_skirmisher", "Venusian Aquarian Skirmisher", "Venusian Aquarian Skirmishers", _G_RNG, fac_kingdom_12,
+         [itm_rp_fishhed, itm_rp_aquarin_tun, itm_rp_trans_legs, itm_rp_alien_rifle_a, itm_rp_cartridges, itm_rp_cartridges, itm_rp_lui_lngsword], 11, wp_melee(85)|wp_firearm(115), knows_common|knows_athletics_3|knows_ironflesh_2),
+  _m2_mk("rp_k12_gunner", "Venusian Abyssal Gunner", "Venusian Abyssal Gunners", _G_RNGG, fac_kingdom_12,
+         [itm_rp_jellyfish, itm_rp_jellfish_armor, itm_rp_trans_legs, itm_rp_alien_gauntlets, itm_rp_alien_rifle_a, itm_rp_cartridges, itm_rp_cartridges, itm_rp_vns_dth_swrd], 18, wp_melee(105)|wp_firearm(140), knows_common|knows_ironflesh_3|knows_athletics_3),
+  _m2_mk("rp_k12_sharpshooter", "Venusian Crystal Marksman", "Venusian Crystal Marksmen", _G_RNGG, fac_kingdom_12,
+         [itm_rp_venus_helm, itm_rp_hades_blue, itm_rp_jellfish_armor, itm_rp_trans_legs, itm_rp_alien_gauntlets, itm_rp_alien_rifle_a, itm_rp_cartridges, itm_rp_cartridges, itm_rp_vns_guardian_swrd], 24, wp_melee(120)|wp_firearm(165), knows_common|knows_ironflesh_4|knows_athletics_4),
+  _m2_mk("rp_k12_rider", "Venusian Steed Lancer", "Venusian Steed Lancers", _G_CAV, fac_kingdom_12,
+         [itm_rp_venus_helm, itm_rp_vnsfly_body, itm_rp_trans_legs, itm_rp_alien_gauntlets, itm_rp_alien_horse_b, itm_rp_lui_sword_two_handed], 20, wp_melee(130), knows_common|knows_riding_4|knows_ironflesh_4|knows_power_strike_4),
+  _m2_mk("rp_k12_wing_knight", "Venusian Winged Archon", "Venusian Winged Archons", _G_CAV, fac_kingdom_12,
+         [itm_rp_hadesicehelm, itm_rp_spaladknit, itm_rp_hades_blue, itm_rp_jellfish_armor, itm_rp_trans_legs, itm_rp_alien_gauntlets, itm_rp_alien_horse_wingd, itm_rp_vns_guardian_swrd, itm_rp_vns_dth_swrd], 27, wp_melee(160), knows_common|knows_riding_6|knows_ironflesh_5|knows_power_strike_5),
+  _m2_mk("rp_k12_deserter", "Venusian Deserter", "Venusian Deserters", _G_INF, fac_kingdom_12,
+         [itm_rp_venus_head, itm_rp_aquarin_tun, itm_rp_trans_legs, itm_rp_lui_lngsword], 12, wp_melee(95), knows_common|knows_athletics_2),
+  _m2_mk("rp_k12_messenger", "Venusian Herald", "Venusian Heralds", _G_CAV, fac_kingdom_12,
+         [itm_rp_venus_helm, itm_rp_aquarin_tun, itm_rp_trans_legs, itm_rp_alien_gauntlets, itm_rp_alien_horse_b, itm_rp_lui_lngsword], 18, wp_melee(110), knows_common|knows_riding_5),
+  _m2_mk("rp_k12_prison_guard", "Venusian Prison Guard", "Venusian Prison Guards", _G_INFG, fac_kingdom_12,
+         [itm_rp_vns_flytrap, itm_rp_vnsfly_body, itm_rp_trans_legs, itm_rp_alien_gauntlets, itm_rp_vns_dth_swrd], 20, wp_melee(125), knows_common|knows_ironflesh_3|knows_power_strike_3),
+  _m2_mk("rp_k12_castle_guard", "Venusian Crystal Guard", "Venusian Crystal Guards", _G_INFG, fac_kingdom_12,
+         [itm_rp_hadesicehelm, itm_rp_spaladknit, itm_rp_jellfish_armor, itm_rp_trans_legs, itm_rp_alien_gauntlets, itm_rp_vns_guardian_swrd], 24, wp_melee(145), knows_common|knows_ironflesh_4|knows_power_strike_4),
+
+  # --- K13: The Martian Syndicate (Plan B: 9 mainline + 4 aux) ---
+  _m2_mk("rp_k13_recruit", "Syndicate Drifter", "Syndicate Drifters", _G_INF, fac_kingdom_13,
+         [itm_rp_cowboy_tall, itm_rp_wst_trnchcot, itm_rp_cowboy_boots, itm_rp_katana_samurai01], 5, wp_melee(75), knows_common|knows_athletics_2),
+  _m2_mk("rp_k13_brawler", "Syndicate Trench-Enforcer", "Syndicate Trench-Enforcers", _G_INFG, fac_kingdom_13,
+         [itm_rp_hat_n_cloak, itm_rp_cowboy_tall_b, itm_rp_villantrench, itm_rp_deadgang_outfit, itm_rp_cowboy_boots, itm_rp_ninja_gloves, itm_rp_katana_samurai02, itm_rp_no_dachi_samurai01], 12, wp_melee(105), knows_common|knows_ironflesh_3|knows_power_strike_3|knows_athletics_3),
+  _m2_mk("rp_k13_ronin", "Syndicate Cyber-Ninja", "Syndicate Cyber-Ninjas", _G_INFG, fac_kingdom_13,
+         [itm_rp_ninja_hood, itm_rp_ninja_outfit, itm_rp_ninja_shoe, itm_rp_ninja_gloves, itm_rp_katana_samurai03, itm_rp_katana_samurai04, itm_rp_no_dachi_samurai02, itm_rp_no_dachi_samurai03], 19, wp_melee(135), knows_common|knows_ironflesh_4|knows_power_strike_4|knows_athletics_5),
+  _m2_mk("rp_k13_samurai", "Syndicate Robo-Samurai", "Syndicate Robo-Samurai", _G_INFG, fac_kingdom_13,
+         [itm_rp_robosamurai, itm_rp_casque_samurai01, itm_rp_armure_samurai01, itm_rp_bottes_samurai01, itm_rp_gants_samurai01, itm_rp_katana_samurai05, itm_rp_no_dachi_samurai04, itm_rp_no_dachi_samurai05], 26, wp_melee(160), knows_common|knows_ironflesh_5|knows_power_strike_5|knows_athletics_4),
+  _m2_mk("rp_k13_gunslinger", "Syndicate Pistolero", "Syndicate Pistoleros", _G_RNG, fac_kingdom_13,
+         [itm_rp_cowboy_tall, itm_rp_hat_n_cloak_b, itm_rp_wst_trnchcot, itm_rp_cowboy_boots, itm_rp_flintlock_pistol, itm_rp_laser_pistol_a, itm_rp_cartridges, itm_rp_cartridges, itm_rp_katana_samurai01], 11, wp_melee(85)|wp_firearm(120), knows_common|knows_athletics_3|knows_ironflesh_2),
+  _m2_mk("rp_k13_shotgunner", "Syndicate Trench-Shotgunner", "Syndicate Trench-Shotgunners", _G_RNGG, fac_kingdom_13,
+         [itm_rp_skelecow_head, itm_rp_villantrench, itm_rp_cowboy_boots, itm_rp_ninja_gloves, itm_rp_shotgun, itm_rp_d_barel_shot, itm_rp_cartridges, itm_rp_cartridges, itm_rp_katana_samurai02], 18, wp_melee(105)|wp_firearm(145), knows_common|knows_ironflesh_3|knows_power_strike_3|knows_athletics_3),
+  _m2_mk("rp_k13_sniper", "Syndicate Deadeye Sniper", "Syndicate Deadeye Snipers", _G_RNGG, fac_kingdom_13,
+         [itm_rp_hat_n_cloak_b, itm_rp_deadgang_outfit, itm_rp_cowboy_boots, itm_rp_ninja_gloves, itm_rp_sniper_rifle, itm_rp_cartridges, itm_rp_cartridges, itm_rp_katana_samurai03], 24, wp_melee(115)|wp_firearm(170), knows_common|knows_ironflesh_4|knows_athletics_4),
+  _m2_mk("rp_k13_outrider", "Syndicate Ghost-Rider", "Syndicate Ghost-Riders", _G_CAV, fac_kingdom_13,
+         [itm_rp_skelecow_head, itm_rp_deadgang_outfit, itm_rp_cowboy_boots, itm_rp_ninja_gloves, itm_rp_ghost_horse, itm_rp_tarus, itm_rp_shotgun, itm_rp_cartridges, itm_rp_katana_samurai04], 20, wp_melee(130)|wp_firearm(135), knows_common|knows_riding_5|knows_ironflesh_4|knows_power_strike_4),
+  _m2_mk("rp_k13_cruiser", "Syndicate Cruiser Lancer", "Syndicate Cruiser Lancers", _G_CAV, fac_kingdom_13,
+         [itm_rp_robosamurai, itm_rp_armure_samurai01, itm_rp_bottes_samurai01, itm_rp_gants_samurai01, itm_rp_hk_land_cruiser, itm_rp_no_dachi_samurai05, itm_rp_laser_pistol_a, itm_rp_cartridges], 27, wp_melee(160)|wp_firearm(145), knows_common|knows_riding_6|knows_ironflesh_5|knows_power_strike_5),
+  _m2_mk("rp_k13_deserter", "Syndicate Deserter", "Syndicate Deserters", _G_INF, fac_kingdom_13,
+         [itm_rp_cowboy_tall, itm_rp_wst_trnchcot, itm_rp_cowboy_boots, itm_rp_katana_samurai01], 12, wp_melee(95), knows_common|knows_athletics_2),
+  _m2_mk("rp_k13_messenger", "Syndicate Runner", "Syndicate Runners", _G_CAV, fac_kingdom_13,
+         [itm_rp_hat_n_cloak, itm_rp_wst_trnchcot, itm_rp_cowboy_boots, itm_rp_ninja_gloves, itm_rp_ghost_horse, itm_rp_laser_pistol_a, itm_rp_cartridges], 18, wp_melee(110)|wp_firearm(125), knows_common|knows_riding_5),
+  _m2_mk("rp_k13_prison_guard", "Syndicate Warden", "Syndicate Wardens", _G_INFG, fac_kingdom_13,
+         [itm_rp_skelecow_head, itm_rp_villantrench, itm_rp_cowboy_boots, itm_rp_ninja_gloves, itm_rp_shotgun, itm_rp_cartridges, itm_rp_katana_samurai03], 20, wp_melee(125)|wp_firearm(135), knows_common|knows_ironflesh_3|knows_power_strike_3),
+  _m2_mk("rp_k13_castle_guard", "Syndicate Shogun Guard", "Syndicate Shogun Guards", _G_INFG, fac_kingdom_13,
+         [itm_rp_casque_samurai01, itm_rp_armure_samurai01, itm_rp_bottes_samurai01, itm_rp_gants_samurai01, itm_rp_no_dachi_samurai05], 24, wp_melee(145), knows_common|knows_ironflesh_4|knows_power_strike_4),
+
+  # --- K14: The Iron Shogunate (Plan C: 9 mainline + 4 aux) ---
+  _m2_mk("rp_k14_recruit", "Iron Automaton Recruit", "Iron Automaton Recruits", _G_INF, fac_kingdom_14,
+         [itm_rp_box_robot_head, itm_rp_robotjerk, itm_rp_hly_droid_bts, itm_rp_robohand_wep], 5, wp_melee(75), knows_common|knows_athletics_2),
+  _m2_mk("rp_k14_droid", "Iron Box-Droid", "Iron Box-Droids", _G_INFG|tf_guarantee_shield, fac_kingdom_14,
+         [itm_rp_box_robot_head, itm_rp_blubox_body, itm_rp_hly_droid_bts, itm_rp_hly_droid_hands, itm_rp_robohand_wep, itm_rp_robohand_def], 12, wp_melee(105), knows_common|knows_ironflesh_3|knows_power_strike_3|knows_shield_3),
+  _m2_mk("rp_k14_ruster", "Iron Ruster Vanguard", "Iron Ruster Vanguards", _G_INFG|tf_guarantee_shield, fac_kingdom_14,
+         [itm_rp_ruster_a, itm_rp_ruster_b, itm_rp_ruster_c, itm_rp_hly_droid_bod, itm_rp_hly_droid_bts, itm_rp_hly_droid_hands, itm_rp_robohand_wep, itm_rp_robohand_def, itm_rp_drk_lrd_swrd], 19, wp_melee(130), knows_common|knows_ironflesh_4|knows_power_strike_4|knows_shield_4),
+  _m2_mk("rp_k14_juggernaut", "Iron Elephant Juggernaut", "Iron Elephant Juggernauts", _G_INFG|tf_guarantee_shield, fac_kingdom_14,
+         [itm_rp_eleph_helm_a, itm_rp_eleph_helm_b, itm_rp_evilrobo_helmet_hrn, itm_rp_hly_droid_bod, itm_rp_hly_droid_bts, itm_rp_hly_droid_hands, itm_rp_drk_lrd_swrd, itm_rp_robohand_def], 26, wp_melee(160), knows_common|knows_ironflesh_6|knows_power_strike_5|knows_shield_5),
+  _m2_mk("rp_k14_skirmisher", "Grey Tech-Skirmisher", "Grey Tech-Skirmishers", _G_RNG, fac_kingdom_14,
+         [itm_rp_greyalien, itm_rp_robotjerk, itm_rp_enviro_boots, itm_rp_drill_rifle, itm_rp_cartridges, itm_rp_cartridges, itm_rp_robohand_wep], 11, wp_melee(85)|wp_firearm(115), knows_common|knows_athletics_2|knows_ironflesh_2),
+  _m2_mk("rp_k14_driller", "Iron Drill-Trooper", "Iron Drill-Troopers", _G_RNGG, fac_kingdom_14,
+         [itm_rp_evilrobo_helmet, itm_rp_blubox_body, itm_rp_hly_droid_bts, itm_rp_hly_droid_hands, itm_rp_drill_rifle, itm_rp_cartridges, itm_rp_cartridges, itm_rp_robohand_wep], 18, wp_melee(105)|wp_firearm(140), knows_common|knows_ironflesh_3|knows_power_strike_3),
+  _m2_mk("rp_k14_heavy_gunner", "Iron Siege-Driller", "Iron Siege-Drillers", _G_RNGG, fac_kingdom_14,
+         [itm_rp_great_helmet, itm_rp_hly_droid_bod, itm_rp_hly_droid_bts, itm_rp_hly_droid_hands, itm_rp_drill_rifle, itm_rp_cartridges, itm_rp_cartridges, itm_rp_drk_lrd_swrd], 24, wp_melee(120)|wp_firearm(165), knows_common|knows_ironflesh_4|knows_power_strike_4),
+  _m2_mk("rp_k14_cavalry", "Iron Robo-Courser", "Iron Robo-Coursers", _G_CAV, fac_kingdom_14,
+         [itm_rp_evilrobo_helmet, itm_rp_hly_droid_bod, itm_rp_hly_droid_bts, itm_rp_hly_droid_hands, itm_rp_robo_courser, itm_rp_blob_mount, itm_rp_maggot, itm_rp_drk_lrd_swrd], 20, wp_melee(135), knows_common|knows_riding_5|knows_ironflesh_4|knows_power_strike_4),
+  _m2_mk("rp_k14_rocket_knight", "Iron Rocket-Lancer", "Iron Rocket-Lancers", _G_CAV, fac_kingdom_14,
+         [itm_rp_evilrobo_helmet_hrn, itm_rp_great_helmet, itm_rp_hly_droid_bod, itm_rp_hly_droid_bts, itm_rp_hly_droid_hands, itm_rp_rocket_mnt, itm_rp_drk_lrd_swrd, itm_rp_drill_rifle, itm_rp_cartridges], 27, wp_melee(165)|wp_firearm(145), knows_common|knows_riding_6|knows_ironflesh_6|knows_power_strike_5),
+  _m2_mk("rp_k14_deserter", "Iron Automaton Deserter", "Iron Automaton Deserters", _G_INF, fac_kingdom_14,
+         [itm_rp_box_robot_head, itm_rp_robotjerk, itm_rp_hly_droid_bts, itm_rp_robohand_wep], 12, wp_melee(95), knows_common|knows_athletics_2),
+  _m2_mk("rp_k14_messenger", "Iron Courier Droid", "Iron Courier Droids", _G_CAV, fac_kingdom_14,
+         [itm_rp_greyalien, itm_rp_blubox_body, itm_rp_hly_droid_bts, itm_rp_hly_droid_hands, itm_rp_robo_courser, itm_rp_robohand_wep], 18, wp_melee(110), knows_common|knows_riding_5),
+  _m2_mk("rp_k14_prison_guard", "Iron Vault Jailer", "Iron Vault Jailers", _G_INFG, fac_kingdom_14,
+         [itm_rp_evilrobo_helmet, itm_rp_hly_droid_bod, itm_rp_hly_droid_bts, itm_rp_hly_droid_hands, itm_rp_robohand_wep, itm_rp_robohand_def], 20, wp_melee(125), knows_common|knows_ironflesh_4|knows_power_strike_3),
+  _m2_mk("rp_k14_castle_guard", "Iron Shogunate Sentinel", "Iron Shogunate Sentinels", _G_INFG, fac_kingdom_14,
+         [itm_rp_great_helmet, itm_rp_hly_droid_bod, itm_rp_hly_droid_bts, itm_rp_hly_droid_hands, itm_rp_drk_lrd_swrd], 24, wp_melee(145), knows_common|knows_ironflesh_5|knows_power_strike_4),
+
+  # --- 16 Alien Town/Village Walkers (K7..K14 male skin=2 + female skin=1 face 6..11) ---
+  _m2_mk("rp_k7_townsman", "Dark Mech Citizen", "Dark Mech Citizens", _G_INF, fac_kingdom_7, [itm_rp_mech_hood, itm_rp_shad_arm, itm_rp_shadboots], 4, wp_melee(50), knows_common, female=False, seed=71),
+  _m2_mk("rp_k7_townswoman", "Dark Mech Woman", "Dark Mech Women", _G_INF, fac_kingdom_7, [itm_rp_drkmchfem_a, itm_rp_drkmch_fem_arm, itm_rp_shinyshoes], 4, wp_melee(45), knows_common, female=True, seed=72),
+  _m2_mk("rp_k8_townsman", "Funguian Citizen", "Funguian Citizens", _G_INF, fac_kingdom_8, [itm_rp_mushroom_one, itm_rp_rep_pad_coat, itm_rp_red_fungu_boots], 4, wp_melee(50), knows_common, female=False, seed=81),
+  _m2_mk("rp_k8_townswoman", "Funguian Woman", "Funguian Women", _G_INF, fac_kingdom_8, [itm_rp_mushroom_green, itm_rp_brwn_gwn, itm_rp_snailshoes], 4, wp_melee(45), knows_common, female=True, seed=82),
+  _m2_mk("rp_k9_townsman", "Ancestral Tribesperson", "Ancestral Tribespeople", _G_INF, fac_kingdom_9, [itm_rp_ancest_hd_a, itm_rp_ancest_war_fit, itm_rp_red_fungu_boots], 4, wp_melee(50), knows_common, female=False, seed=91),
+  _m2_mk("rp_k9_townswoman", "Ancestral Woman", "Ancestral Women", _G_INF, fac_kingdom_9, [itm_rp_ancest_hd_c, itm_rp_westrn_dress_a, itm_rp_snailshoes], 4, wp_melee(45), knows_common, female=True, seed=92),
+  _m2_mk("rp_k10_townsman", "Federation Colonist", "Federation Colonists", _G_INF, fac_kingdom_10, [itm_rp_cowboy_hat_lite, itm_rp_white_envosuit, itm_rp_enviro_boots], 4, wp_melee(50), knows_common, female=False, seed=101),
+  _m2_mk("rp_k10_townswoman", "Federation Colonist Woman", "Federation Colonist Women", _G_INF, fac_kingdom_10, [itm_rp_cowboy_hat_lite_two, itm_rp_trop_comfem, itm_rp_space_leather_fem, itm_rp_enviro_boots], 4, wp_melee(45), knows_common, female=True, seed=102),
+  _m2_mk("rp_k11_townsman", "Termite Worker", "Termite Workers", _G_INF, fac_kingdom_11, [itm_rp_termite_a, itm_rp_termite_arm, itm_rp_termite_feet], 4, wp_melee(50), knows_common, female=False, seed=111),
+  _m2_mk("rp_k11_townswoman", "Termite Drone-Mother", "Termite Drone-Mothers", _G_INF, fac_kingdom_11, [itm_rp_termite_a, itm_rp_brwn_gwn, itm_rp_termite_feet], 4, wp_melee(45), knows_common, female=True, seed=112),
+  _m2_mk("rp_k12_townsman", "Venusian Citizen", "Venusian Citizens", _G_INF, fac_kingdom_12, [itm_rp_venus_head, itm_rp_aquarin_tun, itm_rp_trans_legs], 4, wp_melee(50), knows_common, female=False, seed=121),
+  _m2_mk("rp_k12_townswoman", "Venusian Noblewoman", "Venusian Noblewomen", _G_INF, fac_kingdom_12, [itm_rp_venus_head, itm_rp_westrn_dress_b, itm_rp_shinyshoes], 4, wp_melee(45), knows_common, female=True, seed=122),
+  _m2_mk("rp_k13_townsman", "Syndicate Settler", "Syndicate Settlers", _G_INF, fac_kingdom_13, [itm_rp_cowboy_tall, itm_rp_wst_trnchcot, itm_rp_cowboy_boots], 4, wp_melee(50), knows_common, female=False, seed=131),
+  _m2_mk("rp_k13_townswoman", "Syndicate Woman", "Syndicate Women", _G_INF, fac_kingdom_13, [itm_rp_hat_n_cloak, itm_rp_westrn_dress_c, itm_rp_cowboy_boots], 4, wp_melee(45), knows_common, female=True, seed=132),
+  _m2_mk("rp_k14_townsman", "Iron Shogunate Drone", "Iron Shogunate Drones", _G_INF, fac_kingdom_14, [itm_rp_greyalien, itm_rp_robotjerk, itm_rp_hly_droid_bts], 4, wp_melee(50), knows_common, female=False, seed=141),
+  _m2_mk("rp_k14_townswoman", "Iron Shogunate Acolyte", "Iron Shogunate Acolytes", _G_INF, fac_kingdom_14, [itm_rp_grey_with_hat, itm_rp_space_leather_fem, itm_rp_shinyshoes], 4, wp_melee(45), knows_common, female=True, seed=142),
+
+  # --- 6 Named Catastrophe Roamer Boss Elites (skin=2 + top RP gear) ---
+  _m2_mk("rp_boss_golem_king", "Obsidian Golem King", "Obsidian Golem Kings", _G_CAV, fac_rp_outlaw_golems,
+         [itm_rp_golem_hed, itm_rp_golem_bod, itm_rp_golem_bts, itm_rp_golem_a_hnd, itm_rp_golem_def, itm_rp_golemstones, itm_rp_golem_mnt], 32, wp_melee(210), knows_common|knows_ironflesh_7|knows_power_strike_7|knows_riding_6),
+  _m2_mk("rp_boss_cactus_warlord", "Cactus Warlord", "Cactus Warlords", _G_RNGG, fac_rp_outlaw_cactus,
+         [itm_rp_cactus_bandit_b, itm_rp_cow_sombre, itm_rp_poncho_c, itm_rp_reptileskin_jac, itm_rp_cowboy_boots, itm_rp_enviro_gloves, itm_rp_henry_rifle, itm_rp_cartridges, itm_rp_cartridges, itm_rp_bastard_cimitar], 30, wp_melee(185)|wp_firearm(190), knows_common|knows_ironflesh_6|knows_power_strike_6|knows_athletics_5),
+  _m2_mk("rp_boss_deadman_marshall", "Deadman Marshall", "Deadman Marshalls", _G_CAV|tf_guarantee_ranged, fac_rp_outlaw_deadmen,
+         [itm_rp_skelecow_head, itm_rp_deadgang_bandit_a, itm_rp_deadgang_outfit, itm_rp_cowboy_boots, itm_rp_enviro_gloves, itm_rp_ghost_horse, itm_rp_d_barel_shot, itm_rp_cartridges, itm_rp_cartridges, itm_rp_sword_khergit_4], 31, wp_melee(190)|wp_firearm(195), knows_common|knows_ironflesh_6|knows_power_strike_6|knows_riding_6),
+  _m2_mk("rp_boss_aquarian_lord", "Abyssal Aquarian Lord", "Abyssal Aquarian Lords", _G_INFG|tf_guarantee_ranged, fac_rp_outlaw_aquarians,
+         [itm_rp_fishhed, itm_rp_hadesicehelm, itm_rp_aquarin_tun, itm_rp_jellfish_armor, itm_rp_trans_legs, itm_rp_alien_gauntlets, itm_rp_alien_rifle_a, itm_rp_cartridges, itm_rp_cartridges, itm_rp_vns_guardian_swrd], 31, wp_melee(195)|wp_firearm(185), knows_common|knows_ironflesh_6|knows_power_strike_6|knows_athletics_5),
+  _m2_mk("rp_boss_bandito_boss", "Crimson Bandito Boss", "Crimson Bandito Bosses", _G_CAV|tf_guarantee_ranged, fac_rp_outlaw_banditos,
+         [itm_rp_dark_cowboy, itm_rp_alien_bandit_c, itm_rp_villantrench, itm_rp_cowboy_boots, itm_rp_enviro_gloves, itm_rp_robo_courser, itm_rp_sniper_rifle, itm_rp_cartridges, itm_rp_cartridges, itm_rp_bastard_cimitar], 31, wp_melee(190)|wp_firearm(200), knows_common|knows_ironflesh_6|knows_power_strike_6|knows_riding_6),
+  _m2_mk("rp_boss_alpha_werewolf", "Crimson Alpha Werewolf", "Crimson Alpha Werewolves", _G_CAV, fac_rp_outlaw_werewolves,
+         [itm_rp_wermale, itm_rp_bufskin_jak, itm_rp_reptileskin_jac, itm_rp_cowboy_boots, itm_rp_enviro_gloves, itm_rp_ghost_horse, itm_rp_drk_lrd_swrd, itm_rp_bastard_cimitar], 33, wp_melee(215), knows_common|knows_ironflesh_7|knows_power_strike_7|knows_riding_6|knows_athletics_6),
+]
+
+# 8 Alien Kings (inserted after kingdom_6_lord) + 32 Alien Lords (inserted after knight_6_20)
+_M2_KING_SPECS = [
+  ("kingdom_7_lord",  "Arch-Mech Overlord Malakor", "Malakor", fac_kingdom_7,
+   [itm_rp_drkmch_exohed, itm_rp_black_armor, itm_rp_chain_boots, itm_rp_mech_gloves, itm_rp_drkmch_charger, itm_rp_drk_lrd_swrd, itm_rp_alien_rifle_a, itm_rp_cartridges]),
+  ("kingdom_8_lord",  "Spore-King Mycelion", "Mycelion", fac_kingdom_8,
+   [itm_rp_mushroom_two_head_red, itm_rp_alien_brigand, itm_rp_red_fungu_boots, itm_rp_alien_gauntlets, itm_rp_hunter, itm_rp_strange_great_sword, itm_rp_henry_rifle, itm_rp_cartridges]),
+  ("kingdom_9_lord",  "Great Chief Torgun", "Torgun", fac_kingdom_9,
+   [itm_rp_ancest_chief_hd, itm_rp_chief_armor, itm_rp_red_fungu_boots, itm_rp_ancest_gauntlets, itm_rp_buffalo_charger, itm_rp_sword_khergit_4, itm_rp_henry_rifle, itm_rp_cartridges]),
+  ("kingdom_10_lord", "High Admiral Vance", "Vance", fac_kingdom_10,
+   [itm_rp_trop_comhelm, itm_rp_trop_comsuit, itm_rp_enviro_boots, itm_rp_enviro_gloves, itm_rp_hk_land_cruiser, itm_rp_henry_rifle, itm_rp_laser_pistol_a, itm_rp_cartridges, itm_rp_dagsord]),
+  ("kingdom_11_lord", "Hive-Emperor Chitinax", "Chitinax", fac_kingdom_11,
+   [itm_rp_termite_c, itm_rp_termite_arm_hvy, itm_rp_termite_feet, itm_rp_termite_gauntlets, itm_rp_maggot, itm_rp_stissue_lrifle, itm_rp_cartridges, itm_rp_drk_lrd_swrd]),
+  ("kingdom_12_lord", "Archon Aurelius of Venus", "Aurelius", fac_kingdom_12,
+   [itm_rp_hadesicehelm, itm_rp_spaladknit, itm_rp_hades_blue, itm_rp_jellfish_armor, itm_rp_trans_legs, itm_rp_alien_gauntlets, itm_rp_alien_horse_wingd, itm_rp_vns_guardian_swrd, itm_rp_alien_rifle_a, itm_rp_cartridges]),
+  ("kingdom_13_lord", "Syndicate Boss Kurogane", "Kurogane", fac_kingdom_13,
+   [itm_rp_robosamurai, itm_rp_armure_samurai01, itm_rp_bottes_samurai01, itm_rp_gants_samurai01, itm_rp_hk_land_cruiser, itm_rp_no_dachi_samurai05, itm_rp_sniper_rifle, itm_rp_cartridges]),
+  ("kingdom_14_lord", "Iron Shogun Megatronus", "Megatronus", fac_kingdom_14,
+   [itm_rp_evilrobo_helmet_hrn, itm_rp_hly_droid_bod, itm_rp_hly_droid_bts, itm_rp_hly_droid_hands, itm_rp_rocket_mnt, itm_rp_drk_lrd_swrd, itm_rp_drill_rifle, itm_rp_cartridges]),
+]
+
+_M2_LORD_NAMES = {
+  7:  ["Vexor", "Kaelen", "Dreadnought", "Nyxar"],
+  8:  ["Sporix", "Blightcap", "Mykor", "Fungalor"],
+  9:  ["Batu-Kahn", "Orlok", "Tauron", "Khorg"],
+  10: ["Stryker", "Reyes", "Kowalski", "O'Neill"],
+  11: ["Mandiblox", "Krikkit", "Carapax", "Skitterax"],
+  12: ["Zephyrus", "Thalassor", "Vespera", "Crystalis"],
+  13: ["Vance-Red", "Kenshin", "Deadshot", "Kuroda"],
+  14: ["Tetsuo", "Bolthead", "Rusteron", "Gearsoul"],
+}
+
+_M2_LORD_FACS = {
+  7: fac_kingdom_7, 8: fac_kingdom_8, 9: fac_kingdom_9, 10: fac_kingdom_10,
+  11: fac_kingdom_11, 12: fac_kingdom_12, 13: fac_kingdom_13, 14: fac_kingdom_14,
+}
+
+
+def _m2_build_kings_and_lords():
+  kings = []
+  for idx, (tid, nm, pl, fac, inv) in enumerate(_M2_KING_SPECS):
+    t = [tid, nm, pl, tf_hero|2, 0, 0, fac, list(inv),
+         def_attrib|str_24|agi_18|int_16|cha_20|level(36), wp(240)|wp_firearm(240),
+         knows_common|knows_leadership_8|knows_trainer_6|knows_ironflesh_6|knows_power_strike_6|knows_riding_6|knows_tactics_6,
+         _M2_ALIEN_MALE_F1, _M2_ALIEN_MALE_F2]
+    _m2_lock_alien_male(t, seed=200 + idx, randomize=False)
+    kings.append(t)
+
+  lords = []
+  for k_idx, k_num in enumerate(range(7, 15)):
+    base_inv = _M2_KING_SPECS[k_idx][4]
+    fac = _M2_LORD_FACS[k_num]
+    for j, lname in enumerate(_M2_LORD_NAMES[k_num], start=1):
+      tid = f"knight_{k_num}_{j}"
+      t = [tid, lname, lname, tf_hero|2, 0, 0, fac, list(base_inv),
+           def_attrib|str_18|agi_15|int_14|cha_16|level(28 + j), wp(190 + j*10)|wp_firearm(190 + j*10),
+           knows_common|knows_leadership_6|knows_trainer_4|knows_ironflesh_5|knows_power_strike_5|knows_riding_5|knows_tactics_4,
+           _M2_ALIEN_MALE_F1, _M2_ALIEN_MALE_F2]
+      _m2_lock_alien_male(t, seed=300 + k_num * 10 + j, randomize=False)
+      lords.append(t)
+  return kings, lords
+
+
+def apply_m2_alien_troops(troops):
+  # 1. Insert 8 Alien Kings right after kingdom_6_lord
+  kings, lords = _m2_build_kings_and_lords()
+  k6_idx = next(i for i, t in enumerate(troops) if t[0] == "kingdom_6_lord")
+  troops[k6_idx + 1:k6_idx + 1] = kings
+
+  # 2. Insert 32 Alien Lords right after knight_6_20 (before kingdom_1_pretender)
+  l6_idx = next(i for i, t in enumerate(troops) if t[0] == "knight_6_20")
+  troops[l6_idx + 1:l6_idx + 1] = lords
+
+  # 3. Insert M2 soldier troops, auxiliaries, walkers, and 6 roamer bosses before town_walker_1
+  tw_idx = next(i for i, t in enumerate(troops) if t[0] == "town_walker_1")
+  troops[tw_idx:tw_idx] = M2_SOLDIER_TROOPS
+
+  # 4. Sanitize reused rp_k2..k5 troops & 6 RP roamers: assign proper faction, strip all non-itm_rp_* gear, enforce skin=2 / Space Sister skin=1(6..11)
+  _reused_fac = {}
+  _rp_fallbacks = {
+    fac_kingdom_8: [itm_rp_mushroom_two, itm_rp_alien_brigand, itm_rp_red_fungu_boots, itm_rp_alien_gauntlets, itm_rp_strange_sword],
+    fac_kingdom_9: [itm_rp_ancest_hd_a, itm_rp_ancest_war_fit, itm_rp_red_fungu_boots, itm_rp_ancest_gauntlets, itm_rp_dagsord],
+    fac_kingdom_10: [itm_rp_space_helm, itm_rp_trop_comsuit, itm_rp_enviro_boots, itm_rp_enviro_gloves, itm_rp_laser_pistol_a, itm_rp_cartridges],
+    fac_kingdom_11: [itm_rp_termite_a, itm_rp_termite_arm, itm_rp_termite_feet, itm_rp_termite_gauntlets, itm_rp_dagsord],
+  }
+  _roamer_fac_map = {
+    "rp_rock_golem": fac_rp_outlaw_golems,
+    "rp_cactus_bandit": fac_rp_outlaw_cactus,
+    "rp_deadman_bandit": fac_rp_outlaw_deadmen,
+    "rp_aquarian_raider": fac_rp_outlaw_aquarians,
+    "rp_saddled_bandit": fac_rp_outlaw_banditos,
+    "rp_werewolf_raider": fac_rp_outlaw_werewolves,
+  }
+  for idx, t in enumerate(troops):
+    tid = t[0]
+    target_fac = None
+    if tid.startswith("rp_k2_"):
+      target_fac = fac_kingdom_8
+    elif tid.startswith("rp_k3_"):
+      target_fac = fac_kingdom_9
+    elif tid.startswith("rp_k4_"):
+      target_fac = fac_kingdom_10
+    elif tid.startswith("rp_k5_"):
+      target_fac = fac_kingdom_11
+    elif tid in _roamer_fac_map:
+      target_fac = _roamer_fac_map[tid]
+    else:
+      continue
+
+    t[6] = target_fac
+    # Strip every non-itm_rp_* item so 0 medieval helmets/armors ever remain
+    rp_only = [it for it in t[7] if it in _M2_ALL_RP_ITEM_IDS]
+    if target_fac in _rp_fallbacks:
+      for fb in _rp_fallbacks[target_fac]:
+        if fb not in rp_only:
+          rp_only.append(fb)
+    if tid == "rp_k2_vaegir_archer" or tid == "rp_k2_vaegir_marksman" or tid == "rp_k2_vaegir_skirmisher":
+      rp_only.extend([itm_rp_trans_bow, itm_rp_arrows])
+    elif tid in ("rp_k3_khergit_tribesman", "rp_k3_khergit_skirmisher", "rp_k3_khergit_horse_archer", "rp_k3_khergit_veteran_horse_archer"):
+      rp_only.extend([itm_rp_rogue_bow, itm_rp_khergit_arrows])
+    elif tid in ("rp_k5_rhodok_crossbowman", "rp_k5_rhodok_trained_crossbowman", "rp_k5_rhodok_veteran_crossbowman", "rp_k5_rhodok_sharpshooter"):
+      rp_only.extend([itm_rp_transparent_crsbw, itm_rp_steel_bolts])
+    elif tid == "rp_k4_nord_huntsman":
+      rp_only.extend([itm_rp_laser_pistol_a, itm_rp_cartridges])
+    elif tid == "rp_aquarian_raider":
+      rp_only.extend([itm_rp_aquarin_tun, itm_rp_trans_legs, itm_rp_lui_lngsword])
+    elif tid == "rp_cactus_bandit":
+      rp_only.extend([itm_rp_poncho_a, itm_rp_cowboy_boots, itm_rp_flintlock_pistol, itm_rp_cartridges, itm_rp_dagsord])
+    elif tid == "rp_saddled_bandit":
+      rp_only.extend([itm_rp_poncho_b, itm_rp_cowboy_boots, itm_rp_dagsord])
+    elif tid == "rp_deadman_bandit":
+      rp_only.extend([itm_rp_deadgang_outfit, itm_rp_cowboy_boots, itm_rp_dagsord])
+    t[7] = rp_only
+
+    if tid == "rp_k4_nord_champion":
+      _m2_lock_alien_female(t, seed=idx, randomize=True)
+    else:
+      _m2_lock_alien_male(t, seed=idx, randomize=True)
+
+  # 5. Wire K7..K14 upgrade trees
+  # K7 Dark Mech
+  upgrade2(troops, "rp_k1_recruit", "rp_k1_militia", "rp_k1_skirmisher")
+  upgrade(troops, "rp_k1_militia", "rp_k1_footman")
+  upgrade2(troops, "rp_k1_footman", "rp_k1_infantry", "rp_k1_man_at_arms")
+  upgrade(troops, "rp_k1_infantry", "rp_k1_sergeant")
+  upgrade(troops, "rp_k1_man_at_arms", "rp_k1_knight")
+  upgrade(troops, "rp_k1_skirmisher", "rp_k1_crossbowman")
+  upgrade(troops, "rp_k1_crossbowman", "rp_k1_sharpshooter")
+  # K8 Funguian
+  upgrade(troops, "rp_k2_vaegir_recruit", "rp_k2_vaegir_footman")
+  upgrade2(troops, "rp_k2_vaegir_footman", "rp_k2_vaegir_veteran", "rp_k2_vaegir_skirmisher")
+  upgrade2(troops, "rp_k2_vaegir_veteran", "rp_k2_vaegir_infantry", "rp_k2_vaegir_horseman")
+  upgrade(troops, "rp_k2_vaegir_infantry", "rp_k2_vaegir_guard")
+  upgrade(troops, "rp_k2_vaegir_horseman", "rp_k2_vaegir_knight")
+  upgrade(troops, "rp_k2_vaegir_skirmisher", "rp_k2_vaegir_archer")
+  upgrade(troops, "rp_k2_vaegir_archer", "rp_k2_vaegir_marksman")
+  # K9 Ancestral
+  upgrade(troops, "rp_k3_khergit_tribesman", "rp_k3_khergit_skirmisher")
+  upgrade(troops, "rp_k3_khergit_skirmisher", "rp_k3_khergit_horseman")
+  upgrade2(troops, "rp_k3_khergit_horseman", "rp_k3_khergit_lancer", "rp_k3_khergit_horse_archer")
+  upgrade(troops, "rp_k3_khergit_horse_archer", "rp_k3_khergit_veteran_horse_archer")
+  # K10 Space Federation
+  upgrade2(troops, "rp_k4_nord_recruit", "rp_k4_nord_footman", "rp_k4_nord_huntsman")
+  upgrade(troops, "rp_k4_nord_footman", "rp_k4_nord_trained_footman")
+  upgrade(troops, "rp_k4_nord_trained_footman", "rp_k4_nord_warrior")
+  upgrade(troops, "rp_k4_nord_warrior", "rp_k4_nord_veteran")
+  upgrade(troops, "rp_k4_nord_veteran", "rp_k4_nord_champion")
+  upgrade(troops, "rp_k4_nord_huntsman", "rp_k4_nord_archer")
+  upgrade(troops, "rp_k4_nord_archer", "rp_k4_nord_veteran_archer")
+  # K11 Termite Colony
+  upgrade2(troops, "rp_k5_rhodok_tribesman", "rp_k5_rhodok_spearman", "rp_k5_rhodok_crossbowman")
+  upgrade(troops, "rp_k5_rhodok_spearman", "rp_k5_rhodok_trained_spearman")
+  upgrade(troops, "rp_k5_rhodok_trained_spearman", "rp_k5_rhodok_veteran_spearman")
+  upgrade(troops, "rp_k5_rhodok_veteran_spearman", "rp_k5_rhodok_sergeant")
+  upgrade(troops, "rp_k5_rhodok_crossbowman", "rp_k5_rhodok_trained_crossbowman")
+  upgrade(troops, "rp_k5_rhodok_trained_crossbowman", "rp_k5_rhodok_veteran_crossbowman")
+  upgrade(troops, "rp_k5_rhodok_veteran_crossbowman", "rp_k5_rhodok_sharpshooter")
+  # K12 Venusian Dominion
+  upgrade2(troops, "rp_k12_recruit", "rp_k12_footman", "rp_k12_skirmisher")
+  upgrade2(troops, "rp_k12_footman", "rp_k12_infantry", "rp_k12_rider")
+  upgrade(troops, "rp_k12_infantry", "rp_k12_elite_guard")
+  upgrade(troops, "rp_k12_rider", "rp_k12_wing_knight")
+  upgrade(troops, "rp_k12_skirmisher", "rp_k12_gunner")
+  upgrade(troops, "rp_k12_gunner", "rp_k12_sharpshooter")
+  # K13 Martian Syndicate
+  upgrade2(troops, "rp_k13_recruit", "rp_k13_brawler", "rp_k13_gunslinger")
+  upgrade2(troops, "rp_k13_brawler", "rp_k13_ronin", "rp_k13_outrider")
+  upgrade(troops, "rp_k13_ronin", "rp_k13_samurai")
+  upgrade(troops, "rp_k13_outrider", "rp_k13_cruiser")
+  upgrade(troops, "rp_k13_gunslinger", "rp_k13_shotgunner")
+  upgrade(troops, "rp_k13_shotgunner", "rp_k13_sniper")
+  # K14 Iron Shogunate
+  upgrade2(troops, "rp_k14_recruit", "rp_k14_droid", "rp_k14_skirmisher")
+  upgrade2(troops, "rp_k14_droid", "rp_k14_ruster", "rp_k14_cavalry")
+  upgrade(troops, "rp_k14_ruster", "rp_k14_juggernaut")
+  upgrade(troops, "rp_k14_cavalry", "rp_k14_rocket_knight")
+  upgrade(troops, "rp_k14_skirmisher", "rp_k14_driller")
+  upgrade(troops, "rp_k14_driller", "rp_k14_heavy_gunner")

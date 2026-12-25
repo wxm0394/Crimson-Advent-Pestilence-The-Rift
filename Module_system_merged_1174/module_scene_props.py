@@ -3181,6 +3181,10 @@ scene_props = [
 #INVASION MODE END
 
 
+  # V2.1 M4 Dynamic Cataclysm battlefield rift props (non-blocking visual overgrowth)
+  ("rp_rift_tree_a", 0, "rp_mars_tree_e_1", "0", []),
+  ("rp_rift_tree_b", 0, "rp_mars_tree_f_1", "0", []),
+  ("rp_rift_rock_a", 0, "rp_mars_rock_c", "0", []),
 ]
 
 from merged_ext_props import merged_ext_props

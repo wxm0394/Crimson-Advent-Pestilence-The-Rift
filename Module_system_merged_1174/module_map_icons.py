@@ -255,4 +255,9 @@ map_icons = [
   ("map_flag_kingdom_f",0,"map_flag_kingdom_f", banner_scale,0),
   ("banner_136",0,"map_flag_15", banner_scale,0),
   ("bandit_lair",mcn_no_shadow,"map_bandit_lair", 0.45, 0),
+  # V2.1 M4 Dynamic Cataclysm world-map corruption icons
+  ("rp_rift_town", mcn_no_shadow, "map_town_steppe_a", 0.38, 0),
+  ("rp_rift_castle", mcn_no_shadow, "map_bandit_lair", 0.48, 0),
+  ("rp_rift_village", mcn_no_shadow, "map_village_burnt_a", 0.46, 0),
+  ("rp_rift_marker", mcn_no_shadow, "rp_mars_tree_e_1", 0.06, 0),
 ]

@@ -1,4 +1,4 @@
-82
+84
 grass 6442469688324 5
  grass_a  0
  grass_b  0
@@ -269,14 +269,8 @@ tree_17 17184066572 4
  0 0
  tree_17_d  bo_tree_17_d
  0 0
-palm 17184071680 4
- rp_mars_tree_e_1  bo_tree_e_1
- 0 0
- rp_mars_tree_e_2  bo_tree_e_2
- 0 0
- rp_mars_tree_e_3  bo_tree_e_3
- 0 0
- rp_mars_tree_f_1  bo_tree_f_1
+palm 17184063520 1
+ palm_a  bo_palm_a
  0 0
 tree_new_1 17184066572 2
  tree_a01  bo_tree_a01
@@ -292,14 +286,10 @@ bush_new_3 300647713804 1
  bush_new_b  0
 bush_new_4 300647713804 1
  bush_new_c  0
-dry_bush 300647713804 3
- rp_mars_tree_8_a  0
- rp_mars_tree_8_b  0
- rp_mars_beech_d  0
-dry_leaves 300647713804 3
- rp_mars_tree_9_a  0
- rp_mars_tree_9_b  0
- rp_mars_beech_e  0
+dry_bush 300647713804 1
+ dry_bush  0
+dry_leaves 300647713804 1
+ dry_leaves  0
 tree_new_2 17184066572 2
  tree_b01  bo_tree_b01
  0 0
@@ -368,3 +358,41 @@ valleyRock_flatRounded_small 21476933632 3
 valleyRock_flatRounded_big 21476933632 2
  valleyRock_flatRounded_big_1  bo_valleyRock_flatRounded_big_1
  valleyRock_flatRounded_big_2  bo_valleyRock_flatRounded_big_2
+rp_mars_alien_trees 51543810048 14
+ rp_mars_tree_e_1  bo_tree_e_1
+ 0 0
+ rp_mars_tree_e_2  bo_tree_e_2
+ 0 0
+ rp_mars_tree_e_3  bo_tree_e_3
+ 0 0
+ rp_mars_tree_f_1  bo_tree_f_1
+ 0 0
+ rp_mars_tree_f_2  bo_tree_f_1
+ 0 0
+ rp_mars_tree_f_3  bo_tree_f_1
+ 0 0
+ rp_mars_tree_8_a  bo_tree_e_1
+ 0 0
+ rp_mars_tree_8_b  bo_tree_e_2
+ 0 0
+ rp_mars_tree_8_c  bo_tree_e_3
+ 0 0
+ rp_mars_tree_9_a  bo_tree_f_1
+ 0 0
+ rp_mars_tree_9_b  bo_tree_f_1
+ 0 0
+ rp_mars_tree_11_c  bo_tree_e_1
+ 0 0
+ rp_mars_beech_d  bo_tree_e_2
+ 0 0
+ rp_mars_beech_e  bo_tree_e_3
+ 0 0
+rp_mars_alien_rocks 42951843840 8
+ rp_mars_rock_c  0
+ rp_mars_rock_d  0
+ rp_mars_rock_e  0
+ rp_mars_rock_f  0
+ rp_mars_rock_g  0
+ rp_mars_rock_h  0
+ rp_mars_rock_i  0
+ rp_mars_rock_k  0

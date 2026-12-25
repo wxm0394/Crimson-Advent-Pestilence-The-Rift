@@ -11,8 +11,8 @@
   "bad_rfver_header_details": [],
   "flora_parse_ok": true,
   "flora_parse_details": {
-    "entries": 82,
-    "meshes": 211,
+    "entries": 84,
+    "meshes": 226,
     "errors": []
   },
   "skybox_parse_ok": true,
@@ -372,62 +372,19 @@
     "mars_flora_and_skyboxes": {
       "flora_kinds": {
         "source": "/home/wxm/GOG Games/Mount Blade Warband/game/Data/flora_kinds.txt",
-        "entry_count": 82,
+        "entry_count": 84,
         "patched_desert_slots": {
           "palm": {
+            "moved_to_desert": true,
+            "flags": "0x400400020"
+          },
+          "rp_mars_alien_trees": {
             "is_tree": true,
-            "meshes": [
-              {
-                "mesh": "rp_mars_tree_e_1",
-                "body": "bo_tree_e_1"
-              },
-              {
-                "mesh": "rp_mars_tree_e_2",
-                "body": "bo_tree_e_2"
-              },
-              {
-                "mesh": "rp_mars_tree_e_3",
-                "body": "bo_tree_e_3"
-              },
-              {
-                "mesh": "rp_mars_tree_f_1",
-                "body": "bo_tree_f_1"
-              }
-            ]
+            "count": 14
           },
-          "dry_bush": {
+          "rp_mars_alien_rocks": {
             "is_tree": false,
-            "meshes": [
-              {
-                "mesh": "rp_mars_tree_8_a",
-                "body": "0"
-              },
-              {
-                "mesh": "rp_mars_tree_8_b",
-                "body": "0"
-              },
-              {
-                "mesh": "rp_mars_beech_d",
-                "body": "0"
-              }
-            ]
-          },
-          "dry_leaves": {
-            "is_tree": false,
-            "meshes": [
-              {
-                "mesh": "rp_mars_tree_9_a",
-                "body": "0"
-              },
-              {
-                "mesh": "rp_mars_tree_9_b",
-                "body": "0"
-              },
-              {
-                "mesh": "rp_mars_beech_e",
-                "body": "0"
-              }
-            ]
+            "count": 8
           }
         }
       },
@@ -1901,7 +1858,7 @@
       "rp_copied": 186,
       "rp_skipped_conflict": 38
     },
-    "total_mod_dds_files": 390,
+    "total_mod_dds_files": 389,
     "rp_skipped_conflicts_sample": [
       "bark_b.dds",
       "bark_c.dds",
@@ -1934,14 +1891,9 @@
       "skybox_cloud_2.dds",
       "skybox_sunset_1.dds"
     ],
-    "mars_desert_material_refs": {
-      "map_desert": "desert",
-      "ground_desert": "desert",
-      "terrain_desert": "terrain_desert"
-    },
+    "mars_desert_material_refs": {},
     "mars_ground_overrides": [
-      "desert.dds",
-      "terrain_desert.dds"
+      "rp_mars_ground.dds"
     ],
     "mars_renamed_textures_count": 20,
     "mars_renamed_textures": [

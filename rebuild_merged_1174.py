@@ -16,7 +16,7 @@ import sys
 import glob
 
 import setup_ms_py3
-import expand_10_kingdoms
+import expand_14_kingdoms
 
 # Read-only source directories
 DIR_1010 = "native_1010/Native"
@@ -293,10 +293,20 @@ def format_item_py(new_raw_id, item, source_tag):
             if has_firearm:
                 trig_expr = FIREARM_TRIGGER_EXPR
 
+    flags_expr = str(item["flags"])
+    val_num = item["value"]
+    if new_raw_id == "dd_headless":
+        flags_expr = f"({item['flags']} & ~itp_merchandise)"
+    elif new_raw_id == "dd_witch_crossbow":
+        val_num = 3800
+
     if source_tag == "rp":
-        fac_expr = "[fac_kingdom_6, fac_kingdom_7, fac_kingdom_8, fac_kingdom_9, fac_kingdom_10]"
-    elif source_tag in ("cda", "dd"):
+        # M1: keep RP sci-fi gear out of K1..K6 human shops (deferred to M2 K7..K14)
+        fac_expr = "[fac_outlaws]"
+    elif source_tag == "cda":
         fac_expr = "[fac_kingdom_1, fac_kingdom_2, fac_kingdom_3, fac_kingdom_4, fac_kingdom_5]"
+    elif source_tag == "dd":
+        fac_expr = "[fac_kingdom_1, fac_kingdom_2, fac_kingdom_3, fac_kingdom_4, fac_kingdom_5, fac_kingdom_6]"
     else:
         fac_expr = None
 
@@ -304,18 +314,18 @@ def format_item_py(new_raw_id, item, source_tag):
         trig_slot = trig_expr if trig_expr else "[]"
         return (
             f"[{new_raw_id!r}, {disp_name!r}, {meshes_py}, "
-            f"{item['flags']}, {item['caps']}, {item['value']}, "
+            f"{flags_expr}, {item['caps']}, {val_num}, "
             f"{stats_expr}, {item['imodbits']}, {trig_slot}, {fac_expr}]"
         )
     if trig_expr:
         return (
             f"[{new_raw_id!r}, {disp_name!r}, {meshes_py}, "
-            f"{item['flags']}, {item['caps']}, {item['value']}, "
+            f"{flags_expr}, {item['caps']}, {val_num}, "
             f"{stats_expr}, {item['imodbits']}, {trig_expr}]"
         )
     return (
         f"[{new_raw_id!r}, {disp_name!r}, {meshes_py}, "
-        f"{item['flags']}, {item['caps']}, {item['value']}, "
+        f"{flags_expr}, {item['caps']}, {val_num}, "
         f"{stats_expr}, {item['imodbits']}]"
     )
 
@@ -592,14 +602,14 @@ def patch_factions():
         ('"Khergit Khanate"', '"The Rowdies"'),
         ('"Kingdom of Nords"', '"The Cleaver Clan"'),
         ('"Kingdom of Rhodoks"', '"The Unholy Circle"'),
-        ('"Sarranid Sultanate"', '"The Dark Mech Dominion"'),
+        ('"Sarranid Sultanate"', '"Order of the Pale Sands"'),
     ]
     for old, new in replacements:
         assert old in txt, f"Faction name {old} not found in module_factions.py"
         txt = txt.replace(old, new, 1)
     with open(mf_path, "w", encoding="latin-1") as f:
         f.write(txt)
-    print("[3/7] Patched module_factions.py (K1..K5 -> CDA, K6 -> The Dark Mech Dominion)")
+    print("[3/7] Patched module_factions.py (K1..K5 -> CDA, K6 -> Order of the Pale Sands)")
 
 
 def map_inv(inv_indices, idx_map):
@@ -874,82 +884,8 @@ def build_troops_extension(troops_1010, troops_cda, troops_dd, troops_rp, idx_ma
                 "keep_hero_flags": rid.startswith("kingdom_"),
             }
 
-    # C2. K6 (The Dark Mech Dominion) <- RP K1 (swadian_*) mapped to sarranid_* slots + kingdom_6_lord + K6 lords
-    k6_map = [
-        ("sarranid_recruit", "swadian_recruit"),
-        ("sarranid_footman", "swadian_militia"),
-        ("sarranid_veteran_footman", "swadian_footman"),
-        ("sarranid_infantry", "swadian_infantry"),
-        ("sarranid_guard", "swadian_sergeant"),
-        ("sarranid_skirmisher", "swadian_skirmisher"),
-        ("sarranid_archer", "swadian_crossbowman"),
-        ("sarranid_master_archer", "swadian_sharpshooter"),
-        ("sarranid_horseman", "swadian_man_at_arms"),
-        ("sarranid_mamluke", "swadian_knight"),
-        ("sarranid_messenger", "swadian_messenger"),
-        ("sarranid_deserter", "swadian_deserter"),
-        ("sarranid_prison_guard", "swadian_prison_guard"),
-        ("sarranid_castle_guard", "swadian_castle_guard"),
-    ]
-    for dst_id, rp_src_id in k6_map:
-        src_t = rp_by_id[rp_src_id]
-        inv = map_inv(src_t["inv"], idx_maps["rp"])
-        f1, f2 = pack_troop_faces(src_t["faces"])
-        overrides[dst_id] = {
-            "name": src_t["name"].replace("_", " "),
-            "plural": src_t["plural"].replace("_", " "),
-            "flags": ((src_t["flags"] & ~0xF) | RP_ALIEN_SKIN),
-            "inv": inv,
-            "attrib": pack_troop_attrib(src_t["attrib"]),
-            "wp": pack_troop_wp(src_t["wp"]),
-            "skills": pack_troop_skills(src_t["skills"]),
-            "f1": f1,
-            "f2": f2,
-            "keep_hero_flags": False,
-        }
-
-    # K6 King (kingdom_6_lord) <- RP kingdom_1_lord (Overlord Harlaus -> Overlord Hakim)
-    rp_k1_king = rp_by_id["kingdom_1_lord"]
-    overrides["kingdom_6_lord"] = {
-        "name": "Dark Mech Overlord Hakim",
-        "plural": "Overlord Hakim",
-        "flags": None,
-        "inv": map_inv(rp_k1_king["inv"], idx_maps["rp"]),
-        "attrib": None,
-        "wp": None,
-        "skills": None,
-        "f1": None,
-        "f2": None,
-        "keep_hero_flags": True,
-    }
-    # K6 Lords (knight_6_1..knight_6_20) <- RP knight_1_1..knight_1_20 Dark Mech equipment + 9 custom RP lord names
+    # C2. K6 (Order of the Pale Sands) is fully handled by expand_14_kingdoms.py (100% pure human + DD gear)
     renamed_k6_lords = []
-    for n_lord in range(1, 21):
-        rp_lord_id = f"knight_1_{n_lord}"
-        if rp_lord_id in rp_by_id:
-            rp_l = rp_by_id[rp_lord_id]
-            base_l = base_by_id.get(rp_lord_id)
-            lord_name = None
-            lord_plural = None
-            if base_l is not None and rp_l["name"] != base_l["name"]:
-                lord_name = rp_l["name"].replace("_", " ")
-                # Keep male lord flags intact for Warband marriage/dialogue script compatibility
-                if lord_name == "Lady Mandrake":
-                    lord_name = "Lord Mandrake"
-                lord_plural = lord_name[5:] if lord_name.startswith("Lord ") else lord_name
-                renamed_k6_lords.append((f"knight_6_{n_lord}", lord_name))
-            overrides[f"knight_6_{n_lord}"] = {
-                "name": lord_name,
-                "plural": lord_plural,
-                "flags": None,
-                "inv": map_inv(rp_l["inv"], idx_maps["rp"]),
-                "attrib": None,
-                "wp": None,
-                "skills": None,
-                "f1": None,
-                "f2": None,
-                "keep_hero_flags": True,
-            }
 
     # C2b. RP Modified Companions (npc1..npc16, strictly protecting DD Plague Doctor npc12 Jeremus)
     migrated_rp_companions = []
@@ -1177,13 +1113,9 @@ def patch_party_templates_and_spawners():
     with open(mpt_path, "w", encoding="latin-1") as f:
         f.write(txt)
 
+    # M1: pause all pt_rp_* roaming spawns (deferred to M2/M3); only low-frequency heretic ascetics in K1..K5
     pt_list = [
         "pt_dd_plague_horde",
-        "pt_rp_funguian_raiders",
-        "pt_rp_ancestral_horde",
-        "pt_rp_space_federation_patrol",
-        "pt_rp_termite_swarm",
-        "pt_rp_red_planet_mutants",
     ]
 
     def build_spawn_ops(cap):
@@ -1193,7 +1125,7 @@ def patch_party_templates_and_spawners():
                 "     (try_begin),",
                 f'       (store_num_parties_of_template, ":num_parties", "{pt}"),',
                 f'       (lt, ":num_parties", {cap}),',
-                '       (store_random_in_range, ":spawn_point", towns_begin, towns_end),',
+                '       (store_random_in_range, ":spawn_point", "p_town_1", "p_town_19"),',
                 f'       (spawn_around_party, ":spawn_point", "{pt}"),',
                 '       (assign, ":new_party", reg0),',
                 '       (party_set_ai_behavior, ":new_party", ai_bhvr_patrol_location),',
@@ -1203,12 +1135,12 @@ def patch_party_templates_and_spawners():
             ])
         return "\n".join(lines)
 
-    # 1. Immediate startup spawner in module_triggers.py (fires once at 0.1h so all 6 armies are active immediately)
+    # 1. Immediate startup spawner in module_triggers.py (1 low-freq heretic band in northern human lands)
     mtr_path = os.path.join(DST_MS, "module_triggers.py")
     with open(mtr_path, "r", encoding="latin-1") as f:
         tr_txt = f.read()
     init_trigger = f'''
-  # Three-way merged initial roaming armies spawner (fires once immediately on new game)
+  # M1 initial low-frequency heretic ascetic spawner (northern K1..K5 only)
   (0.1, 0, ti_once, [],
    [
 {build_spawn_ops(1)}
@@ -1221,15 +1153,15 @@ def patch_party_templates_and_spawners():
     with open(mtr_path, "w", encoding="latin-1") as f:
         f.write(tr_txt)
 
-    # 2. Periodic 36-hour spawner in module_simple_triggers.py (max 2 parties per template + patrol AI)
+    # 2. Periodic 72-hour spawner in module_simple_triggers.py (max 1 heretic party in K1..K5)
     mst_path = os.path.join(DST_MS, "module_simple_triggers.py")
     with open(mst_path, "r", encoding="latin-1") as f:
         st_txt = f.read()
     spawn_trigger = f'''
-  # Three-way merged special roaming armies spawner (max 2 parties per template, checked every 36 hours)
-  (36,
+  # M1 low-frequency heretic ascetic spawner (max 1 party in K1..K5, checked every 72 hours)
+  (72,
    [
-{build_spawn_ops(2)}
+{build_spawn_ops(1)}
    ]),
 ]
 '''
@@ -1602,11 +1534,7 @@ def compile_and_verify(item_counts, meshes_by_mod, fallback_logs, cda_props):
             "fac_kingdom_3": "The Rowdies",
             "fac_kingdom_4": "The Cleaver Clan",
             "fac_kingdom_5": "The Unholy Circle",
-            "fac_kingdom_6": "The Dark Mech Dominion",
-            "fac_kingdom_7": "Kingdom of The Funguian",
-            "fac_kingdom_8": "The Ancestral Khanate",
-            "fac_kingdom_9": "The Space Federation",
-            "fac_kingdom_10": "The Termite Colony",
+            "fac_kingdom_6": "Order of the Pale Sands",
         },
         "item_meshes_by_mod": {k: sorted(v) for k, v in meshes_by_mod.items()},
         "all_imported_item_meshes": sorted(set().union(*meshes_by_mod.values())),
@@ -1645,7 +1573,6 @@ def main():
     troops_rp = parse_troops_v1(os.path.join(DIR_RP, "troops.txt"))
 
     patch_factions()
-    expand_10_kingdoms.patch_factions_10(DST_MS)
     _gen_fac = (
         "import sys; sys.path.insert(0, '.'); "
         "from process_common import convert_to_identifier; "
@@ -1667,7 +1594,7 @@ def main():
     patch_skins()
     patch_scenes()
     cda_props = build_scene_props_extension()
-    expand_10_kingdoms.apply_10_kingdoms(DST_MS, troops_1010, troops_rp, idx_maps["rp"])
+    expand_14_kingdoms.apply_14_kingdoms(DST_MS, troops_1010, troops_dd, troops_rp, idx_maps)
     compile_and_verify(item_counts, meshes_by_mod, fallback_logs, cda_props)
 
 

@@ -1513,29 +1513,14 @@ def patch_mars_flora_and_skyboxes() -> dict:
         flora_lines = f.read().splitlines()
 
     FKF_TREE = 0x00400000
-    # For fkf_tree slots (palm), Warband expects 2 lines per mesh: "<mesh> <body>\n 0 0".
-    # For non-fkf_tree slots (dry_bush, dry_leaves), Warband expects 1 line per mesh: "<mesh> 0".
-    desert_slot_specs = {
-        "palm": [
-            ("rp_mars_tree_e_1", "bo_tree_e_1"),
-            ("rp_mars_tree_e_2", "bo_tree_e_2"),
-            ("rp_mars_tree_e_3", "bo_tree_e_3"),
-            ("rp_mars_tree_f_1", "bo_tree_f_1"),
-        ],
-        "dry_bush": [
-            ("rp_mars_tree_8_a", "0"),
-            ("rp_mars_tree_8_b", "0"),
-            ("rp_mars_beech_d", "0"),
-        ],
-        "dry_leaves": [
-            ("rp_mars_tree_9_a", "0"),
-            ("rp_mars_tree_9_b", "0"),
-            ("rp_mars_beech_e", "0"),
-        ],
-    }
+    FKF_DESERT = 0x00000020
+    FKF_DESERT_FOREST = 0x00002000
+    # M4: Keep native Sarranid desert oasis palms on fkf_desert (0x0020) and bind 2 dedicated
+    #     alien spore-forest entries exclusively to fkf_desert_forest (0x2000 = rt_desert_forest)!
+    desert_slot_specs = {}
 
     flora_header_count = int(flora_lines[0].strip())
-    out_flora = [flora_lines[0]]
+    out_flora = [str(flora_header_count + 2)]
     idx = 1
     entries_seen = 0
     patched_slots = {}
@@ -1555,7 +1540,16 @@ def patch_mars_flora_and_skyboxes() -> dict:
         lines_per_mesh = 2 if is_tree else 1
         entries_seen += 1
 
-        if slot_id in desert_slot_specs:
+        if slot_id == "palm":
+            # Move native palm off fkf_desert_forest (0x2000) onto fkf_desert (0x0020) so human desert keeps palms
+            # while rt_desert_forest is 100% exclusively RP alien flora!
+            palm_flags = (flags & ~FKF_DESERT_FOREST) | FKF_DESERT
+            out_flora.append(" ".join([slot_id, str(palm_flags), parts[2]] + parts[3:]))
+            total_sub_lines = n_meshes * lines_per_mesh
+            for j in range(1, total_sub_lines + 1):
+                out_flora.append(flora_lines[idx + j])
+            patched_slots["palm"] = {"moved_to_desert": True, "flags": hex(palm_flags)}
+        elif slot_id in desert_slot_specs:
             new_pairs = desert_slot_specs[slot_id]
             new_parts = [slot_id, parts[1], str(len(new_pairs))] + parts[3:]
             out_flora.append(" ".join(new_parts))
@@ -1585,6 +1579,47 @@ def patch_mars_flora_and_skyboxes() -> dict:
     assert entries_seen == flora_header_count, (
         f"flora_kinds.txt entry mismatch: header={flora_header_count}, parsed={entries_seen}"
     )
+
+    # Append 2 exclusive rt_desert_forest (0x2000) RP alien spore-forest & Martian rock entries
+    mars_tree_pairs = [
+        ("rp_mars_tree_e_1", "bo_tree_e_1"),
+        ("rp_mars_tree_e_2", "bo_tree_e_2"),
+        ("rp_mars_tree_e_3", "bo_tree_e_3"),
+        ("rp_mars_tree_f_1", "bo_tree_f_1"),
+        ("rp_mars_tree_f_2", "bo_tree_f_1"),
+        ("rp_mars_tree_f_3", "bo_tree_f_1"),
+        ("rp_mars_tree_8_a", "bo_tree_e_1"),
+        ("rp_mars_tree_8_b", "bo_tree_e_2"),
+        ("rp_mars_tree_8_c", "bo_tree_e_3"),
+        ("rp_mars_tree_9_a", "bo_tree_f_1"),
+        ("rp_mars_tree_9_b", "bo_tree_f_1"),
+        ("rp_mars_tree_11_c", "bo_tree_e_1"),
+        ("rp_mars_beech_d", "bo_tree_e_2"),
+        ("rp_mars_beech_e", "bo_tree_e_3"),
+    ]
+    mars_rock_pairs = [
+        ("rp_mars_rock_c", "0"),
+        ("rp_mars_rock_d", "0"),
+        ("rp_mars_rock_e", "0"),
+        ("rp_mars_rock_f", "0"),
+        ("rp_mars_rock_g", "0"),
+        ("rp_mars_rock_h", "0"),
+        ("rp_mars_rock_i", "0"),
+        ("rp_mars_rock_k", "0"),
+    ]
+    mars_tree_flags = (12 << 32) | FKF_TREE | FKF_DESERT_FOREST
+    out_flora.append(f"rp_mars_alien_trees {mars_tree_flags} {len(mars_tree_pairs)}")
+    for m_nm, b_nm in mars_tree_pairs:
+        out_flora.append(f" {m_nm}  {b_nm}")
+        out_flora.append(" 0 0")
+    mars_rock_flags = (10 << 32) | 0x00210000 | FKF_DESERT_FOREST
+    out_flora.append(f"rp_mars_alien_rocks {mars_rock_flags} {len(mars_rock_pairs)}")
+    for m_nm, b_nm in mars_rock_pairs:
+        out_flora.append(f" {m_nm}  {b_nm}")
+    patched_slots["rp_mars_alien_trees"] = {"is_tree": True, "count": len(mars_tree_pairs)}
+    patched_slots["rp_mars_alien_rocks"] = {"is_tree": False, "count": len(mars_rock_pairs)}
+    flora_header_count += 2
+
     flora_text = "\n".join(out_flora) + "\n"
     for dst in (os.path.join(TARGET_DIR, "flora_kinds.txt"), os.path.join(target_data_dir, "flora_kinds.txt")):
         with open(dst, "w", encoding="utf-8") as f:
@@ -1618,6 +1653,23 @@ def patch_mars_flora_and_skyboxes() -> dict:
 
     # Pick both non-HDR and HDR (sf_HDR = 0x20000000) templates from native skyboxes.txt
     SF_HDR = 0x20000000
+    SF_CLOUDS_1 = 16
+    SF_CLOUDS_2 = 32
+    SF_CLOUDS_3 = 64
+
+    # M1: Strip sf_clouds_3 (64) from ALL normal skyboxes so 64 is strictly reserved for blood-moon skyboxes
+    cleaned_body_sky_lines = []
+    for rec in sky_records:
+        rec_copy = list(rec)
+        toks = rec_copy[0].split()
+        raw_fl = int(toks[1])
+        had_c3 = bool(raw_fl & SF_CLOUDS_3)
+        fl = raw_fl & ~SF_CLOUDS_3
+        if had_c3 and (fl & (SF_CLOUDS_1 | SF_CLOUDS_2)) == 0:
+            fl |= SF_CLOUDS_2
+        toks[1] = str(fl)
+        rec_copy[0] = " ".join(toks)
+        cleaned_body_sky_lines.extend(rec_copy)
 
     def _find_sky_tmpl(prefix: str, want_hdr: bool) -> list:
         for rec in sky_records:
@@ -1652,12 +1704,15 @@ def patch_mars_flora_and_skyboxes() -> dict:
     for sym, tmpl_rec in blood_specs:
         toks = tmpl_rec[0].split()
         toks[0] = sym
+        # Exclusive sf_clouds_3 (64) bitmask: strip low cloud bits (16, 32) and set 64
+        fl = (int(toks[1]) & ~(SF_CLOUDS_1 | SF_CLOUDS_2)) | SF_CLOUDS_3
+        toks[1] = str(fl)
         appended_sky_lines.append(" ".join(toks))
         for extra_l in tmpl_rec[1:]:
             appended_sky_lines.append(extra_l)
 
     new_sky_count = orig_sky_count + len(blood_specs)
-    out_sky = [str(new_sky_count)] + body_sky_lines + appended_sky_lines
+    out_sky = [str(new_sky_count)] + cleaned_body_sky_lines + appended_sky_lines
     sky_text = "\n".join(out_sky) + "\n"
     for dst in (os.path.join(TARGET_DIR, "skyboxes.txt"), os.path.join(target_data_dir, "skyboxes.txt")):
         with open(dst, "w", encoding="utf-8") as f:
@@ -1929,6 +1984,27 @@ def assemble_brfs_and_module_ini(manifest: dict):
         if not src_path:
             raise FileNotFoundError(f"Unique mod BRF missing: {res_name}.brf in {src_dir}")
         out_path = os.path.join(TARGET_RESOURCE_DIR, f"{res_name}.brf")
+        if res_name == "thieves" and os.path.isfile(out_path):
+            # Preserve b60acec Linux-case-patched Merged_Mod_1174/Resource/thieves.brf byte-for-byte
+            with open(out_path, "rb") as _tf:
+                _tp = parse_brf(_tf.read(), out_path)
+            _kept = {"texture": [], "material": [], "mesh": [], "body": []}
+            for _sec in _tp["sections"]:
+                if _sec["tag"] in _kept and _sec["entries"]:
+                    _kept[_sec["tag"]].extend(e["name"] for e in _sec["entries"])
+            register_mod_symbols(_kept)
+            unique_brf_names.append(res_name)
+            unique_brf_stats.append({
+                "src": out_path,
+                "dst": out_path,
+                "preserved_patched": True,
+                "kept_counts": {k: len(v) for k, v in _kept.items()},
+                "removed_duplicates": {},
+                "removed_variations": [],
+                "remapped_shaders": [],
+            })
+            print(f"  Unique BRF {res_name}: preserved existing patched file ({ {k: len(v) for k, v in _kept.items()} })")
+            continue
         st = filter_and_write_brf(
             src_path,
             out_path,
@@ -2274,31 +2350,16 @@ def assemble_textures(mars_texture_copies: list = None):
     rp_desert_src = os.path.join(rp_tex_dir, "desert.dds")
     assert os.path.isfile(rp_desert_src), f"Missing RP desert texture: {rp_desert_src}"
 
-    # Inspect CommonRes/materials.brf for desert ground materials' diffuse textures
-    desert_targets = {"desert.dds", "terrain_desert.dds"}
-    cm_path = resolve_brf_path(COMMONRES_DIR, "materials")
+    # M1: Preserve native human Sarranid desert ground; save RP Mars ground as rp_mars_ground.dds for M2
     desert_material_refs = {}
-    if cm_path:
-        with open(cm_path, "rb") as f:
-            cm_parsed = parse_brf(f.read(), cm_path)
-        for sec in cm_parsed["sections"]:
-            if sec["tag"] == "material" and sec["entries"]:
-                for e in sec["entries"]:
-                    mn = e["name"].strip().lower()
-                    if mn in ("desert", "ground_desert", "map_desert", "terrain_desert"):
-                        diff_a = e["tags"][1].strip() if len(e["tags"]) > 1 else ""
-                        desert_material_refs[e["name"]] = diff_a
-                        if diff_a and diff_a.lower() != "none":
-                            tex_fn = diff_a if diff_a.lower().endswith(".dds") else f"{diff_a}.dds"
-                            if tex_fn.lower() not in NORTHERN_PROTECTED_TEXTURES:
-                                desert_targets.add(tex_fn)
-
     mars_ground_overrides = []
-    for dst_fn in sorted(desert_targets, key=lambda x: x.lower()):
-        assert dst_fn.lower() not in NORTHERN_PROTECTED_TEXTURES, f"Refusing to overwrite northern texture: {dst_fn}"
-        shutil.copy2(rp_desert_src, os.path.join(TARGET_TEXTURES_DIR, dst_fn))
-        seen_lower[dst_fn.lower()] = ("rp_mars_desert", dst_fn)
-        mars_ground_overrides.append(dst_fn)
+    for stale_desert in ("desert.dds", "terrain_desert.dds"):
+        stale_fp = os.path.join(TARGET_TEXTURES_DIR, stale_desert)
+        if os.path.isfile(stale_fp):
+            os.remove(stale_fp)
+    shutil.copy2(rp_desert_src, os.path.join(TARGET_TEXTURES_DIR, "rp_mars_ground.dds"))
+    seen_lower["rp_mars_ground.dds"] = ("rp_mars_desert_reserved", "rp_mars_ground.dds")
+    mars_ground_overrides.append("rp_mars_ground.dds")
 
     # 5. Copy renamed RP alien face (rp_manface_*.dds) and blood-moon skybox (rp_skybox_1..4.dds) textures
     mars_renamed_copied = []

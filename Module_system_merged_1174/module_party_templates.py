@@ -116,25 +116,40 @@ party_templates = [
   ("kingdom_5_reinforcements_b", "{!}kingdom_5_reinforcements_b", 0, 0, fac_commoners, 0, [(trp_rhodok_crossbowman,3,6),(trp_rhodok_trained_crossbowman,2,4)]),
   ("kingdom_5_reinforcements_c", "{!}kingdom_5_reinforcements_c", 0, 0, fac_commoners, 0, [(trp_rhodok_veteran_spearman,2,3),(trp_rhodok_veteran_crossbowman,1,2)]), 
 
-  ("kingdom_6_reinforcements_a", "{!}kingdom_6_reinforcements_a", 0, 0, fac_commoners, 0, [(trp_sarranid_recruit,5,10),(trp_sarranid_footman,2,4)]),
-  ("kingdom_6_reinforcements_b", "{!}kingdom_6_reinforcements_b", 0, 0, fac_commoners, 0, [(trp_sarranid_skirmisher,2,4),(trp_sarranid_veteran_footman,2,3),(trp_sarranid_footman,1,3)]),
-  ("kingdom_6_reinforcements_c", "{!}kingdom_6_reinforcements_c", 0, 0, fac_commoners, 0, [(trp_sarranid_horseman,3,5)]),
+  ("kingdom_6_reinforcements_a", "{!}kingdom_6_reinforcements_a", 0, 0, fac_commoners, 0, [(trp_sarranid_recruit,5,10),(trp_sarranid_footman,2,4),(trp_k6_bandaged_sister,2,4)]),
+  ("kingdom_6_reinforcements_b", "{!}kingdom_6_reinforcements_b", 0, 0, fac_commoners, 0, [(trp_sarranid_skirmisher,2,4),(trp_sarranid_veteran_footman,2,3),(trp_k6_blood_rose_sister,1,3),(trp_k6_resown_sister,1,2)]),
+  ("kingdom_6_reinforcements_c", "{!}kingdom_6_reinforcements_c", 0, 0, fac_commoners, 0, [(trp_sarranid_horseman,2,4),(trp_k6_plague_doctor,1,2),(trp_k6_crimson_lion_sister,1,2),(trp_k6_mail_sister,1,2)]),
+  ("kingdom_7_reinforcements_a", "{!}kingdom_7_reinforcements_a", 0, 0, fac_commoners, 0, [(trp_rp_k1_recruit,5,10),(trp_rp_k1_militia,2,4)]),
+  ("kingdom_7_reinforcements_b", "{!}kingdom_7_reinforcements_b", 0, 0, fac_commoners, 0, [(trp_rp_k1_footman,3,6),(trp_rp_k1_crossbowman,2,4)]),
+  ("kingdom_7_reinforcements_c", "{!}kingdom_7_reinforcements_c", 0, 0, fac_commoners, 0, [(trp_rp_k1_infantry,2,4),(trp_rp_k1_man_at_arms,2,3),(trp_rp_k1_knight,1,2)]),
 
-  ("kingdom_7_reinforcements_a", "{!}kingdom_7_reinforcements_a", 0, 0, fac_commoners, 0, [(trp_rp_k2_vaegir_recruit,5,10),(trp_rp_k2_vaegir_footman,2,4)]),
-  ("kingdom_7_reinforcements_b", "{!}kingdom_7_reinforcements_b", 0, 0, fac_commoners, 0, [(trp_rp_k2_vaegir_veteran,2,4),(trp_rp_k2_vaegir_skirmisher,2,4),(trp_rp_k2_vaegir_archer,1,3)]),
-  ("kingdom_7_reinforcements_c", "{!}kingdom_7_reinforcements_c", 0, 0, fac_commoners, 0, [(trp_rp_k2_vaegir_horseman,2,3),(trp_rp_k2_vaegir_guard,1,2),(trp_rp_k2_vaegir_knight,1,2)]),
+  ("kingdom_8_reinforcements_a", "{!}kingdom_8_reinforcements_a", 0, 0, fac_commoners, 0, [(trp_rp_k2_vaegir_recruit,5,10),(trp_rp_k2_vaegir_footman,2,4)]),
+  ("kingdom_8_reinforcements_b", "{!}kingdom_8_reinforcements_b", 0, 0, fac_commoners, 0, [(trp_rp_k2_vaegir_veteran,3,6),(trp_rp_k2_vaegir_archer,2,4)]),
+  ("kingdom_8_reinforcements_c", "{!}kingdom_8_reinforcements_c", 0, 0, fac_commoners, 0, [(trp_rp_k2_vaegir_infantry,2,4),(trp_rp_k2_vaegir_horseman,2,3),(trp_rp_k2_vaegir_knight,1,2)]),
 
-  ("kingdom_8_reinforcements_a", "{!}kingdom_8_reinforcements_a", 0, 0, fac_commoners, 0, [(trp_rp_k3_khergit_tribesman,4,7),(trp_rp_k3_khergit_skirmisher,4,8)]),
-  ("kingdom_8_reinforcements_b", "{!}kingdom_8_reinforcements_b", 0, 0, fac_commoners, 0, [(trp_rp_k3_khergit_horseman,2,4),(trp_rp_k3_khergit_horse_archer,2,4),(trp_rp_k3_khergit_skirmisher,1,2)]),
-  ("kingdom_8_reinforcements_c", "{!}kingdom_8_reinforcements_c", 0, 0, fac_commoners, 0, [(trp_rp_k3_khergit_lancer,2,4),(trp_rp_k3_khergit_veteran_horse_archer,2,3)]),
+  ("kingdom_9_reinforcements_a", "{!}kingdom_9_reinforcements_a", 0, 0, fac_commoners, 0, [(trp_rp_k3_khergit_tribesman,5,10),(trp_rp_k3_khergit_skirmisher,2,4)]),
+  ("kingdom_9_reinforcements_b", "{!}kingdom_9_reinforcements_b", 0, 0, fac_commoners, 0, [(trp_rp_k3_khergit_horseman,3,6),(trp_rp_k3_khergit_horse_archer,2,4)]),
+  ("kingdom_9_reinforcements_c", "{!}kingdom_9_reinforcements_c", 0, 0, fac_commoners, 0, [(trp_rp_k3_khergit_lancer,2,4),(trp_rp_k3_khergit_veteran_horse_archer,2,3)]),
 
-  ("kingdom_9_reinforcements_a", "{!}kingdom_9_reinforcements_a", 0, 0, fac_commoners, 0, [(trp_rp_k4_nord_recruit,4,8),(trp_rp_k4_nord_footman,3,6)]),
-  ("kingdom_9_reinforcements_b", "{!}kingdom_9_reinforcements_b", 0, 0, fac_commoners, 0, [(trp_rp_k4_nord_trained_footman,2,4),(trp_rp_k4_nord_huntsman,2,4),(trp_rp_k4_nord_archer,2,3)]),
-  ("kingdom_9_reinforcements_c", "{!}kingdom_9_reinforcements_c", 0, 0, fac_commoners, 0, [(trp_rp_k4_nord_warrior,2,4),(trp_rp_k4_nord_veteran,1,3),(trp_rp_k4_nord_veteran_archer,1,2)]),
+  ("kingdom_10_reinforcements_a", "{!}kingdom_10_reinforcements_a", 0, 0, fac_commoners, 0, [(trp_rp_k4_nord_recruit,5,10),(trp_rp_k4_nord_footman,2,4)]),
+  ("kingdom_10_reinforcements_b", "{!}kingdom_10_reinforcements_b", 0, 0, fac_commoners, 0, [(trp_rp_k4_nord_trained_footman,3,6),(trp_rp_k4_nord_archer,2,4)]),
+  ("kingdom_10_reinforcements_c", "{!}kingdom_10_reinforcements_c", 0, 0, fac_commoners, 0, [(trp_rp_k4_nord_warrior,2,4),(trp_rp_k4_nord_veteran,1,3),(trp_rp_k4_nord_champion,1,2)]),
 
-  ("kingdom_10_reinforcements_a", "{!}kingdom_10_reinforcements_a", 0, 0, fac_commoners, 0, [(trp_rp_k5_rhodok_tribesman,5,10),(trp_rp_k5_rhodok_spearman,2,4)]),
-  ("kingdom_10_reinforcements_b", "{!}kingdom_10_reinforcements_b", 0, 0, fac_commoners, 0, [(trp_rp_k5_rhodok_trained_spearman,2,4),(trp_rp_k5_rhodok_crossbowman,2,4),(trp_rp_k5_rhodok_trained_crossbowman,1,3)]),
-  ("kingdom_10_reinforcements_c", "{!}kingdom_10_reinforcements_c", 0, 0, fac_commoners, 0, [(trp_rp_k5_rhodok_veteran_spearman,2,3),(trp_rp_k5_rhodok_sergeant,1,2),(trp_rp_k5_rhodok_sharpshooter,1,2)]),
+  ("kingdom_11_reinforcements_a", "{!}kingdom_11_reinforcements_a", 0, 0, fac_commoners, 0, [(trp_rp_k5_rhodok_tribesman,5,10),(trp_rp_k5_rhodok_spearman,2,4)]),
+  ("kingdom_11_reinforcements_b", "{!}kingdom_11_reinforcements_b", 0, 0, fac_commoners, 0, [(trp_rp_k5_rhodok_trained_spearman,3,6),(trp_rp_k5_rhodok_crossbowman,2,4)]),
+  ("kingdom_11_reinforcements_c", "{!}kingdom_11_reinforcements_c", 0, 0, fac_commoners, 0, [(trp_rp_k5_rhodok_veteran_spearman,2,4),(trp_rp_k5_rhodok_sharpshooter,1,3),(trp_rp_k5_rhodok_sergeant,1,2)]),
+
+  ("kingdom_12_reinforcements_a", "{!}kingdom_12_reinforcements_a", 0, 0, fac_commoners, 0, [(trp_rp_k12_recruit,5,10),(trp_rp_k12_footman,2,4)]),
+  ("kingdom_12_reinforcements_b", "{!}kingdom_12_reinforcements_b", 0, 0, fac_commoners, 0, [(trp_rp_k12_infantry,3,5),(trp_rp_k12_gunner,2,4)]),
+  ("kingdom_12_reinforcements_c", "{!}kingdom_12_reinforcements_c", 0, 0, fac_commoners, 0, [(trp_rp_k12_rider,2,4),(trp_rp_k12_elite_guard,1,3),(trp_rp_k12_wing_knight,1,2)]),
+
+  ("kingdom_13_reinforcements_a", "{!}kingdom_13_reinforcements_a", 0, 0, fac_commoners, 0, [(trp_rp_k13_recruit,5,10),(trp_rp_k13_brawler,2,4)]),
+  ("kingdom_13_reinforcements_b", "{!}kingdom_13_reinforcements_b", 0, 0, fac_commoners, 0, [(trp_rp_k13_ronin,3,5),(trp_rp_k13_shotgunner,2,4)]),
+  ("kingdom_13_reinforcements_c", "{!}kingdom_13_reinforcements_c", 0, 0, fac_commoners, 0, [(trp_rp_k13_outrider,2,4),(trp_rp_k13_samurai,1,3),(trp_rp_k13_cruiser,1,2)]),
+
+  ("kingdom_14_reinforcements_a", "{!}kingdom_14_reinforcements_a", 0, 0, fac_commoners, 0, [(trp_rp_k14_recruit,5,10),(trp_rp_k14_droid,2,4)]),
+  ("kingdom_14_reinforcements_b", "{!}kingdom_14_reinforcements_b", 0, 0, fac_commoners, 0, [(trp_rp_k14_ruster,3,5),(trp_rp_k14_driller,2,4)]),
+  ("kingdom_14_reinforcements_c", "{!}kingdom_14_reinforcements_c", 0, 0, fac_commoners, 0, [(trp_rp_k14_cavalry,2,4),(trp_rp_k14_juggernaut,1,3),(trp_rp_k14_rocket_knight,1,2)]),
 
 ##  ("kingdom_1_reinforcements_a", "kingdom_1_reinforcements_a", 0, 0, fac_commoners, 0, [(trp_swadian_footman,3,7),(trp_swadian_skirmisher,5,10),(trp_swadian_militia,11,26)]),
 ##  ("kingdom_1_reinforcements_b", "kingdom_1_reinforcements_b", 0, 0, fac_commoners, 0, [(trp_swadian_man_at_arms,5,10),(trp_swadian_infantry,5,10),(trp_swadian_crossbowman,3,8)]),
@@ -171,6 +186,20 @@ party_templates = [
   ("leaded_looters","Band of robbers",icon_axeman|carries_goods(8)|pf_quest_party,0,fac_neutral,bandit_personality,[(trp_looter_leader,1,1),(trp_looter,3,3)]),
 
   # Three-way merged full-strength roaming armies (DD + RP 4 otherworld kingdoms + mutants)
-  ("dd_plague_horde", "Plague Horde", icon_axeman|carries_goods(4), 0, fac_outlaws, bandit_personality, [(trp_dd_plague_zealot, 10, 24), (trp_dd_plague_doctor_cultist, 4, 12), (trp_dd_flagellant_fighter, 4, 10), (trp_dd_witch_hunter_crossbowman, 3, 8), (trp_dd_death_reaper, 2, 6)]),
+  ("dd_plague_horde", "Heretic Ascetic Fanatics", icon_axeman|carries_goods(4), 0, fac_outlaws, bandit_personality, [(trp_dd_plague_zealot, 10, 24), (trp_dd_plague_doctor_cultist, 4, 12), (trp_dd_flagellant_fighter, 4, 10), (trp_dd_witch_hunter_crossbowman, 3, 8), (trp_dd_death_reaper, 2, 6)]),
+  ("rp_funguian_raiders", "Funguian Expedition", icon_axeman|carries_goods(4), 0, fac_outlaws, bandit_personality, [(trp_rp_k2_vaegir_recruit, 10, 22), (trp_rp_k2_vaegir_footman, 6, 14), (trp_rp_k2_vaegir_archer, 5, 12), (trp_rp_k2_vaegir_guard, 3, 8), (trp_rp_k2_vaegir_knight, 2, 6), (trp_rp_k2_lord, 1, 1)]),
+  ("rp_ancestral_horde", "Ancestral Khanate Horde", icon_khergit|carries_goods(4), 0, fac_outlaws, bandit_personality, [(trp_rp_k3_khergit_tribesman, 8, 18), (trp_rp_k3_khergit_skirmisher, 6, 14), (trp_rp_k3_khergit_horseman, 5, 12), (trp_rp_k3_khergit_veteran_horse_archer, 4, 10), (trp_rp_k3_khergit_lancer, 3, 8), (trp_rp_k3_lord, 1, 1)]),
+  ("rp_space_federation_patrol", "Space Federation Expedition", icon_gray_knight|carries_goods(4), 0, fac_outlaws, bandit_personality, [(trp_rp_k4_nord_recruit, 8, 18), (trp_rp_k4_nord_warrior, 6, 14), (trp_rp_k4_nord_veteran, 4, 10), (trp_rp_k4_nord_champion, 3, 8), (trp_rp_k4_nord_veteran_archer, 4, 10), (trp_rp_k4_lord, 1, 1)]),
+  ("rp_termite_swarm", "Termite Colony Swarm", icon_axeman|carries_goods(4), 0, fac_outlaws, bandit_personality, [(trp_rp_k5_rhodok_tribesman, 10, 24), (trp_rp_k5_rhodok_spearman, 6, 14), (trp_rp_k5_rhodok_veteran_spearman, 4, 10), (trp_rp_k5_rhodok_sergeant, 3, 8), (trp_rp_k5_rhodok_sharpshooter, 4, 10), (trp_rp_k5_lord, 1, 1)]),
   ("rp_red_planet_mutants", "Red Planet Mutants", icon_khergit|carries_goods(4), 0, fac_outlaws, bandit_personality, [(trp_rp_rock_golem, 4, 10), (trp_rp_cactus_bandit, 6, 16), (trp_rp_deadman_bandit, 4, 12), (trp_rp_werewolf_raider, 3, 8), (trp_rp_saddled_bandit, 4, 10), (trp_rp_aquarian_raider, 4, 10)]),
+
+  # Milestone M2: 6 independent RP catastrophe roamer party templates (0 spawns at game start)
+  ("rp_rock_golems", "Obsidian Golem Brood", icon_axeman|carries_goods(2), 0, fac_rp_outlaw_golems, bandit_personality, [(trp_rp_boss_golem_king,1,1),(trp_rp_rock_golem,8,20)]),
+  ("rp_cactus_bandits", "Cactus Wastelanders", icon_axeman|carries_goods(2), 0, fac_rp_outlaw_cactus, bandit_personality, [(trp_rp_boss_cactus_warlord,1,1),(trp_rp_cactus_bandit,10,24)]),
+  ("rp_deadman_bandits", "Deadman Outlaws", icon_khergit_horseman_b|carries_goods(2), 0, fac_rp_outlaw_deadmen, bandit_personality, [(trp_rp_boss_deadman_marshall,1,1),(trp_rp_deadman_bandit,10,22)]),
+  ("rp_aquarian_raiders", "Abyssal Aquarians", icon_axeman|carries_goods(2), 0, fac_rp_outlaw_aquarians, bandit_personality, [(trp_rp_boss_aquarian_lord,1,1),(trp_rp_aquarian_raider,10,24)]),
+  ("rp_saddled_bandits", "Crimson Banditos", icon_khergit_horseman_b|carries_goods(2), 0, fac_rp_outlaw_banditos, bandit_personality, [(trp_rp_boss_bandito_boss,1,1),(trp_rp_saddled_bandit,10,24)]),
+  ("rp_werewolf_pack", "Crimson Werewolf Pack", icon_khergit_horseman_b|carries_goods(2), 0, fac_rp_outlaw_werewolves, bandit_personality, [(trp_rp_boss_alpha_werewolf,1,1),(trp_rp_werewolf_raider,8,18)]),
+  # V2.1 M4 Static non-interactive world-map rift corruption visual marker
+  ("rp_rift_marker", "{!}Rift Spore", icon_rp_rift_marker|pf_is_static|pf_always_visible|pf_hide_defenders|pf_no_label, 0, fac_neutral, 0, []),
 ]

@@ -206,9 +206,9 @@ slot_faction_morale_of_player_troops    = 99
 
 #diplomacy
 slot_faction_truce_days_with_factions_begin 			= 120
-slot_faction_provocation_days_with_factions_begin 		= 140
-slot_faction_war_damage_inflicted_on_factions_begin 	= 160
-slot_faction_sum_advice_about_factions_begin 			= 180
+slot_faction_provocation_days_with_factions_begin 		= 150
+slot_faction_war_damage_inflicted_on_factions_begin 	= 180
+slot_faction_sum_advice_about_factions_begin 			= 210
 
 #revolts -- notes for self
 #type 1 -- minor revolt, aimed at negotiating change without changing the ruler
@@ -1897,3 +1897,19 @@ ACHIEVEMENT_QUEEN = 77,
 ACHIEVEMENT_EMPRESS = 78,
 ACHIEVEMENT_TALK_OF_THE_TOWN = 79,
 ACHIEVEMENT_LADY_OF_THE_LAKE = 80,
+
+slot_village_last_sister_recruit_day = 235
+
+# Milestone M2: Alien invader & catastrophe slots (above diplomacy stride 210..239)
+slot_faction_is_invader = 250
+slot_faction_cataclysm_active = 251
+slot_troop_no_respawn = 252
+
+# V2.1 M3/M4 Cataclysm & Dynamic Rift Terrain slots
+slot_faction_invasion_host    = 260
+slot_faction_cataclysm_wave   = 261
+slot_center_is_rift_corrupted = 510
+slot_center_original_icon     = 511
+slot_center_rift_marker_1     = 512
+slot_center_rift_marker_2     = 513
+slot_center_rift_marker_3     = 514
