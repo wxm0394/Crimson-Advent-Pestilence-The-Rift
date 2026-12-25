@@ -549,8 +549,7 @@ def patch_village_sister_recruitment(ms_dir):
         (neg|party_slot_eq, "$current_town", slot_village_state, svs_looted),
         (neg|party_slot_eq, "$current_town", slot_village_state, svs_being_raided),
         (neg|party_slot_ge, "$current_town", slot_village_infested_by_bandits, 1),
-        (party_get_slot, ":orig_fac", "$current_town", slot_center_original_faction),
-        (faction_slot_eq, ":orig_fac", slot_faction_culture, "fac_culture_6"),
+        (party_slot_eq, "$current_town", slot_center_culture, "fac_culture_6"),
         (party_slot_ge, "$current_town", slot_center_player_relation, 0),
         (store_current_day, ":cur_day"),
         (neg|party_slot_ge, "$current_town", slot_village_last_sister_recruit_day, ":cur_day"),
@@ -635,14 +634,22 @@ def patch_audit_fixes(ms_dir):
         '      (troop_clear_inventory, ":merchant_troop"),\n'
         '      (troop_add_merchandise, ":merchant_troop", itp_type_goods, ":number_of_items_in_village"),',
         '      (troop_clear_inventory, ":merchant_troop"),\n'
-        '      (party_get_slot, ":cur_faction", ":village_no", slot_center_original_faction),\n'
+        '      (store_faction_of_party, ":cur_faction", ":village_no"),\n'
+        '      (try_begin),\n'
+        '        (neg|is_between, ":cur_faction", npc_kingdoms_begin, npc_kingdoms_end),\n'
+        '        (party_get_slot, ":cur_faction", ":village_no", slot_center_original_faction),\n'
+        '      (try_end),\n'
         '      (troop_add_merchandise_with_faction, ":merchant_troop", ":cur_faction", itp_type_goods, ":number_of_items_in_village"),',
     )
     stxt = stxt.replace(
         '\t  (troop_clear_inventory, ":cur_merchant"),\n'
         '      (troop_add_merchandise, ":cur_merchant", itp_type_goods, ":number_of_items_in_town"),',
         '\t  (troop_clear_inventory, ":cur_merchant"),\n'
-        '      (party_get_slot, ":cur_faction", ":cur_center", slot_center_original_faction),\n'
+        '      (store_faction_of_party, ":cur_faction", ":cur_center"),\n'
+        '      (try_begin),\n'
+        '        (neg|is_between, ":cur_faction", npc_kingdoms_begin, npc_kingdoms_end),\n'
+        '        (party_get_slot, ":cur_faction", ":cur_center", slot_center_original_faction),\n'
+        '      (try_end),\n'
         '      (troop_add_merchandise_with_faction, ":cur_merchant", ":cur_faction", itp_type_goods, ":number_of_items_in_town"),',
     )
 
@@ -1621,11 +1628,11 @@ def _m2_patch_scripts(ms_dir):
     )
     roamer_diplo = '''
       # Milestone M2: Fixed diplomacy matrix for 6 independent RP catastrophe roamers
-      (try_for_range, ":r_fac", "fac_rp_outlaw_golems", "fac_undeads"),
+      (try_for_range, ":r_fac", "fac_rp_outlaw_golems", "fac_rp_outlaws_end"),
         (try_for_range, ":a_fac", "fac_kingdom_7", "fac_kingdoms_end"),
           (call_script, "script_set_relation", ":r_fac", ":a_fac", 50),
         (try_end),
-        (try_for_range, ":r_fac2", "fac_rp_outlaw_golems", "fac_undeads"),
+        (try_for_range, ":r_fac2", "fac_rp_outlaw_golems", "fac_rp_outlaws_end"),
           (neq, ":r_fac", ":r_fac2"),
           (call_script, "script_set_relation", ":r_fac", ":r_fac2", 30),
         (try_end),
