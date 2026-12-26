@@ -216,6 +216,8 @@ def apply_troop_extensions(troops):
   apply_k6_pale_sands_overhaul(troops)
   # 5. Apply M2 alien kingdoms K7..K14 & 6 catastrophe roamer bosses
   apply_m2_alien_troops(troops)
+  # 6. Append M5 Named RP Outlaw Overlords & Dedal Tavern troops at end of troops (zero range overlap)
+  troops.extend(M5_EXTRA_TROOPS)
 
 
 def apply_merged_upgrades(troops):
@@ -886,6 +888,53 @@ def _m2_build_kings_and_lords():
       lords.append(t)
   return kings, lords
 
+
+
+# --- M5: 6 Unique Named RP Outlaw Overlord Heroes + 4 Dedal Tavern Troops (appended at end of troops; zero overlap) ---
+M5_EXTRA_TROOPS = [
+  _m2_mk("rp_overlord_golem", "Obsidian Colossus Krag", "Obsidian Colossus Krag",
+         tf_hero|tf_unmoveable_in_party_window|_G_CAV, fac_rp_outlaw_golems,
+         [itm_rp_golem_hed, itm_rp_golem_bod, itm_rp_golem_bts, itm_rp_golem_a_hnd, itm_rp_golem_def, itm_rp_golemstones, itm_rp_golem_mnt],
+         40, wp_melee(260), knows_common|knows_ironflesh_10|knows_power_strike_10|knows_riding_7|knows_athletics_6, seed=901),
+  _m2_mk("rp_overlord_cactus", "Thorn-King Saguaro", "Thorn-King Saguaro",
+         tf_hero|tf_unmoveable_in_party_window|_G_RNGG, fac_rp_outlaw_cactus,
+         [itm_rp_cactus_bandit_b, itm_rp_cow_sombre, itm_rp_poncho_c, itm_rp_reptileskin_jac, itm_rp_cowboy_boots, itm_rp_enviro_gloves, itm_rp_henry_rifle, itm_rp_cartridges, itm_rp_cartridges, itm_rp_bastard_cimitar],
+         38, wp_melee(220)|wp_firearm(260), knows_common|knows_ironflesh_8|knows_power_strike_8|knows_athletics_7, seed=902),
+  _m2_mk("rp_overlord_deadman", "Marshal Ashbone", "Marshal Ashbone",
+         tf_hero|tf_unmoveable_in_party_window|_G_CAV|tf_guarantee_ranged, fac_rp_outlaw_deadmen,
+         [itm_rp_skelecow_head, itm_rp_deadgang_bandit_a, itm_rp_deadgang_outfit, itm_rp_cowboy_boots, itm_rp_enviro_gloves, itm_rp_ghost_horse, itm_rp_d_barel_shot, itm_rp_cartridges, itm_rp_cartridges, itm_rp_sword_khergit_4],
+         38, wp_melee(230)|wp_firearm(255), knows_common|knows_ironflesh_8|knows_power_strike_8|knows_riding_8, seed=903),
+  _m2_mk("rp_overlord_aquarian", "Abyssal Regent Thalassa", "Abyssal Regent Thalassa",
+         tf_hero|tf_unmoveable_in_party_window|_G_INFG|tf_guarantee_ranged, fac_rp_outlaw_aquarians,
+         [itm_rp_fishhed, itm_rp_hadesicehelm, itm_rp_aquarin_tun, itm_rp_jellfish_armor, itm_rp_trans_legs, itm_rp_alien_gauntlets, itm_rp_alien_rifle_a, itm_rp_cartridges, itm_rp_cartridges, itm_rp_vns_guardian_swrd],
+         39, wp_melee(245)|wp_firearm(245), knows_common|knows_ironflesh_9|knows_power_strike_9|knows_athletics_7, seed=904),
+  _m2_mk("rp_overlord_bandito", "El Diablo Rojo", "El Diablo Rojo",
+         tf_hero|tf_unmoveable_in_party_window|_G_CAV|tf_guarantee_ranged, fac_rp_outlaw_banditos,
+         [itm_rp_dark_cowboy, itm_rp_alien_bandit_c, itm_rp_villantrench, itm_rp_cowboy_boots, itm_rp_enviro_gloves, itm_rp_robo_courser, itm_rp_sniper_rifle, itm_rp_cartridges, itm_rp_cartridges, itm_rp_bastard_cimitar],
+         38, wp_melee(230)|wp_firearm(265), knows_common|knows_ironflesh_8|knows_power_strike_8|knows_riding_8, seed=905),
+  _m2_mk("rp_overlord_werewolf", "Fenrir the Blood-Howler", "Fenrir the Blood-Howler",
+         tf_hero|tf_unmoveable_in_party_window|_G_CAV, fac_rp_outlaw_werewolves,
+         [itm_rp_wermale, itm_rp_bufskin_jak, itm_rp_reptileskin_jac, itm_rp_cowboy_boots, itm_rp_enviro_gloves, itm_rp_ghost_horse, itm_rp_drk_lrd_swrd, itm_rp_bastard_cimitar],
+         40, wp_melee(270), knows_common|knows_ironflesh_10|knows_power_strike_10|knows_riding_8|knows_athletics_9, seed=906),
+  ["rp_outlaw_heroes_end", "{!}rp_outlaw_heroes_end", "{!}rp_outlaw_heroes_end", 0, 0, 0, fac_neutral, [], def_attrib|level(1), wp(10), 0, 0],
+
+  ["tavern_patron_drinker", "Tavern Patron", "Tavern Patrons",
+   tf_guarantee_boots|tf_guarantee_armor|tf_guarantee_gloves, 0, 0, fac_commoners,
+   [itm_linen_tunic, itm_coarse_tunic, itm_leather_apron, itm_leather_boots, itm_wrapping_boots, itm_dedal_kufel],
+   def_attrib|level(4), wp(40), knows_common, 0x000000018000100136db6db6db6db6db00000000001db6db0000000000000000, 0x0000000fcf00738b6db6db6db6db6db600000000001fffff0000000000000000],
+  ["tavern_patron_sitter", "Tavern Guest", "Tavern Guests",
+   tf_female|tf_guarantee_boots|tf_guarantee_armor, 0, 0, fac_commoners,
+   [itm_dress, itm_blue_dress, itm_woolen_dress, itm_ankle_boots, itm_wrapping_boots],
+   def_attrib|level(4), wp(40), knows_common, 0x000000018000000136db6db6db6db6db00000000001db6db0000000000000000, 0x0000000fcf00738b6db6db6db6db6db600000000001fffff0000000000000000],
+  ["tavern_musician_lute", "Tavern Lutenist", "Tavern Lutenists",
+   tf_guarantee_boots|tf_guarantee_armor|tf_guarantee_gloves, 0, 0, fac_commoners,
+   [itm_linen_tunic, itm_coarse_tunic, itm_leather_boots, itm_nomad_boots, itm_dedal_lutnia],
+   def_attrib|level(5), wp(50), knows_common, 0x000000018000200136db6db6db6db6db00000000001db6db0000000000000000, 0x0000000fcf00738b6db6db6db6db6db600000000001fffff0000000000000000],
+  ["tavern_musician_lyre", "Tavern Lyrist", "Tavern Lyrists",
+   tf_guarantee_boots|tf_guarantee_armor|tf_guarantee_gloves, 0, 0, fac_commoners,
+   [itm_linen_tunic, itm_coarse_tunic, itm_leather_boots, itm_nomad_boots, itm_dedal_lira],
+   def_attrib|level(5), wp(50), knows_common, 0x000000018000300136db6db6db6db6db00000000001db6db0000000000000000, 0x0000000fcf00738b6db6db6db6db6db600000000001fffff0000000000000000],
+]
 
 def apply_m2_alien_troops(troops):
   # 1. Insert 8 Alien Kings right after kingdom_6_lord

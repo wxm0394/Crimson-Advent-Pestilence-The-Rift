@@ -14672,7 +14672,10 @@ game_menus = [
         (try_end),
         (jump_to_menu, "mnu_cataclysm_qol_menu"),
       ]),
-     ("cataclysm_qol_back", [], "Back to camp.",
+           ("qol_debug_spawn_rp_bosses", [], "[Debug] Spawn all 6 Named RP Outlaw Overlords now",
+       [(call_script, "script_maintain_rp_outlaw_bosses", 1),
+        (jump_to_menu, "mnu_cataclysm_qol_menu")]),
+      ("cataclysm_qol_back", [], "Back to camp.",
       [
         (jump_to_menu, "mnu_camp"),
       ]),

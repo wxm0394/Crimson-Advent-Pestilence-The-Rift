@@ -1198,3 +1198,6 @@ itm_kicking_boots = 1196
 itm_restore_health_armour = 1197
 itm_javelin_bow_ammo = 1198
 itm_ccoop_new_items_end = 1199
+itm_dedal_kufel = 1200
+itm_dedal_lutnia = 1201
+itm_dedal_lira = 1202

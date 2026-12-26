@@ -1,4 +1,4 @@
-713
+718
 qstr_Next_Page Next_Page
 qstr_Game_Rules:^ Game_Rules:^
 qstr_0 0
@@ -362,6 +362,8 @@ qstr_Crimson_Rift_Cataclysm_ Crimson_Rift_Cataclysm_-_Final_Wave
 qstr_[Auto_Buy_Food]_Purc [Auto-Buy_Food]_Purchased_{reg1}_provisions_for_{reg2}_denars.
 qstr_[Auto_Sell_Loot]_Sol [Auto-Sell_Loot]_Sold_{reg1}_low-tier_items_for_{reg2}_denars.
 qstr_[Auto_Sell_Loot]_No_ [Auto-Sell_Loot]_No_eligible_loot_items_found_under_{reg3}_denars.
+qstr_{s1}_s_Warband {s1}'s_Warband
+qstr_Rift_Overlord_{s1}_h Rift_Overlord_{s1}_has_emerged_near_{s2}!
 qstr_You_got_keys_of_dung You_got_keys_of_dungeon.
 qstr_You_must_stay_behind You_must_stay_behind_the_line_on_the_ground!_Point_is_not_counted.
 qstr_Tutorial Tutorial
@@ -618,6 +620,8 @@ qstr_we_are_on_the_verge_ we_are_on_the_verge_of_victory._The_remaining_enemies_
 qstr_{!}current_town_was_ {!}current_town_was_{reg1},_now_moved_to_{s7}
 qstr_{playername}_when_we {playername},_when_we_started_our_long_walk,_few_people_had_the_courage_to_support_me._And_fewer_still_would_be_willing_to_put_their_lives_at_risk_for_my_cause._But_you_didn't_hesitate_for_a_moment_in_throwing_yourself_at_my_enemies._We_have_gone_through_a_lot_together,_and_there_were_times_I_came_close_to_losing_all_hope._But_with_God's_help,_we_prevailed._It_is_now_time_for_me_to_leave_your_company_and_take_what's_rightfully_mine._From_now_on,_I_will_carry_out_the_great_responsibility_of_ruling_{s3}._There_still_lie_many_challanges_ahead_and_I_count_on_your_help_in_overcoming_those._And_of_course,_you_will_always_remain_as_my_foremost_vassal.
 qstr__We_will_of_course_n _We_will_of_course_need_to_wait_until_the_realm_is_no_longer_on_campaign.
+qstr_Captured_Rift_Overlo Captured_Rift_Overlord!_Deliver_them_to_any_Ransom_Broker_in_a_tavern_for_a_5,000_denar_bounty.
+qstr_Rift_Overlord_{s1}_ha Rift_Overlord_{s1}_has_been_slain!_Claimed_2,500_denars_and_20_renown.
 qstr_I_am_{s4}_the_ruler_ I_am_{s4},_the_ruler_of_{s6}
 qstr_I_am_{s4}_a_vassal_o I_am_{s4},_a_vassal_of_{s6}
 qstr_{s9}{reg5?_and_the_l {s9}{reg5?_and_the_lord_of_{s8}.:.
@@ -671,6 +675,7 @@ qstr_{s11}_asked_you_to_d {s11}_asked_you_to_deliver_a_message_to_{s13},_who_is_
 qstr_You_agreed_to_challe You_agreed_to_challenge_{s13}_to_defend_{s11}'s_honour.
 qstr_{s5}__Persuasion_str {s5}_(Persuasion_strength:_{reg5})
 qstr_Persuasion_Attempt Persuasion_Attempt
+qstr_Turned_in_Rift_Overl Turned_in_Rift_Overlord_{s4}_for_5,000_denars,_+25_renown,_and_+2_honor!
 qstr_{!}DEBUG:_Gossip_for {!}DEBUG:_Gossip_for_troop_{reg3}
 qstr_{!}DEBUG:_{s3} {!}DEBUG:_{s3}
 qstr_A_villager_from_{s7} A_villager_from_{s7}_begged_you_to_save_their_village_from_the_bandits_that_took_refuge_there.

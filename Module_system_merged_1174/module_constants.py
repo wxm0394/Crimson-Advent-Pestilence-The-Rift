@@ -1918,3 +1918,7 @@ slot_center_rift_marker_5     = 516
 slot_center_rift_marker_6     = 517
 slot_center_rift_marker_7     = 518
 slot_center_rift_marker_8     = 519
+# M5: 6 Named RP Outlaw Overlord Heroes
+rp_outlaw_heroes_begin        = "trp_rp_overlord_golem"
+rp_outlaw_heroes_end          = "trp_rp_outlaw_heroes_end"
+slot_troop_rp_boss_respawn_day = 520

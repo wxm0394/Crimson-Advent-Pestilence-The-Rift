@@ -1309,3 +1309,11 @@ for _it in items:
       _it.append(_ALIEN_FACS)
     elif len(_it) == 8:
       _it.extend([[], _ALIEN_FACS])
+
+
+# Milestone M5: Dedal Tavern Animation hand-armor props (after items_end, non-merchandise)
+items.extend([
+  ["dedal_kufel",  "Tavern Tankard", [("dedal_kufelL", 0)],  itp_type_hand_armor, 0, 0, weight(0.5), imodbits_none],
+  ["dedal_lutnia", "Tavern Lute",    [("dedal_lutniaL", 0)], itp_type_hand_armor, 0, 0, weight(1.0), imodbits_none],
+  ["dedal_lira",   "Tavern Lyre",    [("dedal_liraL", 0)],   itp_type_hand_armor, 0, 0, weight(1.0), imodbits_none],
+])

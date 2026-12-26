@@ -231,6 +231,9 @@ sounds = [
  ("ccoop_sea_raider_taunt_1",sf_2d|sf_vol_8, ["encounter_sea_raider_9.ogg"]),
  ("ccoop_sea_raider_taunt_2",sf_2d|sf_vol_8, ["encounter_sea_raider_9b.ogg"]),
  ("ccoop_sea_raider_taunt_3",sf_2d|sf_vol_8, ["encounter_sea_raider_10.ogg"]),
+ # M5 Dedal Tavern Ambient Music (3D positional, non-looping; re-triggered cleanly in tavern)
+ ("dedal_tavern_lute", sf_vol_6|sf_priority_6, ["dedal_tavern_lute_1.ogg", "dedal_tavern_lute_2.ogg", "dedal_tavern_lute_3.ogg"]),
+ ("dedal_tavern_lyre", sf_vol_6|sf_priority_6, ["dedal_tavern_lyre_1.ogg", "dedal_tavern_lyre_2.ogg", "dedal_tavern_lyre_3.ogg"]),
  ("sounds_end", sf_2d|sf_priority_10|sf_vol_10, ["enemy_scored_a_point.ogg"]),
  #INVASION MODE END
 ]

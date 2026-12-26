@@ -1,5 +1,5 @@
 itemsfile version 3
-1200
+1203
  itm_no_item INVALID_ITEM INVALID_ITEM 1  invalid_item 0  12582914 9223388529554358287 3 0 1.500000 100 0 0 0 0 16384 103 0 90 0 522 528
  0
 0
@@ -5765,6 +5765,18 @@ itemsfile version 3
 0
 
  itm_ccoop_new_items_end Items_End Items_End 1  shield_round_a 0  0 0 1 0 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_dedal_kufel Tavern_Tankard Tavern_Tankard 1  dedal_kufelL 0  15 0 0 0 0.500000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_dedal_lutnia Tavern_Lute Tavern_Lute 1  dedal_lutniaL 0  15 0 0 0 1.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_dedal_lira Tavern_Lyre Tavern_Lyre 1  dedal_liraL 0  15 0 0 0 1.000000 100 0 0 0 0 0 0 0 0 0 0 0
  0
 0
 

@@ -619,5 +619,7 @@ script_apply_cataclysm_battle_atmosphere = 617
 script_spawn_cataclysm_battle_props = 618
 script_qol_auto_buy_food = 619
 script_qol_auto_sell_low_loot = 620
+script_cf_spawn_rp_outlaw_boss = 621
+script_maintain_rp_outlaw_bosses = 622
 
 

@@ -5385,6 +5385,80 @@ dialogs = [
 ##   "No, I want to go on my own.", "close_window", []],
 
 
+# === M5: Named RP Outlaw Overlord & Dedal Tavern Patron Dialogs ===
+  [anyone, "start",
+   [(eq, "$talk_context", tc_hero_defeated),
+    (is_between, "$g_talk_troop", rp_outlaw_heroes_begin, rp_outlaw_heroes_end)],
+   "The Rift bleeds... yet you have broken my warband, mortal. What will you do with me?",
+   "rp_overlord_defeat_answer",
+   [(troop_set_slot, "$g_talk_troop", slot_troop_leaded_party, -1)]],
+
+  [anyone|plyr, "rp_overlord_defeat_answer", [],
+   "Bind this abomination! Any ransom broker will pay a fortune for a Rift Overlord.",
+   "rp_overlord_defeat_capture",
+   [(party_force_add_prisoners, "p_main_party", "$g_talk_troop", 1),
+    (troop_set_slot, "$g_talk_troop", slot_troop_prisoner_of_party, "p_main_party"),
+    (store_current_day, ":cur_day"),
+    (store_add, ":next_day", ":cur_day", 14),
+    (troop_set_slot, "$g_talk_troop", slot_troop_rp_boss_respawn_day, ":next_day"),
+    (display_message, "@Captured Rift Overlord! Deliver them to any Ransom Broker in a tavern for a 5,000 denar bounty.", 0xFF55FF88)]],
+
+  [anyone, "rp_overlord_defeat_capture", [],
+   "Chains will not hold the Rift forever...", "close_window", []],
+
+  [anyone|plyr, "rp_overlord_defeat_answer", [],
+   "End this monster right here and strip its war-spoils! (+2,500 denars, +20 renown)",
+   "rp_overlord_defeat_execute",
+   [(troop_set_slot, "$g_talk_troop", slot_troop_prisoner_of_party, -1),
+    (troop_add_gold, "trp_player", 2500),
+    (call_script, "script_change_troop_renown", "trp_player", 20),
+    (call_script, "script_change_player_honor", 1),
+    (store_current_day, ":cur_day"),
+    (store_add, ":next_day", ":cur_day", 21),
+    (troop_set_slot, "$g_talk_troop", slot_troop_rp_boss_respawn_day, ":next_day"),
+    (str_store_troop_name, s1, "$g_talk_troop"),
+    (display_message, "@Rift Overlord {s1} has been slain! Claimed 2,500 denars and 20 renown.", 0xFF55FF88)]],
+
+  [anyone, "rp_overlord_defeat_execute", [],
+   "Strike then... the Rift remembers!", "close_window", []],
+
+  # Map encounter taunt for the 6 Named RP Outlaw Overlords
+  [anyone, "start",
+   [(eq, "$talk_context", tc_party_encounter),
+    (is_between, "$g_talk_troop", rp_outlaw_heroes_begin, rp_outlaw_heroes_end)],
+   "You dare cross the hunting grounds of the Rift? Your bones will feed the red dust!",
+   "rp_overlord_encounter_reply", []],
+
+  [anyone|plyr, "rp_overlord_encounter_reply", [],
+   "Your reign of terror ends today. Draw your weapon!", "close_window", []],
+
+  # Prisoner chat if player talks to a captured Overlord in Party screen
+  [anyone, "start",
+   [(is_between, "$g_talk_troop", rp_outlaw_heroes_begin, rp_outlaw_heroes_end)],
+   "Enjoy your chains while they last, human. The Rift will swallow your towns whole.",
+   "close_window", []],
+
+  # Dedal Tavern Patron & Musician dialogues
+  [anyone, "start",
+   [(this_or_next|eq, "$g_talk_troop", "trp_tavern_patron_drinker"),
+    (eq, "$g_talk_troop", "trp_tavern_patron_sitter"),
+    (eq, "$g_cataclysm_wave_1_done", 1)],
+   "Keep your steel sharp, traveller. Folk say the crimson haze on the horizon is spreading closer every week... Pass me another mug.",
+   "close_window", []],
+
+  [anyone, "start",
+   [(this_or_next|eq, "$g_talk_troop", "trp_tavern_patron_drinker"),
+    (eq, "$g_talk_troop", "trp_tavern_patron_sitter")],
+   "Good ale and a warm hearth -- little else keeps the dark alleys at bay. Drink up while the roads are still open, friend.",
+   "close_window", []],
+
+  [anyone, "start",
+   [(this_or_next|eq, "$g_talk_troop", "trp_tavern_musician_lute"),
+    (eq, "$g_talk_troop", "trp_tavern_musician_lyre")],
+   "A song for the weary, traveller? Listen well -- a good tune lifts the heart even in the bleakest of times.",
+   "close_window", []],
+# === End M5 Start Dialogs ===
+
 #Troop commentary changes begin
   [anyone,"start", [(eq,"$talk_context",tc_hero_defeated),
                     (troop_slot_eq,"$g_talk_troop",slot_troop_occupation, slto_kingdom_hero)],
@@ -20188,6 +20262,46 @@ I suppose there are plenty of bounty hunters around to get the job done . . .", 
   [anyone|plyr,"ransom_broker_talk",
    [[store_num_regular_prisoners,reg(0)],[ge,reg(0),1]],
    "Then you'd better bring your purse. I have got prisoners to sell.", "ransom_broker_sell_prisoners",[]],
+  [anyone|plyr,"ransom_broker_talk",
+   [(assign, ":has_boss", 0),
+    (try_for_range, ":b", rp_outlaw_heroes_begin, rp_outlaw_heroes_end),
+      (party_count_prisoners_of_type, ":bc", "p_main_party", ":b"),
+      (gt, ":bc", 0),
+      (assign, ":has_boss", 1),
+    (try_end),
+    (eq, ":has_boss", 1)],
+   "I have captured a notorious Rift Outlaw Overlord to claim the bounty.", "ransom_broker_rp_boss_choose",[]],
+
+  [anyone,"ransom_broker_rp_boss_choose", [],
+   "By the heavens, you actually dragged one of those Rift horrors in alive! Which bounty are you turning in? I'll pay 5,000 denars on the spot.",
+   "ransom_broker_rp_boss_select", []],
+
+  [anyone|plyr|repeat_for_troops,"ransom_broker_rp_boss_select",
+   [(store_repeat_object, ":boss"),
+    (is_between, ":boss", rp_outlaw_heroes_begin, rp_outlaw_heroes_end),
+    (party_count_prisoners_of_type, ":bc", "p_main_party", ":boss"),
+    (gt, ":bc", 0),
+    (str_store_troop_name, s4, ":boss")],
+   "Hand over {s4} (5,000 denars + 25 renown).", "ransom_broker_rp_boss_paid",
+   [(store_repeat_object, ":boss"),
+    (party_remove_prisoners, "p_main_party", ":boss", 1),
+    (troop_set_slot, ":boss", slot_troop_prisoner_of_party, -1),
+    (troop_add_gold, "trp_player", 5000),
+    (call_script, "script_change_troop_renown", "trp_player", 25),
+    (call_script, "script_change_player_honor", 2),
+    (store_current_day, ":cur_day"),
+    (store_add, ":next_day", ":cur_day", 14),
+    (troop_set_slot, ":boss", slot_troop_rp_boss_respawn_day, ":next_day"),
+    (str_store_troop_name, s4, ":boss"),
+    (display_message, "@Turned in Rift Overlord {s4} for 5,000 denars, +25 renown, and +2 honor!", 0xFF55FF88)]],
+
+  [anyone|plyr,"ransom_broker_rp_boss_select", [],
+   "Never mind, I'll hold onto them for now.", "ransom_broker_pretalk", []],
+
+  [anyone,"ransom_broker_rp_boss_paid", [],
+   "Here is your purse -- 5,000 denars, well earned. The realm sleeps a little easier tonight.",
+   "ransom_broker_pretalk", []],
+
   [anyone|plyr,"ransom_broker_talk", [], "Tell me about what you do again.", "ransom_broker_intro_2",[]],
   
   

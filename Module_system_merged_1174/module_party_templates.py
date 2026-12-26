@@ -205,4 +205,11 @@ party_templates = [
   ("rp_rift_ground_a", "{!}Rift Ground A", icon_rp_rift_ground_a|pf_is_static|pf_always_visible|pf_hide_defenders|pf_no_label, 0, fac_neutral, 0, []),
   ("rp_rift_ground_b", "{!}Rift Ground B", icon_rp_rift_ground_b|pf_is_static|pf_always_visible|pf_hide_defenders|pf_no_label, 0, fac_neutral, 0, []),
   ("rp_rift_ground_c", "{!}Rift Ground C", icon_rp_rift_ground_c|pf_is_static|pf_always_visible|pf_hide_defenders|pf_no_label, 0, fac_neutral, 0, []),
+  # M5: 6 Dedicated RP Outlaw Overlord Boss Warband Templates (retinue only; tf_hero added via party_add_leader)
+  ("rp_boss_warband_golems",     "Obsidian Colossus Warband", icon_axeman|carries_goods(6),             0, fac_rp_outlaw_golems,     bandit_personality, [(trp_rp_boss_golem_king,2,3),(trp_rp_rock_golem,22,34)]),
+  ("rp_boss_warband_cactus",     "Thorn-King Warband",        icon_axeman|carries_goods(6),             0, fac_rp_outlaw_cactus,     bandit_personality, [(trp_rp_boss_cactus_warlord,2,3),(trp_rp_cactus_bandit,24,38)]),
+  ("rp_boss_warband_deadmen",    "Marshal Ashbone Posse",     icon_khergit_horseman_b|carries_goods(6), 0, fac_rp_outlaw_deadmen,    bandit_personality, [(trp_rp_boss_deadman_marshall,2,3),(trp_rp_deadman_bandit,24,36)]),
+  ("rp_boss_warband_aquarians",  "Abyssal Regent Host",       icon_axeman|carries_goods(6),             0, fac_rp_outlaw_aquarians,  bandit_personality, [(trp_rp_boss_aquarian_lord,2,3),(trp_rp_aquarian_raider,24,38)]),
+  ("rp_boss_warband_banditos",   "El Diablo Rojo Cartel",     icon_khergit_horseman_b|carries_goods(6), 0, fac_rp_outlaw_banditos,   bandit_personality, [(trp_rp_boss_bandito_boss,2,3),(trp_rp_saddled_bandit,24,38)]),
+  ("rp_boss_warband_werewolves", "Blood-Howler Pack",         icon_khergit_horseman_b|carries_goods(6), 0, fac_rp_outlaw_werewolves, bandit_personality, [(trp_rp_boss_alpha_werewolf,2,3),(trp_rp_werewolf_raider,22,34)]),
 ]

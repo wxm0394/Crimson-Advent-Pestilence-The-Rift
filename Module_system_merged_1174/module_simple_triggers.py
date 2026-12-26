@@ -4162,6 +4162,9 @@ simple_triggers = [
        (call_script, "script_spawn_cataclysm_roamer_in_hinterland", "fac_rp_outlaw_werewolves", "pt_rp_werewolf_pack", "fac_kingdom_2", "fac_kingdom_3", 3),
      (try_end),
 
+     # M5: Maintain 6 Unique Named RP Outlaw Overlord Bosses
+     (call_script, "script_maintain_rp_outlaw_bosses", 0),
+
      # Anti-zombie sweep: any active invader kingdom with 0 centers marks all party-less lords no_respawn
      (try_for_range, ":zf", "fac_kingdom_7", "fac_kingdoms_end"),
        (faction_slot_eq, ":zf", slot_faction_state, sfs_active),

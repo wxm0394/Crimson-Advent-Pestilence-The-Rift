@@ -282,6 +282,10 @@ lord_prison_break_confirm_4
 freed_lord_answer
 freed_lord_answer_1
 freed_lord_answer_2
+rp_overlord_defeat_answer
+rp_overlord_defeat_capture
+rp_overlord_defeat_execute
+rp_overlord_encounter_reply
 defeat_lord_answer
 defeat_lord_answer_1
 defeat_lord_answer_2
@@ -965,6 +969,9 @@ ransom_broker_ransom_me
 ransom_broker_pretalk
 ransom_broker_talk
 ransom_broker_sell_prisoners
+ransom_broker_rp_boss_choose
+ransom_broker_rp_boss_select
+ransom_broker_rp_boss_paid
 ransom_broker_ransom_companion
 ransom_broker_ransom_companion_choose
 ransom_broker_ransom_companion_name_sum

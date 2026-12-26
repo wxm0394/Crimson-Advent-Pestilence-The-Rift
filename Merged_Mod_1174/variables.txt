@@ -1212,6 +1212,8 @@ g_cataclysm_paused
 g_cataclysm_day_offset
 g_qol_auto_buy_food
 g_qol_auto_sell_threshold
+g_tavern_musician_agent
+g_tavern_music_type
 g_ccoop_disallow_horses
 g_presentation_obj_coop_companion_0
 g_presentation_obj_coop_companion_1
