@@ -1549,4 +1549,15 @@ triggers = [
    [
      (set_global_cloud_amount, 30),
    ]),
+
+  # M6 Plan A: Fire world-map camera-lock & live Martian red-earth sprawl presentation on first frame back on map
+  (0.0, 0, 0,
+   [
+     (eq, "$g_cataclysm_map_cutscene_pending", 1),
+     (map_free),
+   ],
+   [
+     (assign, "$g_cataclysm_map_cutscene_pending", 0),
+     (start_presentation, "prsnt_cataclysm_map_invasion"),
+   ]),
 ]

@@ -621,5 +621,6 @@ script_qol_auto_buy_food = 619
 script_qol_auto_sell_low_loot = 620
 script_cf_spawn_rp_outlaw_boss = 621
 script_maintain_rp_outlaw_bosses = 622
+script_spawn_center_rift_marker_slot = 623
 
 
