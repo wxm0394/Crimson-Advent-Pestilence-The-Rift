@@ -51497,8 +51497,13 @@ scripts = [
             (call_script, "script_give_center_to_lord", ":target_center", ":alien_king", 0),
           (try_end),
 
-          # 4. Stock strong alien garrison (5x reinforce)
-          (try_for_range, ":unused_r", 0, 5),
+          # 4. Stock strong alien garrison (5x First Cataclysm; 13x = 2.6x during Second Advent)
+          (assign, ":garr_rounds", 5),
+          (try_begin),
+            (eq, "$g_cataclysm_second_advent", 1),
+            (assign, ":garr_rounds", 13),
+          (try_end),
+          (try_for_range, ":unused_r", 0, ":garr_rounds"),
             (call_script, "script_cf_reinforce_party", ":target_center"),
           (try_end),
 
@@ -51523,11 +51528,17 @@ scripts = [
             (try_end),
             (try_begin),
               (eq, ":need_army", 1),
+              (troop_set_health, ":a_lord", 100),
               (call_script, "script_create_kingdom_hero_party", ":a_lord", ":target_center"),
               (try_begin),
                 (gt, "$pout_party", 0),
                 (party_is_active, "$pout_party"),
-                (try_for_range, ":unused_b", 0, 3),
+                (assign, ":army_rounds", 3),
+                (try_begin),
+                  (eq, "$g_cataclysm_second_advent", 1),
+                  (assign, ":army_rounds", 8),
+                (try_end),
+                (try_for_range, ":unused_b", 0, ":army_rounds"),
                   (call_script, "script_cf_reinforce_party", "$pout_party"),
                 (try_end),
               (try_end),
@@ -52106,6 +52117,197 @@ scripts = [
         (try_end),
         (party_set_slot, ":center_no", ":mslot", reg0),
         (party_set_flags, reg0, pf_no_label, 1),
+      (try_end),
+    ]),
+
+  # =========================================================================
+  # M7: Cataclysm Endgame Victory, 15-Day Peace, 2.5x-3x Second Advent & Final Seal
+  # =========================================================================
+  # script_enforce_human_postwar_peace
+  # Enforces peace across all active human kingdoms K1..K6 during the 15-day Post-Cataclysm Peace Accord
+  ("enforce_human_postwar_peace",
+    [
+      (try_for_range, ":fa", "fac_kingdom_1", "fac_kingdom_7"),
+        (faction_slot_eq, ":fa", slot_faction_state, sfs_active),
+        (store_add, ":fb_start", ":fa", 1),
+        (try_for_range, ":fb", ":fb_start", "fac_kingdom_7"),
+          (faction_slot_eq, ":fb", slot_faction_state, sfs_active),
+          (store_relation, ":rel", ":fa", ":fb"),
+          (try_begin),
+            (lt, ":rel", 0),
+            (call_script, "script_diplomacy_start_peace_between_kingdoms", ":fa", ":fb", 1),
+          (try_end),
+        (try_end),
+      (try_end),
+    ]),
+
+  # script_start_second_advent_invasion
+  # Revives all 8 Alien Kingdoms (K7..K14) at 2.5x-3x strength with rapid 4-wave cadence (+0/+10/+20/+30d)
+  ("start_second_advent_invasion",
+    [
+      (try_begin),
+        (lt, "$g_cataclysm_endgame_stage", 2),
+        (assign, "$g_cataclysm_endgame_stage", 2),
+        (assign, "$g_cataclysm_second_advent", 1),
+        (store_current_day, "$g_cataclysm_second_advent_day"),
+        (assign, "$g_cataclysm_wave_1_done", 0),
+        (assign, "$g_cataclysm_wave_2_done", 0),
+        (assign, "$g_cataclysm_wave_3_done", 0),
+        (assign, "$g_cataclysm_wave_4_done", 0),
+
+        # Cleanly revive all 8 alien factions and clear anti-zombie no_respawn locks
+        (try_for_range, ":af", "fac_kingdom_7", "fac_kingdoms_end"),
+          (faction_set_slot, ":af", slot_faction_state, sfs_inactive),
+          (faction_set_slot, ":af", slot_faction_cataclysm_active, 0),
+          (try_for_range, ":al", kings_begin, active_npcs_end),
+            (store_troop_faction, ":alf", ":al"),
+            (eq, ":alf", ":af"),
+            (troop_set_slot, ":al", slot_troop_no_respawn, 0),
+            (troop_set_health, ":al", 100),
+            (party_count_prisoners_of_type, ":in_p", "p_main_party", ":al"),
+            (try_begin),
+              (eq, ":in_p", 0),
+              (troop_set_slot, ":al", slot_troop_prisoner_of_party, -1),
+            (try_end),
+          (try_end),
+        (try_end),
+
+        (play_sound, "snd_gong"),
+        (display_message, "@[THE SECOND ADVENT] Humanity's fratricidal war has torn the Crimson Rift wide open! All 8 Alien Kingdoms return at 2.5x-3x strength!", 0xFFFF2211),
+        (call_script, "script_cf_cataclysm_wave_invasion", 1),
+      (try_end),
+    ]),
+
+  # script_check_cataclysm_endgame_state
+  # Called daily from the 24h Cataclysm trigger.
+  # Output: reg0 = current total alien-held centers (towns + castles + villages)
+  ("check_cataclysm_endgame_state",
+    [
+      # 1. Count all centers currently held by K7..K14
+      (assign, ":alien_centers", 0),
+      (try_for_range, ":c", centers_begin, centers_end),
+        (store_faction_of_party, ":cf", ":c"),
+        (is_between, ":cf", "fac_kingdom_7", "fac_kingdoms_end"),
+        (val_add, ":alien_centers", 1),
+      (try_end),
+      (assign, reg0, ":alien_centers"),
+
+      (store_current_day, ":cur_day"),
+
+      # 2. Stage 0 -> Stage 1: First Liberation Victory (all 4 waves fired & 0 alien centers left)
+      (try_begin),
+        (eq, "$g_cataclysm_endgame_stage", 0),
+        (eq, "$g_cataclysm_wave_1_done", 1),
+        (eq, "$g_cataclysm_wave_2_done", 1),
+        (eq, "$g_cataclysm_wave_3_done", 1),
+        (eq, "$g_cataclysm_wave_4_done", 1),
+        (eq, ":alien_centers", 0),
+
+        (assign, "$g_cataclysm_endgame_stage", 1),
+        (store_add, "$g_cataclysm_peace_until_day", ":cur_day", 15),
+        (assign, "$g_cataclysm_peace_expired_msg", 0),
+
+        # Immediately enforce 15-day Continental Peace Accord across K1..K6
+        (call_script, "script_enforce_human_postwar_peace"),
+
+        # Clear any residual sky clouds & reward player
+        (set_global_cloud_amount, 30),
+        (troop_add_gold, "trp_player", 10000),
+        (call_script, "script_change_troop_renown", "trp_player", 250),
+        (call_script, "script_change_player_honor", 15),
+        (play_sound, "snd_quest_completed"),
+        (dialog_box,
+         "@All 8 Alien Kingdoms have been driven from Calradia! Every Rift stronghold has fallen, the Martian red earth has receded, and the Crimson Roamers have ceased spawning.^^You receive 10,000 denars, +250 renown, and +15 honor.^^The surviving human kingdoms have signed a 15-day Continental Peace Accord. Yet beware: should all human kingdoms fall back into simultaneous total war after the truce expires, the bloodshed may tear open a far deadlier SECOND ADVENT (2.5x-3x strength)!",
+         "@Calradia Liberated - First Cataclysm Defeated"),
+
+      # 3. Stage 1: 15-Day Peace Enforcement & All-Human-War Second Advent Watch
+      (else_try),
+        (eq, "$g_cataclysm_endgame_stage", 1),
+        (try_begin),
+          (lt, ":cur_day", "$g_cataclysm_peace_until_day"),
+          (call_script, "script_enforce_human_postwar_peace"),
+        (else_try),
+          (try_begin),
+            (eq, "$g_cataclysm_peace_expired_msg", 0),
+            (assign, "$g_cataclysm_peace_expired_msg", 1),
+            (display_message, "@The 15-day Post-Cataclysm Peace Accord has expired. Old rivalries awaken across Calradia...", 0xFFFFCC44),
+          (try_end),
+
+          # Check if ALL active human kingdoms (K1..K6, requiring >= 2 active) are simultaneously at war
+          (assign, ":active_human_cnt", 0),
+          (assign, ":at_war_human_cnt", 0),
+          (try_for_range, ":hf", "fac_kingdom_1", "fac_kingdom_7"),
+            (faction_slot_eq, ":hf", slot_faction_state, sfs_active),
+            (val_add, ":active_human_cnt", 1),
+            (assign, ":this_at_war", 0),
+            (try_for_range, ":other_k", "fac_kingdom_1", "fac_kingdom_7"),
+              (neq, ":hf", ":other_k"),
+              (faction_slot_eq, ":other_k", slot_faction_state, sfs_active),
+              (store_relation, ":r", ":hf", ":other_k"),
+              (lt, ":r", 0),
+              (assign, ":this_at_war", 1),
+            (try_end),
+            # Also count war against active player kingdom
+            (try_begin),
+              (eq, ":this_at_war", 0),
+              (faction_slot_eq, "fac_player_supporters_faction", slot_faction_state, sfs_active),
+              (store_relation, ":rp", ":hf", "fac_player_supporters_faction"),
+              (lt, ":rp", 0),
+              (assign, ":this_at_war", 1),
+            (try_end),
+            (try_begin),
+              (eq, ":this_at_war", 1),
+              (val_add, ":at_war_human_cnt", 1),
+            (try_end),
+          (try_end),
+
+          # When all active human kingdoms (>= 2) are simultaneously at war: 18% daily chance to trigger Second Advent
+          (try_begin),
+            (ge, ":active_human_cnt", 2),
+            (eq, ":at_war_human_cnt", ":active_human_cnt"),
+            (store_random_in_range, ":roll", 0, 100),
+            (lt, ":roll", 18),
+            (call_script, "script_start_second_advent_invasion"),
+          (try_end),
+        (try_end),
+
+      # 4. Stage 2 -> Stage 3: Final Permanent Eradication (Second Advent 4 waves done & 0 alien centers left)
+      (else_try),
+        (eq, "$g_cataclysm_endgame_stage", 2),
+        (eq, "$g_cataclysm_wave_1_done", 1),
+        (eq, "$g_cataclysm_wave_2_done", 1),
+        (eq, "$g_cataclysm_wave_3_done", 1),
+        (eq, "$g_cataclysm_wave_4_done", 1),
+        (eq, ":alien_centers", 0),
+
+        (assign, "$g_cataclysm_endgame_stage", 3),
+        (assign, "$g_cataclysm_second_advent", 0),
+
+        # Permanently deactivate all 8 alien factions and lock all alien lords no_respawn forever
+        (try_for_range, ":af", "fac_kingdom_7", "fac_kingdoms_end"),
+          (faction_set_slot, ":af", slot_faction_state, sfs_inactive),
+          (faction_set_slot, ":af", slot_faction_cataclysm_active, 0),
+          (try_for_range, ":al", kings_begin, active_npcs_end),
+            (store_troop_faction, ":alf", ":al"),
+            (eq, ":alf", ":af"),
+            (troop_set_slot, ":al", slot_troop_no_respawn, 1),
+          (try_end),
+        (try_end),
+
+        # Guarantee every center is 100% purified
+        (try_for_range, ":c_clean", centers_begin, centers_end),
+          (party_slot_eq, ":c_clean", slot_center_is_rift_corrupted, 1),
+          (call_script, "script_set_center_rift_corruption", ":c_clean", 0),
+        (try_end),
+
+        (set_global_cloud_amount, 25),
+        (troop_add_gold, "trp_player", 25000),
+        (call_script, "script_change_troop_renown", "trp_player", 500),
+        (call_script, "script_change_player_honor", 30),
+        (play_sound, "snd_quest_completed"),
+        (dialog_box,
+         "@THE CRIMSON RIFT IS SEALED FOREVER!^^The 2.5x-3x Second Advent of all 8 Alien Kingdoms has been utterly shattered. The Rift collapses into silence: all alien warlords are permanently eradicated and will never return to Calradia.^^You are hailed as the Eternal Savior of Calradia (+25,000 denars, +500 renown, +30 honor)!",
+         "@Final Victory - The Crimson Rift Permanently Sealed"),
       (try_end),
     ]),
 ]

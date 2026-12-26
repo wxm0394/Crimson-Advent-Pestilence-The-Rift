@@ -1291,3 +1291,8 @@ g_prison_cart_point
 g_multiplayer_ccoop_difficulty_string_i
 g_ccoop_king_troop
 g_prison_cart_previous_point
+g_cataclysm_endgame_stage
+g_cataclysm_second_advent
+g_cataclysm_second_advent_day
+g_cataclysm_peace_until_day
+g_cataclysm_peace_expired_msg

@@ -14696,6 +14696,14 @@ game_menus = [
          (assign, "$g_cataclysm_cinematic_phase", 1),
          (jump_to_menu, "mnu_cataclysm_cutscene_launcher"),
        ]),
+      ("qol_debug_second_advent", [], "[Debug] Trigger Second Advent Now (2.5x-3x Strength Reinvasion)",
+       [
+         (call_script, "script_start_second_advent_invasion"),
+         (try_begin),
+           (eq, "$g_cataclysm_cinematic_phase", 0),
+           (jump_to_menu, "mnu_cataclysm_qol_menu"),
+         (try_end),
+       ]),
       ("qol_toggle_cutscenes", [], "Toggle Cataclysm Invasion Cutscenes (ON / OFF)",
        [
          (try_begin),
