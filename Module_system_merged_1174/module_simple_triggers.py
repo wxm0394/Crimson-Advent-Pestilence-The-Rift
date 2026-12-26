@@ -4152,18 +4152,17 @@ simple_triggers = [
        (set_relation, ":rf", "fac_manhunters", -100),
      (try_end),
 
-     # M7: Check Endgame Victory / 15-Day Peace / Second Advent / Permanent Seal (returns alien_centers in reg0)
+     # M7: Check Endgame Victory / 15-Day Peace / Second Advent / Permanent Seal
      (call_script, "script_check_cataclysm_endgame_state"),
-     (assign, ":live_alien_centers", reg0),
 
-     # Unlock hinterlands spawning per wave ONLY while at least 1 alien center exists (stops immediately on liberation!)
+     # Unlock hinterlands spawning per wave across Stages 0, 1, and 2 (persists after First Liberation; stops ONLY in Stage 3 Permanent Seal!)
      (assign, ":roamer_cap", 3),
      (try_begin),
        (eq, "$g_cataclysm_second_advent", 1),
        (assign, ":roamer_cap", 7),
      (try_end),
      (try_begin),
-       (gt, ":live_alien_centers", 0),
+       (lt, "$g_cataclysm_endgame_stage", 3),
        (try_begin),
          (eq, "$g_cataclysm_wave_1_done", 1),
          (call_script, "script_spawn_cataclysm_roamer_in_hinterland", "fac_rp_outlaw_golems", "pt_rp_rock_golems", "fac_kingdom_1", "fac_kingdom_2", ":roamer_cap"),

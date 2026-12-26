@@ -52000,9 +52000,14 @@ scripts = [
         (try_end),
       (try_end),
 
-      # Fallback to target human hinterland town if forced and no alien centers yet
+      # M7: Halt permanently only in Stage 3 (Second Advent defeated); persist through Stage 1!
+      (this_or_next|lt, "$g_cataclysm_endgame_stage", 3),
+      (eq, ":force", 1),
+
+      # Fallback to target human hinterland town during Stage 1 (post-First-Liberation persistence) or debug force
       (try_begin),
         (eq, ":spawn_center", -1),
+        (this_or_next|eq, "$g_cataclysm_endgame_stage", 1),
         (eq, ":force", 1),
         (try_for_range, ":c", towns_begin, towns_end),
           (store_faction_of_party, ":cf", ":c"),
@@ -52010,10 +52015,15 @@ scripts = [
           (eq, ":cf", ":kb"),
           (assign, ":spawn_center", ":c"),
         (try_end),
+        (try_begin),
+          (eq, ":spawn_center", -1),
+          (assign, ":spawn_center", "p_town_1"),
+        (try_end),
       (try_end),
 
       (gt, ":spawn_center", 0),
       (this_or_next|gt, ":alien_center_count", 0),
+      (this_or_next|eq, "$g_cataclysm_endgame_stage", 1),
       (eq, ":force", 1),
 
       # 5. Spawn retinue warband and attach the tf_hero as party leader (stack 0)
@@ -52124,7 +52134,6 @@ scripts = [
   # M7: Cataclysm Endgame Victory, 15-Day Peace, 2.5x-3x Second Advent & Final Seal
   # =========================================================================
   # script_enforce_human_postwar_peace
-  # Enforces peace across all active human kingdoms K1..K6 during the 15-day Post-Cataclysm Peace Accord
   ("enforce_human_postwar_peace",
     [
       (try_for_range, ":fa", "fac_kingdom_1", "fac_kingdom_7"),
@@ -52142,7 +52151,6 @@ scripts = [
     ]),
 
   # script_start_second_advent_invasion
-  # Revives all 8 Alien Kingdoms (K7..K14) at 2.5x-3x strength with rapid 4-wave cadence (+0/+10/+20/+30d)
   ("start_second_advent_invasion",
     [
       (try_begin),
@@ -52179,10 +52187,18 @@ scripts = [
     ]),
 
   # script_check_cataclysm_endgame_state
-  # Called daily from the 24h Cataclysm trigger.
   # Output: reg0 = current total alien-held centers (towns + castles + villages)
   ("check_cataclysm_endgame_state",
     [
+      # 0. Track whether player served an alien kingdom (so traitors cannot dodge manhunt if their alien master falls right before daily check)
+      (try_begin),
+        (is_between, "$players_kingdom", "fac_kingdom_7", "fac_kingdoms_end"),
+        (assign, "$g_player_served_alien", 1),
+      (else_try),
+        (is_between, "$players_kingdom", "fac_kingdom_1", "fac_kingdom_7"),
+        (assign, "$g_player_served_alien", 0),
+      (try_end),
+
       # 1. Count all centers currently held by K7..K14
       (assign, ":alien_centers", 0),
       (try_for_range, ":c", centers_begin, centers_end),
@@ -52195,6 +52211,7 @@ scripts = [
       (store_current_day, ":cur_day"),
 
       # 2. Stage 0 -> Stage 1: First Liberation Victory (all 4 waves fired & 0 alien centers left)
+      # Note: 6 ordinary RP roamers & 6 Named Overlords PERSIST through Stage 1!
       (try_begin),
         (eq, "$g_cataclysm_endgame_stage", 0),
         (eq, "$g_cataclysm_wave_1_done", 1),
@@ -52206,19 +52223,22 @@ scripts = [
         (assign, "$g_cataclysm_endgame_stage", 1),
         (store_add, "$g_cataclysm_peace_until_day", ":cur_day", 15),
         (assign, "$g_cataclysm_peace_expired_msg", 0),
-
-        # Immediately enforce 15-day Continental Peace Accord across K1..K6
         (call_script, "script_enforce_human_postwar_peace"),
-
-        # Clear any residual sky clouds & reward player
         (set_global_cloud_amount, 30),
-        (troop_add_gold, "trp_player", 10000),
-        (call_script, "script_change_troop_renown", "trp_player", 250),
-        (call_script, "script_change_player_honor", 15),
-        (play_sound, "snd_quest_completed"),
-        (dialog_box,
-         "@All 8 Alien Kingdoms have been driven from Calradia! Every Rift stronghold has fallen, the Martian red earth has receded, and the Crimson Roamers have ceased spawning.^^You receive 10,000 denars, +250 renown, and +15 honor.^^The surviving human kingdoms have signed a 15-day Continental Peace Accord. Yet beware: should all human kingdoms fall back into simultaneous total war after the truce expires, the bloodshed may tear open a far deadlier SECOND ADVENT (2.5x-3x strength)!",
-         "@Calradia Liberated - First Cataclysm Defeated"),
+
+        # Only reward human-aligned players on First Liberation
+        (try_begin),
+          (eq, "$g_player_served_alien", 0),
+          (this_or_next|is_between, "$players_kingdom", "fac_kingdom_1", "fac_kingdom_7"),
+          (eq, "$players_kingdom", "fac_player_supporters_faction"),
+          (troop_add_gold, "trp_player", 10000),
+          (call_script, "script_change_troop_renown", "trp_player", 250),
+          (call_script, "script_change_player_honor", 15),
+          (play_sound, "snd_quest_completed"),
+          (dialog_box,
+           "@All 8 Alien Kingdoms have been driven from Calradia! Every Rift stronghold has fallen and the Martian red earth has receded -- though remnant Crimson Roamers and their 6 Overlords still prowl the hinterlands.^^You receive 10,000 denars, +250 renown, and +15 honor.^^The surviving human kingdoms have signed a 15-day Continental Peace Accord. Yet beware: should all human kingdoms fall back into simultaneous total war after the truce expires, the bloodshed may tear open a far deadlier SECOND ADVENT (2.5x-3x strength)!",
+           "@Calradia Liberated - First Cataclysm Defeated"),
+        (try_end),
 
       # 3. Stage 1: 15-Day Peace Enforcement & All-Human-War Second Advent Watch
       (else_try),
@@ -52247,7 +52267,6 @@ scripts = [
               (lt, ":r", 0),
               (assign, ":this_at_war", 1),
             (try_end),
-            # Also count war against active player kingdom
             (try_begin),
               (eq, ":this_at_war", 0),
               (faction_slot_eq, "fac_player_supporters_faction", slot_faction_state, sfs_active),
@@ -52272,6 +52291,10 @@ scripts = [
         (try_end),
 
       # 4. Stage 2 -> Stage 3: Final Permanent Eradication (Second Advent 4 waves done & 0 alien centers left)
+      # 3-Way Player Alignment Outcome:
+      #   (A) Alien Collaborator -> Continent-Wide Manhunt (-100 with all K1..K6/commoners/merchants/manhunters, -40 all human lords, -25 honor, 0 reward)
+      #   (B) Human-Aligned (K1..K6 or player kingdom) -> Grand Final Victory dialog_box + 25,000d / +500 renown / +30 honor
+      #   (C) Neutral -> NO popup, NO reward, NO bounty, NO personal update
       (else_try),
         (eq, "$g_cataclysm_endgame_stage", 2),
         (eq, "$g_cataclysm_wave_1_done", 1),
@@ -52294,20 +52317,55 @@ scripts = [
           (try_end),
         (try_end),
 
-        # Guarantee every center is 100% purified
+        # Purify every center on the map and clear clouds
         (try_for_range, ":c_clean", centers_begin, centers_end),
           (party_slot_eq, ":c_clean", slot_center_is_rift_corrupted, 1),
           (call_script, "script_set_center_rift_corruption", ":c_clean", 0),
         (try_end),
-
         (set_global_cloud_amount, 25),
-        (troop_add_gold, "trp_player", 25000),
-        (call_script, "script_change_troop_renown", "trp_player", 500),
-        (call_script, "script_change_player_honor", 30),
-        (play_sound, "snd_quest_completed"),
-        (dialog_box,
-         "@THE CRIMSON RIFT IS SEALED FOREVER!^^The 2.5x-3x Second Advent of all 8 Alien Kingdoms has been utterly shattered. The Rift collapses into silence: all alien warlords are permanently eradicated and will never return to Calradia.^^You are hailed as the Eternal Savior of Calradia (+25,000 denars, +500 renown, +30 honor)!",
-         "@Final Victory - The Crimson Rift Permanently Sealed"),
+
+        # 3-Way Player Alignment Check
+        (try_begin),
+          # (A) Alien Collaborator / Traitor to Humanity -> Continent-Wide Manhunt!
+          (this_or_next|is_between, "$players_kingdom", "fac_kingdom_7", "fac_kingdoms_end"),
+          (eq, "$g_player_served_alien", 1),
+          (call_script, "script_change_player_honor", -25),
+          (try_for_range, ":hf", "fac_kingdom_1", "fac_kingdom_7"),
+            (set_relation, "fac_player_faction", ":hf", -100),
+            (set_relation, "fac_player_supporters_faction", ":hf", -100),
+          (try_end),
+          (set_relation, "fac_player_faction", "fac_commoners", -100),
+          (set_relation, "fac_player_faction", "fac_merchants", -100),
+          (set_relation, "fac_player_faction", "fac_manhunters", -100),
+          (try_for_range, ":hl", kings_begin, active_npcs_end),
+            (store_troop_faction, ":hlf", ":hl"),
+            (is_between, ":hlf", "fac_kingdom_1", "fac_kingdom_7"),
+            (troop_get_slot, ":cur_rel", ":hl", slot_troop_player_relation),
+            (try_begin),
+              (gt, ":cur_rel", -40),
+              (troop_set_slot, ":hl", slot_troop_player_relation, -40),
+            (try_end),
+          (try_end),
+          (play_sound, "snd_gong"),
+          (dialog_box,
+           "@THE CRIMSON RIFT HAS COLLAPSED -- AND HUMANITY HAS NOT FORGOTTEN YOUR BETRAYAL!^^With all 8 Alien Kingdoms permanently eradicated, every human realm of Calradia has branded you a Traitor to Humanity. A continent-wide manhunt has been declared: all human kingdoms, lords, townsfolk, and manhunters now hunt you on sight (-100 faction relations, -25 honor)!",
+           "@TRAITOR TO HUMANITY - CONTINENT-WIDE MANHUNT"),
+        (else_try),
+          # (B) Human-Aligned (K1..K6 or Player's own Calradian kingdom) -> Final Victory & Ultimate Reward!
+          (this_or_next|is_between, "$players_kingdom", "fac_kingdom_1", "fac_kingdom_7"),
+          (eq, "$players_kingdom", "fac_player_supporters_faction"),
+          (troop_add_gold, "trp_player", 25000),
+          (call_script, "script_change_troop_renown", "trp_player", 500),
+          (call_script, "script_change_player_honor", 30),
+          (play_sound, "snd_quest_completed"),
+          (dialog_box,
+           "@THE CRIMSON RIFT IS SEALED FOREVER!^^The 2.5x-3x Second Advent of all 8 Alien Kingdoms has been utterly shattered. The Rift collapses into eternal silence: all alien warlords, roamers, and overlords are permanently eradicated and will never return to Calradia.^^You are hailed as the Eternal Savior of Calradia (+25,000 denars, +500 renown, +30 honor)!",
+           "@Final Victory - The Crimson Rift Permanently Sealed"),
+        (else_try),
+          # (C) Neutral -> No popup, no reward, no bounty, no personal update
+          (try_begin),
+          (try_end),
+        (try_end),
       (try_end),
     ]),
 ]
