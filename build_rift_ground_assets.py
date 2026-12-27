@@ -204,8 +204,8 @@ def _build_organic_patch_mesh(name: str, mat_name: str, radius: float, phase: fl
 def build_brf(dst_brf_path: str):
     out = bytearray()
 
-    # 1. rfver = 1 (Warband format)
-    out += _pack_tag("rfver")
+    # 1. rfver = 1 (Warband 1.174 format: exact 6-byte 'rfver ' tag with trailing space)
+    out += _pack_tag("rfver ")
     out += struct.pack("<I", 1)
 
     # 2. texture section
@@ -246,8 +246,16 @@ def build_brf(dst_brf_path: str):
     with open(dst_brf_path, "wb") as f:
         f.write(out)
 
-    # Self-verify using assemble_merged_1174_assets.parse_brf
+    # Self-verify exact Warband 1.174 6-byte 'rfver ' header and parse_brf integrity
+    assert bytes(out).startswith(b"\x06\x00\x00\x00rfver "), (
+        f"Invalid Warband rfver header in {dst_brf_path}: {bytes(out[:16])!r}"
+    )
+    assert bytes(out[:14]) == b"\x06\x00\x00\x00rfver \x01\x00\x00\x00", (
+        f"Unexpected 14-byte rfver header in {dst_brf_path}: {bytes(out[:14])!r}"
+    )
+    assert b"\x05\x00\x00\x00rfver" not in out, f"Forbidden 5-byte rfver tag in {dst_brf_path}"
     parsed = ama.parse_brf(bytes(out), dst_brf_path)
+    assert parsed["reached_end"], f"{dst_brf_path} did not reach 'end' cleanly"
     sec_summary = [(s["tag"], len(s.get("entries") or [])) for s in parsed["sections"]]
     print(f"[BRF] Wrote & verified {dst_brf_path} ({len(out)} bytes), rfver={parsed['rfver']}, sections={sec_summary}")
 
